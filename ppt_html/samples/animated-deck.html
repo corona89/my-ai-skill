@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>애니메이션 HTML 슬라이드 샘플 (16:9 고정 캔버스 · 무의존성)</title>
+<!--
+  ppt_html 조사 샘플 1/3 — 외부 라이브러리 없음(폰트 CDN만 선택적).
+  포함: 1920×1080 고정 캔버스 스케일링, 키보드/클릭/스와이프 넘김, 입장 애니메이션(stagger),
+        단계(step) 공개, 모프 유사 전환(View Transitions API + FLIP 폴백),
+        prefers-reduced-motion 대응(+ M 키로 수동 토글), 인쇄(PDF) 스타일.
+  키: → ␣ PageDown 다음 / ← PageUp 이전 / Home End / F 전체화면 / M 모션 줄이기 토글
+-->
+<style>
+  /* 폰트는 CDN 실패 시 시스템 한글 폰트로 폴백 */
+  @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css");
+
+  :root {
+    --W: 1920; --H: 1080;           /* 디자인 기준 캔버스 */
+    --s: 1;                          /* JS가 계산하는 스케일 */
+    --bg: #0b1020; --fg: #f4f6ff; --muted: #9aa6d1;
+    --accent: #7c5cff; --accent2: #22d3ee; --warm: #ff7a59;
+    --ease-out: cubic-bezier(.16,1,.3,1);
+    --ease-io: cubic-bezier(.65,0,.35,1);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif; }
+
+  /* ── 뷰포트(레터박스) + 고정 캔버스 ───────────────────────────── */
+  #viewport { position: fixed; inset: 0; }
+  /* 캔버스를 화면 중앙에 두고(left/top 50% + 음수 마진) 중심 기준으로 통째 스케일 → 레터박스 */
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: calc(var(--W) * 1px); height: calc(var(--H) * 1px);
+    margin-left: calc(var(--W) * -.5px); margin-top: calc(var(--H) * -.5px);
+    overflow: hidden; background: var(--bg); color: var(--fg);
+    transform: scale(var(--s)); transform-origin: center center;
+    contain: layout paint;
+  }
+
+  /* ── 슬라이드 전환: display가 아니라 visibility/opacity로 제어 ─── */
+  .slide { position: absolute; inset: 0; padding: 120px 160px; visibility: hidden; opacity: 0;
+    pointer-events: none; }
+  .slide.active { visibility: visible; opacity: 1; pointer-events: auto; }
+  .bg-grad { background: radial-gradient(1200px 700px at 85% 10%, #2a1d6e 0%, transparent 60%),
+                         radial-gradient(900px 600px at 0% 100%, #0d4b63 0%, transparent 60%), var(--bg); }
+
+  h1 { font-size: 132px; line-height: 1.05; margin: 0 0 28px; letter-spacing: -.03em; font-weight: 800; }
+  h2 { font-size: 84px; line-height: 1.1; margin: 0 0 36px; letter-spacing: -.02em; font-weight: 800; }
+  p, li { font-size: 44px; line-height: 1.45; color: var(--muted); margin: 0; }
+  .kicker { font-size: 30px; letter-spacing: .24em; text-transform: uppercase; color: var(--accent2); font-weight: 700; margin-bottom: 28px; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 26px; }
+  li::before { content: ""; display: inline-block; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--accent); margin-right: 28px; transform: translateY(-4px); }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 60px; }
+  .card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 28px; padding: 48px; }
+  .card b { display: block; font-size: 120px; line-height: 1; letter-spacing: -.04em; color: var(--fg); }
+  .card span { display: block; margin-top: 18px; font-size: 34px; color: var(--muted); }
+
+  /* ── 모프 대상(공유 요소) ───────────────────────────────────── */
+  .blob { position: absolute; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+  #s1 .blob { right: 160px; top: 200px; width: 560px; height: 560px; border-radius: 50%; }
+  #s4 .blob { left: 160px; bottom: 120px; width: 1600px; height: 18px; border-radius: 9px; }
+  #s5 .blob { right: 160px; top: 120px; width: 220px; height: 220px; border-radius: 28px; background: linear-gradient(135deg, var(--warm), #ffd166); }
+
+  /* ── 입장 애니메이션: transform/opacity만 사용(GPU 합성) ──────── */
+  .slide.active [data-anim] { animation: var(--anim, fade-up) .9s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 120ms + 150ms); }
+  [data-anim="fade-up"]   { --anim: fade-up; }
+  [data-anim="fade-left"] { --anim: fade-left; }
+  [data-anim="zoom"]      { --anim: zoom; }
+  [data-anim="wipe"]      { --anim: wipe; }
+  @keyframes fade-up   { from { opacity: 0; transform: translate3d(0, 48px, 0); } to { opacity: 1; transform: none; } }
+  @keyframes fade-left { from { opacity: 0; transform: translate3d(-64px, 0, 0); } to { opacity: 1; transform: none; } }
+  @keyframes zoom      { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
+  @keyframes wipe      { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  /* will-change는 애니메이션 중에만: 항상 켜 두면 메모리 낭비 */
+  .slide.active [data-anim] { will-change: transform, opacity; }
+
+  /* 단계(step) 공개: ArrowRight 한 번에 하나씩 */
+  [data-step] { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity .5s var(--ease-out), transform .5s var(--ease-out); }
+  [data-step].shown { opacity: 1; transform: none; }
+
+  /* 막대/선 그리기 */
+  .bars { display: grid; gap: 28px; margin-top: 56px; }
+  .bar { height: 56px; border-radius: 14px; background: rgba(255,255,255,.08); overflow: hidden; position: relative; }
+  .bar i { position: absolute; inset: 0; transform-origin: left center; transform: scaleX(0); border-radius: 14px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+  .slide.active .bar i { animation: grow 1.1s var(--ease-out) both; animation-delay: calc(var(--i) * 140ms + 300ms); }
+  @keyframes grow { to { transform: scaleX(var(--v)); } }
+  svg.draw path { stroke-dasharray: 1200; stroke-dashoffset: 1200; }
+  .slide.active svg.draw path { animation: draw 1.6s var(--ease-io) .3s both; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+
+  /* ── View Transitions: 슬라이드 전환 기본 연출 ─────────────────── */
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .55s; animation-timing-function: var(--ease-io); }
+  ::view-transition-group(*) { animation-duration: .7s; animation-timing-function: var(--ease-io); }
+
+  /* ── UI(캔버스 밖): 진행바, 카운터, 힌트 ───────────────────────── */
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; height: 6px; background: rgba(255,255,255,.08); z-index: 10; }
+  #bar { height: 100%; width: 0; background: var(--accent2); transition: width .4s var(--ease-out); }
+  #count { position: fixed; right: 18px; bottom: 16px; color: #8892b8; font: 600 14px/1 system-ui, sans-serif; z-index: 10; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #motion { position: fixed; left: 18px; bottom: 16px; color: #8892b8; font: 600 14px/1 system-ui, sans-serif; z-index: 10; }
+
+  /* ── 접근성: 모션 줄이기 ──────────────────────────────────────
+     OS 설정(prefers-reduced-motion: reduce) 또는 M 키(html.reduce-motion)로 활성화.
+     위치 이동·확대·그리기는 제거하고, 짧은 페이드만 남긴다. */
+  @media (prefers-reduced-motion: reduce) {
+    .slide.active [data-anim] { animation: rm-fade .2s linear both; animation-delay: 0s; will-change: auto; }
+    .slide.active .bar i { animation: none; transform: scaleX(var(--v)); }
+    .slide.active svg.draw path { animation: none; stroke-dashoffset: 0; }
+    [data-step] { transform: none; transition: opacity .15s linear; }
+    ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01s; }
+  }
+  html.reduce-motion .slide.active [data-anim] { animation: rm-fade .2s linear both; animation-delay: 0s; will-change: auto; }
+  html.reduce-motion .slide.active .bar i { animation: none; transform: scaleX(var(--v)); }
+  html.reduce-motion .slide.active svg.draw path { animation: none; stroke-dashoffset: 0; }
+  html.reduce-motion [data-step] { transform: none; transition: opacity .15s linear; }
+  @keyframes rm-fade { from { opacity: 0; } to { opacity: 1; } }
+
+  /* ── 인쇄 → PDF: 모든 슬라이드를 1920×1080 한 페이지씩 ───────── */
+  @page { size: 1920px 1080px; margin: 0; }
+  @media print {
+    html, body { overflow: visible; background: #fff; height: auto; }
+    #viewport { position: static; display: block; }
+    #stage { position: static; transform: none; margin: 0; width: auto; height: auto; overflow: visible; contain: none; background: none; }
+    .slide { position: relative; visibility: visible; opacity: 1; width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); }
+    .slide + .slide { break-before: page; }
+    #status { display: none; }
+    .slide [data-anim], .slide [data-step] { animation: none !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
+    .slide .bar i { animation: none !important; transform: scaleX(var(--v)) !important; }
+    .slide svg.draw path { animation: none !important; stroke-dashoffset: 0 !important; }
+    #ui, #count, #motion { display: none; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div id="viewport">
+  <main id="stage" aria-label="프레젠테이션">
+
+    <!-- 1. 표지 -->
+    <section class="slide bg-grad active" id="s1" aria-roledescription="슬라이드" aria-label="1번 슬라이드: 표지">
+      <div class="kicker" data-anim="fade-left" style="--i:0">HTML PRESENTATION · 16:9</div>
+      <h1 data-anim="fade-up" style="--i:1">움직이는<br>발표 자료</h1>
+      <p data-anim="fade-up" style="--i:3; max-width:980px">1920×1080 고정 캔버스를 화면에 맞춰 통째로 확대·축소하고, 슬라이드 단위로 넘깁니다.</p>
+      <div class="blob" data-morph="hero" aria-hidden="true"></div>
+    </section>
+
+    <!-- 2. 단계 공개(step) -->
+    <section class="slide" id="s2" aria-roledescription="슬라이드" aria-label="2번 슬라이드: 단계 공개">
+      <div class="kicker" data-anim="fade-left" style="--i:0">FRAGMENTS</div>
+      <h2 data-anim="fade-up" style="--i:1">→ 키로 한 줄씩</h2>
+      <ul>
+        <li data-step="1">입장 효과는 <b style="color:var(--fg)">transform · opacity</b>만 사용</li>
+        <li data-step="2">단계 공개는 클래스 토글 + CSS transition</li>
+        <li data-step="3">모든 단계가 끝나면 다음 슬라이드로 이동</li>
+      </ul>
+    </section>
+
+    <!-- 3. 숫자 카운트업 + 카드 stagger -->
+    <section class="slide" id="s3" aria-roledescription="슬라이드" aria-label="3번 슬라이드: 지표">
+      <div class="kicker" data-anim="fade-left" style="--i:0">METRICS</div>
+      <h2 data-anim="fade-up" style="--i:1">숫자는 세어 올라간다</h2>
+      <div class="grid3">
+        <div class="card" data-anim="zoom" style="--i:2"><b data-count="128">0</b><span>슬라이드 템플릿</span></div>
+        <div class="card" data-anim="zoom" style="--i:3"><b data-count="42" data-suffix="%">0</b><span>제작 시간 단축</span></div>
+        <div class="card" data-anim="zoom" style="--i:4"><b data-count="60" data-suffix="fps">0</b><span>합성 애니메이션</span></div>
+      </div>
+    </section>
+
+    <!-- 4. 막대/라인 그리기 + 모프(원 → 가로 막대) -->
+    <section class="slide" id="s4" aria-roledescription="슬라이드" aria-label="4번 슬라이드: 그리기와 모프">
+      <div class="kicker" data-anim="fade-left" style="--i:0">MORPH · DRAW</div>
+      <h2 data-anim="fade-up" style="--i:1">표지의 원이 막대로 변한다</h2>
+      <div class="bars">
+        <div class="bar" style="--i:0;--v:.92"><i></i></div>
+        <div class="bar" style="--i:1;--v:.68"><i></i></div>
+        <div class="bar" style="--i:2;--v:.44"><i></i></div>
+      </div>
+      <svg class="draw" viewBox="0 0 1600 140" width="1600" height="140" style="margin-top:50px" aria-hidden="true">
+        <path d="M0 110 C 200 20, 340 20, 520 80 S 900 150, 1100 60 S 1450 10, 1600 70" fill="none" stroke="#22d3ee" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+      <div class="blob" data-morph="hero" aria-hidden="true"></div>
+    </section>
+
+    <!-- 5. 마무리 -->
+    <section class="slide bg-grad" id="s5" aria-roledescription="슬라이드" aria-label="5번 슬라이드: 마무리">
+      <div class="kicker" data-anim="fade-left" style="--i:0">NEXT</div>
+      <h1 data-anim="wipe" style="--i:1">감사합니다</h1>
+      <p data-anim="fade-up" style="--i:3">모션을 줄이려면 OS 설정을 켜거나 <b style="color:var(--fg)">M</b> 키를 누르세요.</p>
+      <div class="blob" data-morph="hero" aria-hidden="true"></div>
+    </section>
+
+  </main>
+</div>
+<div id="ui" aria-hidden="true"><div id="bar"></div></div>
+<div id="count" aria-hidden="true">1 / 5</div>
+<div id="motion" aria-hidden="true"></div>
+<div id="status" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const W = 1920, H = 1080;
+  const root = document.documentElement;
+  const stage = document.getElementById('stage');
+  const slides = [...document.querySelectorAll('.slide')];
+  const bar = document.getElementById('bar'), count = document.getElementById('count');
+  const status = document.getElementById('status'), motionEl = document.getElementById('motion');
+  const mq = matchMedia('(prefers-reduced-motion: reduce)');
+  let manualReduce = false;
+  let index = 0, scale = 1, busy = false;
+
+  const reduced = () => mq.matches || manualReduce;
+  const stepsOf = s => [...s.querySelectorAll('[data-step]')];
+
+  /* 1) 고정 캔버스 스케일링: 화면에 맞는 최대 배율(레터박스), 내용 재배치 없음 */
+  function fit() {
+    scale = Math.min(innerWidth / W, innerHeight / H);
+    root.style.setProperty('--s', scale.toFixed(5));
+  }
+  addEventListener('resize', fit); fit();
+
+  /* 2) 슬라이드 활성화 + 부가 효과 */
+  function runCounters(slide) {
+    slide.querySelectorAll('[data-count]').forEach(el => {
+      const to = +el.dataset.count, suf = el.dataset.suffix || '';
+      if (reduced()) { el.textContent = to + suf; return; }
+      const t0 = performance.now(), d = 1100;
+      const tick = now => {
+        const p = Math.min(1, (now - t0) / d), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(to * e) + suf;
+        if (p < 1 && slide.classList.contains('active')) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+  function setActive(n) {
+    slides[index].classList.remove('active');
+    index = n;
+    const cur = slides[index];
+    stepsOf(cur).forEach(el => el.classList.remove('shown'));
+    cur.classList.add('active');
+    runCounters(cur);
+    bar.style.width = ((index + 1) / slides.length * 100) + '%';
+    count.textContent = `${index + 1} / ${slides.length}`;
+    status.textContent = cur.getAttribute('aria-label');
+    history.replaceState(null, '', '#' + (index + 1));
+  }
+
+  /* 3) 모프 유사 전환: 같은 data-morph 키를 가진 요소끼리 위치·크기·모양을 보간 */
+  const morphEls = s => [...s.querySelectorAll('[data-morph]')];
+  function flipFallback(prev, next) {            // View Transitions 미지원 브라우저용 FLIP
+    const first = new Map(prev.map(e => [e.dataset.morph, e.getBoundingClientRect()]));
+    return () => morphEls(slides[index]).forEach(e => {
+      const a = first.get(e.dataset.morph); if (!a) return;
+      const b = e.getBoundingClientRect();
+      const dx = (a.left - b.left) / scale, dy = (a.top - b.top) / scale;
+      e.animate([{ transformOrigin: '0 0', transform: `translate(${dx}px,${dy}px) scale(${a.width / b.width},${a.height / b.height})` },
+                 { transformOrigin: '0 0', transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.65,0,.35,1)' });
+    });
+  }
+  function go(n) {
+    n = Math.max(0, Math.min(slides.length - 1, n));
+    if (n === index || busy) return;
+    const outgoing = slides[index];
+    if (reduced()) { setActive(n); return; }       // 모션 줄이기: 즉시 전환
+    if (document.startViewTransition) {
+      morphEls(outgoing).forEach(e => e.style.viewTransitionName = e.dataset.morph);
+      busy = true;
+      const vt = document.startViewTransition(() => {
+        morphEls(outgoing).forEach(e => e.style.viewTransitionName = '');
+        setActive(n);
+        morphEls(slides[index]).forEach(e => e.style.viewTransitionName = e.dataset.morph);
+      });
+      vt.finished.finally(() => { morphEls(slides[index]).forEach(e => e.style.viewTransitionName = ''); busy = false; });
+    } else {
+      const play = flipFallback(morphEls(outgoing), null);
+      setActive(n); play();
+    }
+  }
+
+  /* 4) 다음/이전: 단계(step)를 먼저 소진 */
+  function next() {
+    const s = stepsOf(slides[index]).find(e => !e.classList.contains('shown'));
+    if (s) { s.classList.add('shown'); return; }
+    go(index + 1);
+  }
+  function prev() {
+    const shown = stepsOf(slides[index]).filter(e => e.classList.contains('shown'));
+    if (shown.length) { shown.pop().classList.remove('shown'); return; }
+    go(index - 1);
+  }
+
+  addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    switch (e.key) {
+      case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ': case 'Enter': e.preventDefault(); next(); break;
+      case 'ArrowLeft': case 'ArrowUp': case 'PageUp': case 'Backspace': e.preventDefault(); prev(); break;
+      case 'Home': go(0); break;
+      case 'End': go(slides.length - 1); break;
+      case 'f': case 'F': document.fullscreenElement ? document.exitFullscreen() : root.requestFullscreen?.(); break;
+      case 'm': case 'M': manualReduce = !manualReduce; applyMotionPref(); break;
+    }
+  });
+  addEventListener('click', e => { (e.clientX < innerWidth * .25) ? prev() : next(); });
+  let tx = null;
+  addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+  addEventListener('touchend', e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 50) (dx < 0 ? next() : prev()); });
+
+  function applyMotionPref() {
+    root.classList.toggle('reduce-motion', manualReduce);
+    motionEl.textContent = reduced() ? '모션 줄이기: 켜짐' : '';
+  }
+  mq.addEventListener?.('change', applyMotionPref);
+  applyMotionPref();
+
+  /* 시작 슬라이드(#n) */
+  const h = parseInt(location.hash.slice(1), 10);
+  slides[0].classList.remove('active');
+  index = 0;
+  setActive(Number.isFinite(h) ? Math.max(0, Math.min(slides.length - 1, h - 1)) : 0);
+
+  window.__deck = { go, next, prev, get index() { return index; }, get scale() { return scale; } }; // 테스트 훅
+})();
+</script>
+</body>
+</html>

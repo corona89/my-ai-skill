@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GSAP 샘플 — SplitText 입장 · Flip 모프 · reduced-motion</title>
+<!--
+  ppt_html 조사 샘플 3/3 — GSAP 3.15.1 + Flip + SplitText (CDN). 라이선스: GSAP "Standard 'no charge' license"(Webflow).
+  1920×1080 고정 캔버스 / ←→ 넘김 / SplitText 글자 stagger 입장 / Flip으로 같은 카드가 슬라이드 사이를 이동·확대(모프).
+  gsap.matchMedia()로 prefers-reduced-motion: reduce 에서는 이동 없이 짧은 페이드만.
+  주의: GSAP는 '노코드 시각 애니메이션 빌더(Webflow와 경쟁하는 제품)'에 넣는 용도는 금지(약관 III·I 정의 참고).
+-->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<style>
+  @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css");
+  :root { --W:1920; --H:1080; --s:1; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:#000; overflow:hidden; font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+  #stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px; margin:-540px 0 0 -960px; background:#0e1224; color:#f4f6ff;
+           transform:scale(var(--s)); overflow:hidden; }
+  .slide { position:absolute; inset:0; padding:120px 160px; visibility:hidden; }
+  .slide.active { visibility:visible; }
+  h1 { font-size:140px; margin:0 0 24px; font-weight:800; letter-spacing:-.03em; line-height:1.05; }
+  h2 { font-size:84px; margin:0 0 40px; font-weight:800; letter-spacing:-.02em; }
+  p  { font-size:44px; color:#9aa6d1; margin:0; line-height:1.45; }
+  .chip { display:inline-block; padding:10px 22px; border-radius:999px; background:rgba(255,255,255,.1); font-size:28px; color:#22d3ee; margin-bottom:28px; }
+  /* Flip 대상: 슬라이드 1의 작은 카드가 슬라이드 2에서 큰 카드로 */
+  #s1 .slot, #s2 .slot { position:absolute; }
+  #s1 .slot { right:160px; top:220px; width:420px; height:420px; }
+  #s2 .slot { left:160px; top:300px; width:1600px; height:520px; }
+  .card { width:100%; height:100%; border-radius:48px; padding:48px; display:flex; flex-direction:column; justify-content:flex-end;
+          background:linear-gradient(135deg,#7c5cff,#22d3ee); color:#fff; font-size:40px; font-weight:700; }
+  #info { position:fixed; right:16px; bottom:12px; font:600 14px system-ui; color:#8892b8; }
+</style>
+</head>
+<body>
+<main id="stage" aria-label="프레젠테이션">
+  <section class="slide active" id="s1" aria-label="1번 슬라이드">
+    <span class="chip">GSAP · SplitText · Flip</span>
+    <h1 class="split">글자 단위로<br>등장합니다</h1>
+    <p class="lead">←/→ 로 넘기면 오른쪽 카드가 큰 카드로 모프됩니다</p>
+    <div class="slot" id="slot1"><div class="card" data-flip-id="hero">카드</div></div>
+  </section>
+  <section class="slide" id="s2" aria-label="2번 슬라이드">
+    <h2 class="split">같은 요소가 이동·확대</h2>
+    <div class="slot" id="slot2"></div>
+  </section>
+  <section class="slide" id="s3" aria-label="3번 슬라이드">
+    <h2 class="split">끝</h2>
+    <p class="lead">gsap.matchMedia() 로 모션 줄이기 환경을 분리합니다</p>
+  </section>
+</main>
+<div id="info">← →</div>
+<script>
+  gsap.registerPlugin(Flip, SplitText);
+  const stage = document.getElementById('stage');
+  const slides = [...document.querySelectorAll('.slide')];
+  const mm = gsap.matchMedia();
+  let reduce = false, idx = 0, busy = false;
+  mm.add('(prefers-reduced-motion: reduce)', () => { reduce = true; return () => { reduce = false; }; });
+
+  const fit = () => stage.style.setProperty('--s', Math.min(innerWidth/1920, innerHeight/1080));
+  addEventListener('resize', fit); fit();
+
+  function enter(slide) {
+    const heads = slide.querySelectorAll('.split'), leads = slide.querySelectorAll('.lead');
+    if (reduce) { gsap.fromTo(slide.children, { opacity: 0 }, { opacity: 1, duration: .2 }); return; }
+    heads.forEach(h => {
+      const sp = SplitText.create(h, { type: 'chars,lines', mask: 'lines' });
+      gsap.from(sp.chars, { yPercent: 110, duration: .8, ease: 'expo.out', stagger: .03 });
+    });
+    gsap.from(leads, { y: 30, opacity: 0, duration: .8, delay: .5, ease: 'power3.out' });
+  }
+
+  function go(n) {
+    n = Math.max(0, Math.min(slides.length - 1, n));
+    if (n === idx || busy) return;
+    const from = slides[idx], to = slides[n];
+    const card = document.querySelector('[data-flip-id="hero"]');
+    const state = card && !reduce ? Flip.getState(card) : null;
+    from.classList.remove('active'); to.classList.add('active');
+    if (card && state) {                              // 슬롯으로 재부모화 → Flip이 시작 위치에서 현재 위치로 보간
+      const slot = n === 0 ? document.getElementById('slot1') : n === 1 ? document.getElementById('slot2') : null;
+      if (slot) slot.appendChild(card);
+      if (slot) { busy = true; Flip.from(state, { duration: .9, ease: 'power3.inOut', absolute: true, onComplete: () => busy = false }); }
+    } else if (card) {
+      const slot = n === 0 ? document.getElementById('slot1') : n === 1 ? document.getElementById('slot2') : null;
+      if (slot) slot.appendChild(card);
+    }
+    idx = n; enter(to);
+  }
+  addEventListener('keydown', e => {
+    if (['ArrowRight',' ','PageDown'].includes(e.key)) { e.preventDefault(); go(idx + 1); }
+    if (['ArrowLeft','PageUp'].includes(e.key)) { e.preventDefault(); go(idx - 1); }
+    if (e.key === 'Home') go(0); if (e.key === 'End') go(slides.length - 1);
+  });
+  enter(slides[0]);
+  window.__deck = { go, get idx() { return idx; } };
+</script>
+</body>
+</html>
