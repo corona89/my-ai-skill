@@ -1,0 +1,194 @@
+{
+  "id": "pastel-mocha",
+  "name": "파스텔 모카",
+  "name_en": "Pastel Mocha",
+  "version": "0.1.0",
+  "use": "크리에이티브 포트폴리오 · 디자인 리뷰 · 스튜디오 소개",
+  "mood": "부드러운 다크 · 파스텔 · 감성",
+  "origin": {
+    "kind": "차용",
+    "note": "Catppuccin palette(MIT)의 Mocha 색(base #1e1e2e · mauve #cba6f7 · pink #f5c2e7 · peach #fab387 · teal #94e2d5 등)을 차용.",
+    "sources": [
+      {
+        "name": "Catppuccin palette (Mocha)",
+        "url": "https://github.com/catppuccin/palette/blob/main/palette.json",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2021 Catppuccin"
+      }
+    ]
+  },
+  "license": {
+    "template": "레포 라이선스 미지정(corona89/my-ai-skill) — 자체 제작분",
+    "upstream": [
+      "MIT"
+    ],
+    "notice_file": "NOTICE"
+  },
+  "fonts": [
+    {
+      "family": "Hahmlet",
+      "css": "https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;400;700;900&display=swap",
+      "license": "OFL-1.1",
+      "source": "https://github.com/google/fonts/tree/main/ofl/hahmlet"
+    },
+    {
+      "family": "Pretendard Variable",
+      "css": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+      "license": "OFL-1.1",
+      "source": "https://github.com/orioncactus/pretendard"
+    }
+  ],
+  "variables": {
+    "--bg": "#1e1e2e",
+    "--slide-bg": "#1e1e2e",
+    "--surface": "#313244",
+    "--text": "#cdd6f4",
+    "--text-2": "#a6adc8",
+    "--accent": "#cba6f7",
+    "--accent-2": "#f5c2e7",
+    "--accent-3": "#94e2d5",
+    "--accent-ink": "#1e1e2e",
+    "--border": "#45475a",
+    "--chart-1": "#cba6f7",
+    "--chart-2": "#fab387",
+    "--chart-3": "#94e2d5",
+    "--chart-4": "#89b4fa",
+    "--font-display": "\"Hahmlet\", \"Batang\", serif",
+    "--font-body": "\"Pretendard Variable\", \"Malgun Gothic\", sans-serif",
+    "--fw-display": "700",
+    "--fw-title": "700",
+    "--ls-display": "-0.02em",
+    "--radius": "28px",
+    "--card-bg": "#181825",
+    "--card-border": "1px solid #313244",
+    "--hero-bg": "#f5c2e7",
+    "--hero-radius": "42% 58% 60% 40% / 45% 45% 55% 55%",
+    "--transition": "rise",
+    "--dur": ".85s",
+    "--anim-kicker": "k-fade",
+    "--anim-title": "k-flip-up",
+    "--anim-body": "k-fade-up",
+    "--anim-card": "k-pop",
+    "--anim-chart": "k-grow-y",
+    "--anim-quote": "k-blur-in",
+    "--anim-deco": "k-pop"
+  },
+  "animation": {
+    "roles": {
+      "kicker": "fade",
+      "title": "flip-up",
+      "body": "fade-up",
+      "card": "pop",
+      "chart": "grow-y",
+      "quote": "blur-in",
+      "deco": "pop"
+    },
+    "transition": "rise",
+    "duration": ".85s",
+    "easing": "cubic-bezier(.16,1,.3,1)",
+    "stagger": "90ms",
+    "morph": "data-morph=\"hero\" (표지→목차, 인용→마무리)",
+    "pptx_map": {
+      "kicker": "fade-in",
+      "title": "split-in horizontal",
+      "body": "fly-in to-up",
+      "card": "zoom-in",
+      "chart": "wipe-in to-up",
+      "quote": "fade-in",
+      "deco": "zoom-in"
+    },
+    "pptx_transition": "slide-transition-cover"
+  },
+  "layouts": [
+    {
+      "id": "cover",
+      "name": "표지"
+    },
+    {
+      "id": "toc",
+      "name": "목차"
+    },
+    {
+      "id": "content",
+      "name": "본문"
+    },
+    {
+      "id": "two-col",
+      "name": "2단 비교"
+    },
+    {
+      "id": "data",
+      "name": "데이터·차트"
+    },
+    {
+      "id": "quote",
+      "name": "인용"
+    },
+    {
+      "id": "closing",
+      "name": "마무리"
+    }
+  ],
+  "pptx": {
+    "risk_level": "mid",
+    "risks": [
+      {
+        "level": "mid",
+        "item": "비대칭 border-radius(블롭)",
+        "where": "--hero-radius",
+        "effect": "자유곡선 → 그림 또는 둥근 사각형으로 근사"
+      },
+      {
+        "level": "low",
+        "item": "애니메이션 근사 변환",
+        "where": "--anim-*",
+        "effect": "3D 회전 대신 분할; 블러 없이 페이드; 오버슈트 없는 확대"
+      }
+    ],
+    "common": [
+      "웹폰트: PPTX 를 여는 PC 에 폰트가 없으면 대체 폰트로 렌더(줄바꿈·폭 변화). 배포 시 폰트 설치 또는 임베딩 확인 필요",
+      "의사요소(::before/::after) 텍스트는 dom-to-pptx 가 텍스트로 옮기지만 중복 출력될 수 있음(실측: 인용 부호가 두 번 나와 런타임은 실제 요소 .qmark 로 바꿈)",
+      "모프(data-morph, View Transitions)·카운트업·단계 공개는 PPTX 네이티브 대응 없음(모프는 p159:morph 후처리 과제)"
+    ],
+    "observed_libreoffice": "블롭(비대칭 모서리) 도형이 둥근 사각형으로 바뀜",
+    "observed_common": [
+      "제목·꼬리말처럼 텍스트 요소의 ::before 텍스트는 두 번 출력됨(인용 부호는 실제 요소로 바꿔 해결). 불릿 li::before·도형 ::after 는 1회로 정상",
+      "막대 차트의 뒤쪽 막대가 짧아지거나 사라지는 현상(여러 템플릿에서 관찰, 원인 미확인)",
+      "목차 행·콜아웃처럼 한쪽 테두리만 있는 요소와 위쪽만 둥근 막대는 그림(래스터)으로 들어감(텍스트는 별도 텍스트 상자로 유지)",
+      "LibreOffice 렌더에서 숫자와 한글 사이에 공백이 생김(예: '2026 년') — 웹폰트 미설치 대체 렌더 영향으로 추정, PowerPoint 확인 필요"
+    ],
+    "tested": {
+      "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+      "slides": 7,
+      "pictures_static": 37,
+      "shapes_static": 92,
+      "text_runs": 74,
+      "pictures_per_slide": [
+        3,
+        8,
+        1,
+        0,
+        19,
+        3,
+        3
+      ],
+      "transitions": [
+        "cover"
+      ],
+      "entrance_effects": 101,
+      "exit_effects": 0,
+      "missing_pseudo_text": [],
+      "libreoffice_render": "OK (7쪽)",
+      "compare_image": "pptx-check.png",
+      "export_errors": [],
+      "bytes": 195505
+    }
+  },
+  "files": {
+    "theme": "theme.css",
+    "preview": "preview.html",
+    "screenshot": "preview.png",
+    "sheet": "preview-sheet.png",
+    "notice": "NOTICE"
+  }
+}

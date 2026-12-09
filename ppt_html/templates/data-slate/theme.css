@@ -1,0 +1,44 @@
+/* ppt_html 템플릿: data-slate — 데이터 슬레이트 (Data Slate)
+ * 용도: 데이터 리포트 · KPI 대시보드 · 월간 지표 리뷰 / 분위기: 분석적 · 다크 · 수치 중심
+ * 구분: 자체 — 자체 제작.
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #0e1420;
+  --slide-bg: #0e1420;
+  --surface: #161e2e;
+  --text: #e6edf7;
+  --text-2: #8b9ab3;
+  --accent: #3ddc97;
+  --accent-2: #4aa3ff;
+  --accent-3: #ffb547;
+  --accent-ink: #0e1420;
+  --border: #243049;
+  --chart-1: #3ddc97;
+  --chart-2: #4aa3ff;
+  --chart-3: #ffb547;
+  --chart-4: #ef6f6c;
+  --font-display: "Gothic A1", "Malgun Gothic", sans-serif;
+  --font-body: "Gothic A1", "Malgun Gothic", sans-serif;
+  --fw-display: 900;
+  --fw-title: 700;
+  --radius: 14px;
+  --card-bg: #161e2e;
+  --card-border: 1px solid #243049;
+  --hero-bg: #3ddc97;
+  --hero-radius: 14px;
+  --bg-pattern: linear-gradient(#1a2335 1px, transparent 1px), linear-gradient(90deg, #1a2335 1px, transparent 1px);
+  --bg-pattern-size: 120px 120px;
+  --transition: fade;
+  --dur: .7s;
+  --anim-kicker: k-fade;
+  --anim-title: k-fade-up;
+  --anim-body: k-fade-up;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade-up;
+  --anim-deco: k-grow-x;
+}
+.kpi .v, .toc .num { font-family: "JetBrains Mono", monospace; font-weight: 800; }
+.kpi { border-left: 6px solid var(--accent); }
+.kpis .kpi:nth-child(2) { border-color: var(--accent-2); } .kpis .kpi:nth-child(2) .v { color: var(--accent-2); }
+.kpis .kpi:nth-child(3) { border-color: var(--accent-3); } .kpis .kpi:nth-child(3) .v { color: var(--accent-3); }

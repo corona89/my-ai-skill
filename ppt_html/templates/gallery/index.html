@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ppt_html 디자인 템플릿 갤러리 (20종)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+ :root { color-scheme: dark; } * { box-sizing: border-box; }
+ body { margin: 0; background: #111216; color: #e9eaee; font-family: "Pretendard Variable", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+ header { padding: 40px 48px 16px; } h1 { margin: 0 0 8px; font-size: 32px; } header p { margin: 0; color: #9a9caa; }
+ .filters { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 48px 24px; }
+ .filters button { background: #1d1f26; color: #cfd1da; border: 1px solid #2c2f3a; padding: 8px 14px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 14px; }
+ .filters button[aria-pressed="true"] { background: #e9eaee; color: #111216; }
+ main { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px; padding: 0 48px 64px; }
+ .card { background: #191a20; border: 1px solid #262833; border-radius: 16px; overflow: hidden; }
+ .card[hidden] { display: none; }
+ .thumb img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+ .body { padding: 16px 18px 18px; } .top { display: flex; gap: 10px; align-items: center; font-size: 13px; color: #9a9caa; }
+ code { color: #e9eaee; background: #262833; padding: 2px 8px; border-radius: 6px; }
+ .kind { margin-left: auto; padding: 2px 10px; border-radius: 999px; font-size: 12px; } .k-차용 { background: #3a2f12; color: #ffd27a; } .k-참고 { background: #12303a; color: #8fdcff; } .k-자체 { background: #1f3320; color: #9be59f; }
+ h2 { font-size: 20px; margin: 10px 0 4px; } h2 small { font-size: 13px; color: #8d90a0; font-weight: 400; }
+ .use { margin: 0; color: #cfd1da; font-size: 14px; } .mood, .src, .obs { margin: 6px 0 0; color: #8d90a0; font-size: 13px; } .src a, .links a { color: #9fc7ff; }
+ .sw { display: flex; gap: 6px; margin-top: 10px; } .sw i { width: 26px; height: 26px; border-radius: 6px; border: 1px solid #ffffff22; }
+ details { margin-top: 12px; font-size: 13px; } summary { cursor: pointer; color: #cfd1da; } details img { width: 100%; margin-top: 10px; border-radius: 8px; }
+ .badge { padding: 1px 8px; border-radius: 999px; } .b-low { background: #1f3320; color: #9be59f; } .b-mid { background: #3a3312; color: #ffe07a; } .b-high { background: #3a1616; color: #ff9b9b; }
+ .risks { margin: 8px 0 0; padding-left: 18px; color: #b8bac6; } .r-high { color: #ff9b9b; } .r-mid { color: #ffe07a; }
+ footer { padding: 0 48px 48px; color: #6f7280; font-size: 13px; }
+</style></head><body>
+<header><h1>ppt_html 디자인 템플릿 20종</h1>
+<p>1920×1080 고정 스테이지 · 공통 런타임(_runtime) + 테마 CSS 변수 교체 · 썸네일을 누르면 미리보기 덱이 열립니다(→ 다음, ← 이전, M 모션 줄이기). <a href="contact-sheet.png" style="color:#9fc7ff">contact sheet PNG</a> · <a href="../README.md" style="color:#9fc7ff">카탈로그</a></p></header>
+<nav class="filters" aria-label="필터">
+ <button data-f="all" aria-pressed="true">전체</button><button data-f="kind:차용">차용</button><button data-f="kind:참고">참고</button><button data-f="kind:자체">자체</button>
+ <button data-f="risk:low">PPTX 위험 낮음</button><button data-f="risk:mid">중간</button><button data-f="risk:high">높음</button>
+</nav>
+<main>
+<article class="card" data-kind="참고" data-risk="low">
+  <a class="thumb" href="../corporate-navy/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../corporate-navy/preview.png" alt="코퍼레이트 네이비 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">01</span><code>corporate-navy</code><span class="kind k-참고">참고</span></div>
+  <h2>코퍼레이트 네이비 <small>Corporate Navy</small></h2>
+  <p class="use">기업 보고 · 경영 실적 · 이사회 보고</p><p class="mood">신뢰 · 단정 · 절제 · 전환 <b>fade</b> · 폰트 Pretendard Variable</p>
+  <div class="sw"><i style="background:#ffffff" title="--bg"></i><i style="background:#f3f6fa" title="--surface"></i><i style="background:#14213d" title="--text"></i><i style="background:#1f4e9c" title="--accent"></i><i style="background:#e8a33d" title="--accent-2"></i><i style="background:#2a9d8f" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md" target="_blank" rel="noopener">frontend-slides</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class='r-low'>특이 위험 요소 없음</li></ul><p class="obs">LibreOffice 실측: 거의 동일. 공통 이슈만 있음</p>
+    <img src="../corporate-navy/preview-sheet.png" alt="코퍼레이트 네이비 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../corporate-navy/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../corporate-navy/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../corporate-navy/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../corporate-navy/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="참고" data-risk="high">
+  <a class="thumb" href="../pitch-sunrise/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../pitch-sunrise/preview.png" alt="피치 선라이즈 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">02</span><code>pitch-sunrise</code><span class="kind k-참고">참고</span></div>
+  <h2>피치 선라이즈 <small>Pitch Sunrise</small></h2>
+  <p class="use">스타트업 피치덱 · 투자 제안 · 데모데이</p><p class="mood">에너지 · 낙관 · 대담 · 전환 <b>rise</b> · 폰트 SUIT Variable</p>
+  <div class="sw"><i style="background:#fff7f0" title="--bg"></i><i style="background:#ffffff" title="--surface"></i><i style="background:#2a1a14" title="--text"></i><i style="background:#ff5a36" title="--accent"></i><i style="background:#ffb238" title="--accent-2"></i><i style="background:#7a3cff" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md" target="_blank" rel="noopener">frontend-slides</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-low">box-shadow(단순)</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 표지 그라디언트 배경·반투명 원 유지(그림으로 들어감). 공통 이슈만 있음</p>
+    <img src="../pitch-sunrise/preview-sheet.png" alt="피치 선라이즈 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../pitch-sunrise/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../pitch-sunrise/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../pitch-sunrise/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../pitch-sunrise/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="high">
+  <a class="thumb" href="../dev-terminal/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../dev-terminal/preview.png" alt="데브 터미널 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">03</span><code>dev-terminal</code><span class="kind k-차용">차용</span></div>
+  <h2>데브 터미널 <small>Dev Terminal</small></h2>
+  <p class="use">테크 발표 · 개발자 컨퍼런스 · 기술 공유회</p><p class="mood">개발자 · 정밀 · 다크 · 전환 <b>wipe</b> · 폰트 JetBrains Mono, Nanum Gothic Coding</p>
+  <div class="sw"><i style="background:#282a36" title="--bg"></i><i style="background:#343746" title="--surface"></i><i style="background:#f8f8f2" title="--text"></i><i style="background:#50fa7b" title="--accent"></i><i style="background:#bd93f9" title="--accent-2"></i><i style="background:#ff79c6" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://draculatheme.com/spec" target="_blank" rel="noopener">Dracula color spec</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-mid">CSS 패턴 배경</li><li class="r-low">무한 반복 애니메이션</li><li class="r-mid">의사요소 텍스트 장식(::before/::after)</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 스캔라인 패턴 사라짐, 깜빡이는 커서는 정지, 제목 앞 &#x27;## &#x27; 의사요소 텍스트가 두 번 출력됨</p>
+    <img src="../dev-terminal/preview-sheet.png" alt="데브 터미널 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../dev-terminal/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../dev-terminal/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../dev-terminal/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../dev-terminal/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="자체" data-risk="low">
+  <a class="thumb" href="../minimal-mono/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../minimal-mono/preview.png" alt="미니멀 모노 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">04</span><code>minimal-mono</code><span class="kind k-자체">자체</span></div>
+  <h2>미니멀 모노 <small>Minimal Mono</small></h2>
+  <p class="use">디자인 리뷰 · 철학/원칙 발표 · 미니멀 키노트</p><p class="mood">여백 · 정적 · 모노톤 · 전환 <b>fade</b> · 폰트 Pretendard Variable</p>
+  <div class="sw"><i style="background:#fafafa" title="--bg"></i><i style="background:#fafafa" title="--surface"></i><i style="background:#111111" title="--text"></i><i style="background:#111111" title="--accent"></i><i style="background:#9a9a9a" title="--accent-2"></i><i style="background:#d4d4d4" title="--accent-3"></i></div>
+  <p class="src">출처: 자체 제작</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class='r-low'>특이 위험 요소 없음</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../minimal-mono/preview-sheet.png" alt="미니멀 모노 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../minimal-mono/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../minimal-mono/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../minimal-mono/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../minimal-mono/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="high">
+  <a class="thumb" href="../neon-cyber/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../neon-cyber/preview.png" alt="네온 사이버 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">05</span><code>neon-cyber</code><span class="kind k-차용">차용</span></div>
+  <h2>네온 사이버 <small>Neon Cyber</small></h2>
+  <p class="use">게임·e스포츠 · 야간 행사 · 해커톤 오프닝</p><p class="mood">미래적 · 강렬 · 다크 네온 · 전환 <b>zoom</b> · 폰트 Orbitron, Do Hyeon, Noto Sans KR</p>
+  <div class="sw"><i style="background:#0a0f1c" title="--bg"></i><i style="background:#10182b" title="--surface"></i><i style="background:#eafffb" title="--text"></i><i style="background:#00ffcc" title="--accent"></i><i style="background:#ff00aa" title="--accent-2"></i><i style="background:#ffe600" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md" target="_blank" rel="noopener">frontend-slides</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-mid">text-shadow/글로우</li><li class="r-mid">복잡한 box-shadow</li><li class="r-mid">CSS 패턴 배경</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 격자 패턴이 슬라이드 하단의 청록 그라디언트 띠로 잘못 렌더됨, 텍스트 네온 글로우·링 글로우 사라짐(테두리만 남음)</p>
+    <img src="../neon-cyber/preview-sheet.png" alt="네온 사이버 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../neon-cyber/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../neon-cyber/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../neon-cyber/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../neon-cyber/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="참고" data-risk="high">
+  <a class="thumb" href="../edu-pastel/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../edu-pastel/preview.png" alt="에듀 파스텔 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">06</span><code>edu-pastel</code><span class="kind k-참고">참고</span></div>
+  <h2>에듀 파스텔 <small>Edu Pastel</small></h2>
+  <p class="use">초중등 수업 · 교육 콘텐츠 · 키즈 프로그램</p><p class="mood">친근 · 밝음 · 놀이 · 전환 <b>slide</b> · 폰트 Jua, Gowun Dodum</p>
+  <div class="sw"><i style="background:#fff9ee" title="--bg"></i><i style="background:#ffffff" title="--surface"></i><i style="background:#3d3a4b" title="--text"></i><i style="background:#ff7aa2" title="--accent"></i><i style="background:#5bb8f5" title="--accent-2"></i><i style="background:#ffc94d" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md" target="_blank" rel="noopener">frontend-slides</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-mid">CSS 패턴 배경</li><li class="r-low">점선 테두리</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 점 패턴 배경 사라짐. 나머지 유지</p>
+    <img src="../edu-pastel/preview-sheet.png" alt="에듀 파스텔 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../edu-pastel/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../edu-pastel/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../edu-pastel/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../edu-pastel/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="low">
+  <a class="thumb" href="../editorial-magazine/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../editorial-magazine/preview.png" alt="에디토리얼 매거진 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">07</span><code>editorial-magazine</code><span class="kind k-차용">차용</span></div>
+  <h2>에디토리얼 매거진 <small>Editorial Magazine</small></h2>
+  <p class="use">브랜드 스토리 · 매거진형 리포트 · 문화 기획</p><p class="mood">문학적 · 고급 · 지면 · 전환 <b>fade</b> · 폰트 Noto Serif KR, Playfair Display, Pretendard Variable</p>
+  <div class="sw"><i style="background:#faf9f7" title="--bg"></i><i style="background:#f2efe9" title="--surface"></i><i style="background:#1a1a1a" title="--text"></i><i style="background:#c41e3a" title="--accent"></i><i style="background:#1a1a1a" title="--accent-2"></i><i style="background:#b89b72" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md" target="_blank" rel="noopener">frontend-slides</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../editorial-magazine/preview-sheet.png" alt="에디토리얼 매거진 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../editorial-magazine/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../editorial-magazine/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../editorial-magazine/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../editorial-magazine/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="참고" data-risk="high">
+  <a class="thumb" href="../retro-pixel/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../retro-pixel/preview.png" alt="레트로 픽셀 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">08</span><code>retro-pixel</code><span class="kind k-참고">참고</span></div>
+  <h2>레트로 픽셀 <small>Retro Pixel</small></h2>
+  <p class="use">게임 커뮤니티 · 레트로 테마 행사 · 동아리 발표</p><p class="mood">8비트 · 장난스러움 · 향수 · 전환 <b>wipe</b> · 폰트 Galmuri11, Press Start 2P</p>
+  <div class="sw"><i style="background:#232946" title="--bg"></i><i style="background:#2f3763" title="--surface"></i><i style="background:#fffffe" title="--text"></i><i style="background:#ffd23f" title="--accent"></i><i style="background:#ff5d73" title="--accent-2"></i><i style="background:#3ee6a5" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/lewislulu/html-ppt-skill/tree/main/assets/themes" target="_blank" rel="noopener">html-ppt-skill</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-mid">text-shadow/글로우</li><li class="r-low">box-shadow(단순)</li><li class="r-mid">CSS 패턴 배경</li><li class="r-mid">의사요소 텍스트 장식(::before/::after)</li></ul><p class="obs">LibreOffice 실측: 제목 픽셀 그림자(text-shadow)·스캔라인 사라짐. 카드 하드 섀도 유지</p>
+    <img src="../retro-pixel/preview-sheet.png" alt="레트로 픽셀 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../retro-pixel/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../retro-pixel/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../retro-pixel/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../retro-pixel/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="high">
+  <a class="thumb" href="../glass-aurora/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../glass-aurora/preview.png" alt="글래스 오로라 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">09</span><code>glass-aurora</code><span class="kind k-차용">차용</span></div>
+  <h2>글래스 오로라 <small>Glass Aurora</small></h2>
+  <p class="use">제품 런칭 · 앱 소개 · 디자인 쇼케이스</p><p class="mood">몽환 · 세련 · 반투명 · 전환 <b>rise</b> · 폰트 Pretendard Variable, Syne</p>
+  <div class="sw"><i style="background:#0b1024" title="--bg"></i><i style="background:rgba(255,255,255,.08)" title="--surface"></i><i style="background:#f2f4ff" title="--text"></i><i style="background:#7dd3fc" title="--accent"></i><i style="background:#c084fc" title="--accent-2"></i><i style="background:#f0abfc" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/lewislulu/html-ppt-skill/tree/main/assets/themes" target="_blank" rel="noopener">html-ppt-skill</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-high">backdrop-filter</li><li class="r-mid">복잡한 box-shadow</li><li class="r-mid">filter: blur</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 오로라 배경이 단색으로, 표지 그라디언트 오브 누락, 인용 슬라이드 오브가 검은 사각형으로, 유리 블러 사라짐 → PPTX 부적합</p>
+    <img src="../glass-aurora/preview-sheet.png" alt="글래스 오로라 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../glass-aurora/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../glass-aurora/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../glass-aurora/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../glass-aurora/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="low">
+  <a class="thumb" href="../brutal-block/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../brutal-block/preview.png" alt="브루탈 블록 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">10</span><code>brutal-block</code><span class="kind k-차용">차용</span></div>
+  <h2>브루탈 블록 <small>Brutal Block</small></h2>
+  <p class="use">크리에이티브 에이전시 · 해커톤 피치 · 캠페인 기획</p><p class="mood">거침 · 직설 · 고대비 · 전환 <b>slide</b> · 폰트 Black Han Sans, Noto Sans KR, Space Grotesk</p>
+  <div class="sw"><i style="background:#fffef0" title="--bg"></i><i style="background:#ffffff" title="--surface"></i><i style="background:#000000" title="--text"></i><i style="background:#ff5ca8" title="--accent"></i><i style="background:#ffd400" title="--accent-2"></i><i style="background:#3a7cff" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/lewislulu/html-ppt-skill/tree/main/assets/themes" target="_blank" rel="noopener">html-ppt-skill</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-low">box-shadow(단순)</li><li class="r-low">정적 회전(transform: rotate)</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 거의 동일(두꺼운 테두리·하드 섀도·회전 유지)</p>
+    <img src="../brutal-block/preview-sheet.png" alt="브루탈 블록 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../brutal-block/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../brutal-block/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../brutal-block/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../brutal-block/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="low">
+  <a class="thumb" href="../nordic-frost/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../nordic-frost/preview.png" alt="노르딕 프로스트 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">11</span><code>nordic-frost</code><span class="kind k-차용">차용</span></div>
+  <h2>노르딕 프로스트 <small>Nordic Frost</small></h2>
+  <p class="use">컨설팅 · 전략 보고 · 기획안 리뷰</p><p class="mood">차분 · 북유럽 · 냉정 · 전환 <b>slide</b> · 폰트 IBM Plex Sans KR</p>
+  <div class="sw"><i style="background:#eceff4" title="--bg"></i><i style="background:#e5e9f0" title="--surface"></i><i style="background:#2e3440" title="--text"></i><i style="background:#5e81ac" title="--accent"></i><i style="background:#88c0d0" title="--accent-2"></i><i style="background:#a3be8c" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/nordtheme/nord/blob/develop/src/nord.css" target="_blank" rel="noopener">Nord palette (src/nord.css)</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class='r-low'>특이 위험 요소 없음</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../nordic-frost/preview-sheet.png" alt="노르딕 프로스트 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../nordic-frost/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../nordic-frost/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../nordic-frost/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../nordic-frost/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="high">
+  <a class="thumb" href="../solar-paper/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../solar-paper/preview.png" alt="솔라 페이퍼 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">12</span><code>solar-paper</code><span class="kind k-차용">차용</span></div>
+  <h2>솔라 페이퍼 <small>Solar Paper</small></h2>
+  <p class="use">학술 발표 · 연구 세미나 · 논문 디펜스</p><p class="mood">학구적 · 따뜻한 종이 · 가독성 · 전환 <b>fade</b> · 폰트 Noto Serif KR, Noto Sans KR</p>
+  <div class="sw"><i style="background:#fdf6e3" title="--bg"></i><i style="background:#eee8d5" title="--surface"></i><i style="background:#073642" title="--text"></i><i style="background:#268bd2" title="--accent"></i><i style="background:#cb4b16" title="--accent-2"></i><i style="background:#859900" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/altercation/solarized" target="_blank" rel="noopener">Solarized palette (README 값)</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-mid">의사요소 텍스트 장식(::before/::after)</li></ul><p class="obs">LibreOffice 실측: 콜아웃의 반복 그라디언트 도판이 근사 이미지로 바뀜, 꼬리말 &#x27;§ &#x27; 의사요소가 두 번 출력됨</p>
+    <img src="../solar-paper/preview-sheet.png" alt="솔라 페이퍼 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../solar-paper/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../solar-paper/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../solar-paper/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../solar-paper/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="자체" data-risk="high">
+  <a class="thumb" href="../data-slate/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../data-slate/preview.png" alt="데이터 슬레이트 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">13</span><code>data-slate</code><span class="kind k-자체">자체</span></div>
+  <h2>데이터 슬레이트 <small>Data Slate</small></h2>
+  <p class="use">데이터 리포트 · KPI 대시보드 · 월간 지표 리뷰</p><p class="mood">분석적 · 다크 · 수치 중심 · 전환 <b>fade</b> · 폰트 Gothic A1, JetBrains Mono</p>
+  <div class="sw"><i style="background:#0e1420" title="--bg"></i><i style="background:#161e2e" title="--surface"></i><i style="background:#e6edf7" title="--text"></i><i style="background:#3ddc97" title="--accent"></i><i style="background:#4aa3ff" title="--accent-2"></i><i style="background:#ffb547" title="--accent-3"></i></div>
+  <p class="src">출처: 자체 제작</p>
+  <details><summary>PPTX 위험 <span class="badge b-high">높음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-high">그라디언트</li><li class="r-mid">CSS 패턴 배경</li></ul><p class="obs">LibreOffice 실측: 격자 패턴이 하단 그라디언트 띠로 잘못 렌더됨</p>
+    <img src="../data-slate/preview-sheet.png" alt="데이터 슬레이트 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../data-slate/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../data-slate/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../data-slate/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../data-slate/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="low">
+  <a class="thumb" href="../stage-black/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../stage-black/preview.png" alt="스테이지 블랙 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">14</span><code>stage-black</code><span class="kind k-차용">차용</span></div>
+  <h2>스테이지 블랙 <small>Stage Black</small></h2>
+  <p class="use">컨퍼런스 강연 · 대형 무대 키노트 · 오프닝 연설</p><p class="mood">대형 타이포 · 무대 · 집중 · 전환 <b>zoom</b> · 폰트 Pretendard Variable</p>
+  <div class="sw"><i style="background:#191919" title="--bg"></i><i style="background:#222222" title="--surface"></i><i style="background:#ffffff" title="--text"></i><i style="background:#42affa" title="--accent"></i><i style="background:#ffffff" title="--accent-2"></i><i style="background:#7cc8ff" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/hakimel/reveal.js/blob/master/css/theme/black.scss" target="_blank" rel="noopener">reveal.js</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class='r-low'>특이 위험 요소 없음</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../stage-black/preview-sheet.png" alt="스테이지 블랙 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../stage-black/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../stage-black/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../stage-black/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../stage-black/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="low">
+  <a class="thumb" href="../warm-seminar/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../warm-seminar/preview.png" alt="웜 세미나 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">15</span><code>warm-seminar</code><span class="kind k-차용">차용</span></div>
+  <h2>웜 세미나 <small>Warm Seminar</small></h2>
+  <p class="use">사내 워크숍 · 교육 세미나 · 온보딩</p><p class="mood">따뜻 · 차분 · 친절 · 전환 <b>slide</b> · 폰트 Sunflower, Noto Sans KR</p>
+  <div class="sw"><i style="background:#fff8e1" title="--bg"></i><i style="background:#fff2c7" title="--surface"></i><i style="background:#455a64" title="--text"></i><i style="background:#0288d1" title="--accent"></i><i style="background:#81d4fa" title="--accent-2"></i><i style="background:#ffb300" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/marp-team/marp-core/blob/main/themes/gaia.scss" target="_blank" rel="noopener">Marp Core</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../warm-seminar/preview-sheet.png" alt="웜 세미나 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../warm-seminar/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../warm-seminar/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../warm-seminar/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../warm-seminar/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="mid">
+  <a class="thumb" href="../pastel-mocha/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../pastel-mocha/preview.png" alt="파스텔 모카 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">16</span><code>pastel-mocha</code><span class="kind k-차용">차용</span></div>
+  <h2>파스텔 모카 <small>Pastel Mocha</small></h2>
+  <p class="use">크리에이티브 포트폴리오 · 디자인 리뷰 · 스튜디오 소개</p><p class="mood">부드러운 다크 · 파스텔 · 감성 · 전환 <b>rise</b> · 폰트 Hahmlet, Pretendard Variable</p>
+  <div class="sw"><i style="background:#1e1e2e" title="--bg"></i><i style="background:#313244" title="--surface"></i><i style="background:#cdd6f4" title="--text"></i><i style="background:#cba6f7" title="--accent"></i><i style="background:#f5c2e7" title="--accent-2"></i><i style="background:#94e2d5" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/catppuccin/palette/blob/main/palette.json" target="_blank" rel="noopener">Catppuccin palette (Mocha)</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-mid">중간</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-mid">비대칭 border-radius(블롭)</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 블롭(비대칭 모서리) 도형이 둥근 사각형으로 바뀜</p>
+    <img src="../pastel-mocha/preview-sheet.png" alt="파스텔 모카 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../pastel-mocha/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../pastel-mocha/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../pastel-mocha/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../pastel-mocha/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="자체" data-risk="mid">
+  <a class="thumb" href="../hanji-heritage/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../hanji-heritage/preview.png" alt="한지 헤리티지 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">17</span><code>hanji-heritage</code><span class="kind k-자체">자체</span></div>
+  <h2>한지 헤리티지 <small>Hanji Heritage</small></h2>
+  <p class="use">문화·공공 행사 · 전통 예술 · 지역 축제</p><p class="mood">전통 · 단아 · 오방색 · 전환 <b>fade</b> · 폰트 Song Myung, Gowun Batang</p>
+  <div class="sw"><i style="background:#f3ead8" title="--bg"></i><i style="background:#ece0c7" title="--surface"></i><i style="background:#1f1b16" title="--text"></i><i style="background:#b83b32" title="--accent"></i><i style="background:#2f4f86" title="--accent-2"></i><i style="background:#d9a521" title="--accent-3"></i></div>
+  <p class="src">출처: 자체 제작</p>
+  <details><summary>PPTX 위험 <span class="badge b-mid">중간</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-mid">SVG 데이터 URI 배경(노이즈)</li><li class="r-low">정적 회전(transform: rotate)</li><li class="r-mid">의사요소 텍스트 장식(::before/::after)</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 한지 노이즈 질감 약해짐, 도장 회전은 유지</p>
+    <img src="../hanji-heritage/preview-sheet.png" alt="한지 헤리티지 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../hanji-heritage/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../hanji-heritage/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../hanji-heritage/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../hanji-heritage/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="자체" data-risk="mid">
+  <a class="thumb" href="../eco-green/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../eco-green/preview.png" alt="에코 그린 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">18</span><code>eco-green</code><span class="kind k-자체">자체</span></div>
+  <h2>에코 그린 <small>Eco Green</small></h2>
+  <p class="use">ESG · 지속가능경영 보고 · 환경 캠페인</p><p class="mood">자연 · 건강 · 희망 · 전환 <b>rise</b> · 폰트 Noto Sans KR</p>
+  <div class="sw"><i style="background:#f4f8f1" title="--bg"></i><i style="background:#e6f0df" title="--surface"></i><i style="background:#1d3b2a" title="--text"></i><i style="background:#2e7d4f" title="--accent"></i><i style="background:#9cc63b" title="--accent-2"></i><i style="background:#f2b134" title="--accent-3"></i></div>
+  <p class="src">출처: 자체 제작</p>
+  <details><summary>PPTX 위험 <span class="badge b-mid">중간</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-mid">비대칭 border-radius(블롭)</li><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 블롭 도형이 둥근 사각형으로 바뀜</p>
+    <img src="../eco-green/preview-sheet.png" alt="에코 그린 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../eco-green/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../eco-green/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../eco-green/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../eco-green/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="자체" data-risk="mid">
+  <a class="thumb" href="../care-teal/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../care-teal/preview.png" alt="케어 틸 (고대비) 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">19</span><code>care-teal</code><span class="kind k-자체">자체</span></div>
+  <h2>케어 틸 (고대비) <small>Care Teal</small></h2>
+  <p class="use">헬스케어 · 공공기관 · 접근성 우선 발표</p><p class="mood">명료 · 신뢰 · 고대비(AA 이상) · 전환 <b>fade</b> · 폰트 Pretendard Variable</p>
+  <div class="sw"><i style="background:#ffffff" title="--bg"></i><i style="background:#eef7f6" title="--surface"></i><i style="background:#0b2530" title="--text"></i><i style="background:#00695c" title="--accent"></i><i style="background:#c2410c" title="--accent-2"></i><i style="background:#1d4ed8" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/yeun/open-color" target="_blank" rel="noopener">Open Color</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-mid">중간</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-mid">의사요소 텍스트 장식(::before/::after)</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../care-teal/preview-sheet.png" alt="케어 틸 (고대비) 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../care-teal/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../care-teal/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../care-teal/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../care-teal/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+<article class="card" data-kind="차용" data-risk="low">
+  <a class="thumb" href="../luxury-noir/preview.html" target="_blank" rel="noopener" title="미리보기 덱 열기"><img src="../luxury-noir/preview.png" alt="럭셔리 누아르 표지 미리보기" loading="lazy"></a>
+  <div class="body"><div class="top"><span class="no">20</span><code>luxury-noir</code><span class="kind k-차용">차용</span></div>
+  <h2>럭셔리 누아르 <small>Luxury Noir</small></h2>
+  <p class="use">프리미엄 브랜드 런칭 · VIP 초청 행사 · 갤러리</p><p class="mood">고급 · 고요 · 골드 · 전환 <b>fade</b> · 폰트 Cormorant Garamond, Nanum Myeongjo</p>
+  <div class="sw"><i style="background:#0f0f0f" title="--bg"></i><i style="background:#171615" title="--surface"></i><i style="background:#e8e4df" title="--text"></i><i style="background:#d4a574" title="--accent"></i><i style="background:#c9b896" title="--accent-2"></i><i style="background:#e8b4b8" title="--accent-3"></i></div>
+  <p class="src">출처: <a href="https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md" target="_blank" rel="noopener">frontend-slides</a> (MIT)</p>
+  <details><summary>PPTX 위험 <span class="badge b-low">낮음</span> · 7개 레이아웃 보기</summary>
+    <ul class="risks"><li class="r-low">애니메이션 근사 변환</li></ul><p class="obs">LibreOffice 실측: 거의 동일</p>
+    <img src="../luxury-noir/preview-sheet.png" alt="럭셔리 누아르 레이아웃 7종" loading="lazy">
+    <p class="links"><a href="../luxury-noir/preview.html" target="_blank" rel="noopener">덱 열기</a> · <a href="../luxury-noir/template.json" target="_blank" rel="noopener">template.json</a> · <a href="../luxury-noir/theme.css" target="_blank" rel="noopener">theme.css</a> · <a href="../luxury-noir/pptx-check.png" target="_blank" rel="noopener">PPTX 비교</a></p>
+  </details></div>
+</article>
+</main>
+<footer>생성: _tools/gallery.py · 렌더·PPTX 실측: 2026-12-09 KST 헤드리스 Chrome / dom-to-pptx 2.1.3 / LibreOffice</footer>
+<script>
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b)); const f = b.dataset.f;
+  document.querySelectorAll('.card').forEach(c => { const [k, v] = f.split(':'); c.hidden = f !== 'all' && c.dataset[k] !== v; });
+}));
+</script>
+</body></html>

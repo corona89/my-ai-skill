@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko" data-template="dev-terminal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>데브 터미널 (dev-terminal) — 미리보기 덱</title>
+<!-- 생성: _tools/build.py · 런타임 _runtime/deck.css+deck.js + 테마 theme.css · 키: → ␣ 다음 / ← 이전 / F 전체화면 / M 모션 줄이기 · ?export 정지 모드 -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="../_runtime/deck.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div id="viewport"><main id="stage">
+
+<section class="slide" data-layout="cover" aria-label="표지">
+  <div class="hero-shape pos-cover" data-morph="hero" data-anim="deco" style="--i:0"></div>
+  <div class="kicker" data-anim="kicker" style="--i:0">$ cat talk.md</div>
+  <h1 class="title hero" data-anim="title" style="--i:1">서버리스 엣지로<br>지연 시간 70% 줄이기</h1>
+  <p class="subtitle" data-anim="body" style="--i:2">레거시 API 게이트웨이를 엣지 런타임으로 옮긴 6개월의 기록</p>
+  <div class="meta" data-anim="body" style="--i:3"><span><b>발표</b> 플랫폼팀 박서준</span><span>2026. 12. 09</span></div>
+</section>
+
+<section class="slide" data-layout="toc" aria-label="목차">
+  <div class="hero-shape pos-toc" data-morph="hero" aria-hidden="true"></div>
+  <div class="kicker" data-anim="kicker" style="--i:0">Contents</div>
+  <h2 class="title" data-anim="title" style="--i:1">오늘 다룰 이야기</h2>
+  <ol class="toc"><li data-anim="body" style="--i:2"><span class="num">01</span><span>왜 엣지인가</span></li><li data-anim="body" style="--i:3"><span class="num">02</span><span>아키텍처</span></li><li data-anim="body" style="--i:4"><span class="num">03</span><span>마이그레이션 전략</span></li><li data-anim="body" style="--i:5"><span class="num">04</span><span>성능 측정</span></li><li data-anim="body" style="--i:6"><span class="num">05</span><span>회고</span></li></ol>
+  <div class="foot"><span>Edge 런타임 도입기</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="content" aria-label="본문">
+  <h2 class="title" data-anim="title" style="--i:0">왜 엣지로 옮겼나</h2>
+  <div class="row">
+    <ul class="bullets"><li data-anim="body" style="--i:1"><div><strong>p95 지연 480ms</strong> <span>— 해외 사용자 체감 저하</span></div></li><li data-anim="body" style="--i:2"><div><strong>콜드 스타트</strong> <span>— 피크 시간 장애 원인</span></div></li><li data-anim="body" style="--i:3"><div><strong>배포 40분</strong> <span>— 전 리전 순차 배포</span></div></li><li data-anim="body" style="--i:4"><div><strong>비용 증가</strong> <span>— 트래픽 대비 과도한 인스턴스</span></div></li></ul>
+    <aside class="card callout" data-anim="card" style="--i:5"><span class="tag">TL;DR</span><p class="lead">요청 경로를 사용자 가까이 옮기는 것이 가장 큰 최적화였다.</p></aside>
+  </div>
+  <div class="foot"><span>Edge 런타임 도입기</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="two-col" aria-label="2단 비교">
+  <h2 class="title" data-anim="title" style="--i:0">Before / After</h2>
+  <div class="cols"><div class="card" data-anim="card" style="--i:1"><h3>Before · 중앙 게이트웨이</h3><ul class="bullets"><li>단일 리전</li><li>p95 480ms</li><li>수동 스케일링</li></ul></div><div class="card" data-anim="card" style="--i:2"><h3>After · 엣지 런타임</h3><ul class="bullets"><li>32개 PoP</li><li>p95 140ms</li><li>요청 단위 과금</li></ul></div></div>
+  <div class="foot"><span>Edge 런타임 도입기</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="data" aria-label="데이터와 차트">
+  <h2 class="title" data-anim="title" style="--i:0">리전별 p95 지연(ms)</h2>
+  <div class="kpis"><div class="kpi card" data-anim="card" style="--i:1"><div class="v" data-count="70" data-suffix="%">70%</div><div class="l">p95 지연 감소</div></div><div class="kpi card" data-anim="card" style="--i:2"><div class="v" data-count="3" data-suffix="분">3분</div><div class="l">전체 배포 시간</div></div><div class="kpi card" data-anim="card" style="--i:3"><div class="v" data-count="41" data-suffix="%">41%</div><div class="l">인프라 비용 절감</div></div></div>
+  <div class="bars" data-anim="chart" role="img" aria-label="리전별 p95 지연(ms) 막대 차트"><div class="bar" style="--v:30;--j:0"><i></i><b>서울</b></div><div class="bar" style="--v:34;--j:1"><i></i><b>도쿄</b></div><div class="bar" style="--v:41;--j:2"><i></i><b>싱가포르</b></div><div class="bar" style="--v:55;--j:3"><i></i><b>프랑크푸르트</b></div><div class="bar" style="--v:62;--j:4"><i></i><b>버지니아</b></div><div class="bar" style="--v:70;--j:5"><i></i><b>상파울루</b></div></div>
+  <div class="foot"><span>Edge 런타임 도입기</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="quote" aria-label="인용">
+  <div class="hero-shape pos-quote" data-morph="hero" aria-hidden="true"></div>
+  <blockquote class="quote" data-anim="quote" style="--i:0"><span class="qmark" aria-hidden="true">“</span>측정하지 않은 최적화는<br>추측일 뿐이다.</blockquote>
+  <div class="cite" data-anim="body" style="--i:3">— 팀 회고 노트</div>
+  <div class="foot"><span>Edge 런타임 도입기</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="closing" aria-label="마무리">
+  <div class="hero-shape pos-closing" data-morph="hero" aria-hidden="true"></div>
+  <div class="kicker" data-anim="kicker" style="--i:0">Thank you</div>
+  <h1 class="title xl" data-anim="title" style="--i:1">Q&A</h1>
+  <p class="subtitle" data-anim="body" style="--i:2">github.com/example/edge-notes</p>
+</section>
+
+</main></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="status" role="status" aria-live="polite"></div>
+<script src="../_runtime/deck.js"></script>
+</body>
+</html>

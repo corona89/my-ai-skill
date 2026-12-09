@@ -1,0 +1,50 @@
+/* ppt_html 템플릿: hanji-heritage — 한지 헤리티지 (Hanji Heritage)
+ * 용도: 문화·공공 행사 · 전통 예술 · 지역 축제 / 분위기: 전통 · 단아 · 오방색
+ * 구분: 자체 — 자체 제작(한지 질감은 SVG 노이즈 필터, 오방색 계열 팔레트 자체 선정).
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #f3ead8;
+  --slide-bg: #f3ead8;
+  --surface: #ece0c7;
+  --text: #1f1b16;
+  --text-2: #5e5345;
+  --accent: #b83b32;
+  --accent-2: #2f4f86;
+  --accent-3: #d9a521;
+  --accent-ink: #f3ead8;
+  --border: #d6c6a6;
+  --chart-1: #b83b32;
+  --chart-2: #2f4f86;
+  --chart-3: #d9a521;
+  --chart-4: #1f1b16;
+  --font-display: "Song Myung", "Batang", serif;
+  --font-body: "Gowun Batang", "Batang", serif;
+  --fw-display: 400;
+  --fw-title: 400;
+  --fw-strong: 700;
+  --ls-display: 0.02em;
+  --kicker-transform: none;
+  --radius: 4px;
+  --radius-sm: 2px;
+  --card-bg: rgba(255,250,240,.6);
+  --card-border: 1px solid #d6c6a6;
+  --hero-bg: #b83b32;
+  --hero-radius: 18px;
+  --bg-pattern: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --bg-pattern-size: 300px 300px;
+  --transition: fade;
+  --vt-dur: .9s;
+  --dur: 1s;
+  --stagger: 140ms;
+  --anim-kicker: k-fade;
+  --anim-title: k-fade-down;
+  --anim-body: k-fade;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-blur-in;
+  --anim-deco: k-stamp;
+}
+.hero-shape.pos-cover { width: 300px; height: 300px; right: 220px; top: 330px; transform: rotate(-6deg); }
+.hero-shape.pos-cover::after { content: "결"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "Song Myung", serif; font-size: 170px; color: #f3ead8; }
+.kicker { color: var(--accent-2); border-left: 6px solid var(--accent); padding-left: 20px; }
+.bullets li::before { width: 14px; height: 14px; border-radius: 0; transform: translateY(-6px) rotate(45deg); }

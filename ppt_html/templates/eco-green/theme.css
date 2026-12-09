@@ -1,0 +1,37 @@
+/* ppt_html 템플릿: eco-green — 에코 그린 (Eco Green)
+ * 용도: ESG · 지속가능경영 보고 · 환경 캠페인 / 분위기: 자연 · 건강 · 희망
+ * 구분: 자체 — 자체 제작.
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #f4f8f1;
+  --slide-bg: #f4f8f1;
+  --surface: #e6f0df;
+  --text: #1d3b2a;
+  --text-2: #4f6b58;
+  --accent: #2e7d4f;
+  --accent-2: #9cc63b;
+  --accent-3: #f2b134;
+  --accent-ink: #ffffff;
+  --border: #cfe0c5;
+  --chart-4: #6fb7a8;
+  --font-display: "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-body: "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --fw-display: 900;
+  --fw-title: 700;
+  --radius: 32px;
+  --card-bg: #e6f0df;
+  --card-border: 0;
+  --hero-bg: #9cc63b;
+  --hero-radius: 62% 38% 55% 45% / 48% 60% 40% 52%;
+  --transition: rise;
+  --dur: .85s;
+  --anim-kicker: k-fade;
+  --anim-title: k-rise;
+  --anim-body: k-fade-up;
+  --anim-card: k-rise;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade-up;
+  --anim-deco: k-pop;
+}
+.slide[data-layout="cover"] { --slide-bg: #1d3b2a; --text: #f4f8f1; --text-2: #c4dbc0; --accent: #9cc63b; }
+.bullets li::before { border-radius: 50% 0; width: 22px; height: 22px; background: var(--accent-2); }

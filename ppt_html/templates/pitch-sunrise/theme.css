@@ -1,0 +1,42 @@
+/* ppt_html 템플릿: pitch-sunrise — 피치 선라이즈 (Pitch Sunrise)
+ * 용도: 스타트업 피치덱 · 투자 제안 · 데모데이 / 분위기: 에너지 · 낙관 · 대담
+ * 구분: 참고 — frontend-slides 'Bold Signal' 의 '대담한 색 카드 + 큰 숫자' 구성 아이디어만 참고. 팔레트·코드는 자체 제작.
+ * 출처: frontend-slides — STYLE_PRESETS.md <https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md> (MIT) Copyright (c) 2025 Zara Zhang
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #fff7f0;
+  --slide-bg: #fff7f0;
+  --surface: #ffffff;
+  --text: #2a1a14;
+  --text-2: #7a5a4c;
+  --accent: #ff5a36;
+  --accent-2: #ffb238;
+  --accent-3: #7a3cff;
+  --accent-ink: #ffffff;
+  --border: #f3d9c8;
+  --chart-4: #2a1a14;
+  --font-display: "SUIT Variable", "Malgun Gothic", sans-serif;
+  --font-body: "SUIT Variable", "Malgun Gothic", sans-serif;
+  --fw-display: 900;
+  --fw-title: 800;
+  --radius: 28px;
+  --card-bg: #ffffff;
+  --card-border: 0;
+  --card-shadow: 0 18px 40px rgba(255,90,54,.14);
+  --fs-hero: 136px;
+  --fs-kpi: 120px;
+  --hero-bg: linear-gradient(135deg,#ff5a36,#ffb238);
+  --transition: rise;
+  --dur: .75s;
+  --anim-kicker: k-fade-right;
+  --anim-title: k-rise;
+  --anim-body: k-fade-up;
+  --anim-card: k-pop;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-zoom-in;
+  --anim-deco: k-pop;
+}
+.slide[data-layout="cover"] { --slide-bg: linear-gradient(135deg,#ff5a36 0%,#ff8a3d 55%,#ffb238 100%); --text: #fff; --text-2: rgba(255,255,255,.86); --accent: #2a1a14; }
+.slide[data-layout="cover"] .hero-shape { background: #fff; opacity: .16; }
+.slide[data-layout="closing"] { --slide-bg: #2a1a14; --text: #fff; --text-2: #e7c9b8; }
+.kpi { border-top: 8px solid var(--accent); }

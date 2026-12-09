@@ -1,0 +1,42 @@
+/* ppt_html 템플릿: corporate-navy — 코퍼레이트 네이비 (Corporate Navy)
+ * 용도: 기업 보고 · 경영 실적 · 이사회 보고 / 분위기: 신뢰 · 단정 · 절제
+ * 구분: 참고 — frontend-slides 'Electric Studio' 의 분할 패널 아이디어만 참고. 색·코드는 자체 제작.
+ * 출처: frontend-slides — STYLE_PRESETS.md <https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md> (MIT) Copyright (c) 2025 Zara Zhang
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #ffffff;
+  --slide-bg: #ffffff;
+  --surface: #f3f6fa;
+  --text: #14213d;
+  --text-2: #566479;
+  --accent: #1f4e9c;
+  --accent-2: #e8a33d;
+  --accent-3: #2a9d8f;
+  --accent-ink: #ffffff;
+  --border: #d9e1ec;
+  --chart-4: #9fb3cf;
+  --font-display: "Pretendard Variable", "Malgun Gothic", sans-serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", sans-serif;
+  --radius: 10px;
+  --radius-sm: 4px;
+  --card-bg: #f3f6fa;
+  --card-border: 1px solid #d9e1ec;
+  --hero-bg: #e8a33d;
+  --hero-radius: 0;
+  --rule: 6px solid #1f4e9c;
+  --ls-kicker: .14em;
+  --transition: fade;
+  --dur: .7s;
+  --anim-kicker: k-fade-right;
+  --anim-title: k-fade-up;
+  --anim-body: k-fade-up;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade-up;
+  --anim-deco: k-wipe-up;
+}
+.slide[data-layout="cover"], .slide[data-layout="closing"] { --slide-bg: #14213d; --text: #ffffff; --text-2: #b8c4d9; --accent: #e8a33d; }
+.slide[data-layout="cover"] .hero-shape { width: 520px; height: 1080px; top: 0; right: 0; background: #1f4e9c; }
+.slide[data-layout="closing"] .hero-shape { width: 640px; height: 1080px; top: 0; right: 0; opacity: 1; background: #1f4e9c; }
+.slide:not([data-layout="cover"]):not([data-layout="closing"])::after { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 14px; background: #1f4e9c; }
+.title { border: 0; }

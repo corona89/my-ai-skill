@@ -1,0 +1,50 @@
+/* ppt_html 템플릿: editorial-magazine — 에디토리얼 매거진 (Editorial Magazine)
+ * 용도: 브랜드 스토리 · 매거진형 리포트 · 문화 기획 / 분위기: 문학적 · 고급 · 지면
+ * 구분: 차용 — frontend-slides 'Paper & Ink' 프리셋의 색(웜 크림 #faf9f7 · 차콜 #1a1a1a · 크림슨 #c41e3a)과 '드롭캡·풀쿼트·가는 가로선' 시그니처를 차용(MIT).
+ * 출처: frontend-slides — STYLE_PRESETS.md <https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md> (MIT) Copyright (c) 2025 Zara Zhang
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #faf9f7;
+  --slide-bg: #faf9f7;
+  --surface: #f2efe9;
+  --text: #1a1a1a;
+  --text-2: #5a5550;
+  --accent: #c41e3a;
+  --accent-2: #1a1a1a;
+  --accent-3: #b89b72;
+  --accent-ink: #ffffff;
+  --border: #d8d2c8;
+  --chart-1: #1a1a1a;
+  --chart-2: #c41e3a;
+  --chart-3: #b89b72;
+  --chart-4: #a39e97;
+  --font-display: "Playfair Display", "Noto Serif KR", "Batang", serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", sans-serif;
+  --fw-display: 900;
+  --fw-title: 900;
+  --ls-display: -0.02em;
+  --radius: 0;
+  --radius-sm: 0;
+  --card-bg: transparent;
+  --card-border: 0;
+  --card-pad: 36px 0 0;
+  --hero-bg: #c41e3a;
+  --hero-radius: 0;
+  --rule: 1px solid #1a1a1a;
+  --transition: fade;
+  --dur: .9s;
+  --anim-kicker: k-fade;
+  --anim-title: k-wipe-up;
+  --anim-body: k-fade-up;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-blur-in;
+  --anim-deco: k-wipe-right;
+}
+.kicker { font-family: "Playfair Display", serif; font-style: italic; text-transform: none; letter-spacing: .02em; color: var(--accent); border-bottom: 1px solid #1a1a1a; padding-bottom: 14px; }
+.card { border-top: 1px solid #1a1a1a !important; }
+.cols { column-gap: 0; } .cols .card + .card { border-left: 1px solid #d8d2c8 !important; padding-left: 60px; }
+.bullets li:first-child strong::first-letter { font-family: "Playfair Display", serif; font-size: 1.6em; color: var(--accent); }
+.bullets li::before { display: none; }
+.quote { font-style: italic; }
+.hero-shape.pos-cover { width: 420px; height: 600px; top: 240px; }

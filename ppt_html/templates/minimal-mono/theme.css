@@ -1,0 +1,49 @@
+/* ppt_html 템플릿: minimal-mono — 미니멀 모노 (Minimal Mono)
+ * 용도: 디자인 리뷰 · 철학/원칙 발표 · 미니멀 키노트 / 분위기: 여백 · 정적 · 모노톤
+ * 구분: 자체 — 자체 제작. (frontend-slides 의 'DO NOT USE: 의미 없는 그림자·글래스' 원칙만 일반 지침으로 참고)
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #fafafa;
+  --slide-bg: #fafafa;
+  --surface: #fafafa;
+  --text: #111111;
+  --text-2: #6b6b6b;
+  --accent: #111111;
+  --accent-2: #9a9a9a;
+  --accent-3: #d4d4d4;
+  --accent-ink: #fafafa;
+  --border: #e2e2e2;
+  --chart-1: #111111;
+  --chart-2: #6b6b6b;
+  --chart-3: #a3a3a3;
+  --chart-4: #d4d4d4;
+  --font-display: "Pretendard Variable", "Malgun Gothic", sans-serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", sans-serif;
+  --fw-display: 700;
+  --fw-title: 600;
+  --fw-body: 300;
+  --pad-x: 200px;
+  --pad-y: 140px;
+  --radius: 0;
+  --radius-sm: 0;
+  --card-bg: transparent;
+  --card-border: 0;
+  --card-pad: 40px 0 0;
+  --hero-bg: transparent;
+  --hero-border: 2px solid #111;
+  --rule: 2px solid #111;
+  --transition: fade;
+  --dur: .9s;
+  --stagger: 120ms;
+  --dist: 24px;
+  --anim-kicker: k-fade;
+  --anim-title: k-fade-up;
+  --anim-body: k-fade;
+  --anim-card: k-fade;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade;
+  --anim-deco: k-fade;
+}
+.card { border-top: 2px solid #111 !important; }
+.bullets li::before { width: 28px; height: 2px; border-radius: 0; background: #111; transform: translateY(-12px); }
+.kicker { color: #6b6b6b; }

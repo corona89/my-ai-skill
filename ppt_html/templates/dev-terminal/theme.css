@@ -1,0 +1,60 @@
+/* ppt_html 템플릿: dev-terminal — 데브 터미널 (Dev Terminal)
+ * 용도: 테크 발표 · 개발자 컨퍼런스 · 기술 공유회 / 분위기: 개발자 · 정밀 · 다크
+ * 구분: 차용 — Dracula 공식 색상 스펙(MIT)의 색 값을 차용. 레이아웃·코드는 자체 제작. 이름에 'Dracula' 는 쓰지 않음.
+ * 출처: Dracula color spec <https://draculatheme.com/spec> (MIT) Copyright (c) 2023 Dracula Theme (github.com/dracula/dracula-theme LICENSE)
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #282a36;
+  --slide-bg: #282a36;
+  --surface: #343746;
+  --text: #f8f8f2;
+  --text-2: #a7acc7;
+  --accent: #50fa7b;
+  --accent-2: #bd93f9;
+  --accent-3: #ff79c6;
+  --accent-ink: #282a36;
+  --border: #44475a;
+  --chart-1: #bd93f9;
+  --chart-2: #ff79c6;
+  --chart-3: #8be9fd;
+  --chart-4: #ffb86c;
+  --font-display: "JetBrains Mono", "Nanum Gothic Coding", monospace;
+  --font-body: "Nanum Gothic Coding", "JetBrains Mono", monospace;
+  --fw-display: 800;
+  --fw-title: 700;
+  --ls-display: -0.02em;
+  --kicker-transform: none;
+  --ls-kicker: 0;
+  --fs-hero: 96px;
+  --fs-h2: 64px;
+  --fs-body: 38px;
+  --radius: 10px;
+  --radius-sm: 2px;
+  --card-bg: #21222c;
+  --card-border: 1px solid #44475a;
+  --hero-bg: #bd93f9;
+  --hero-radius: 18px;
+  --bg-pattern: linear-gradient(rgba(248,248,242,.035) 1px, transparent 1px);
+  --bg-pattern-size: 100% 6px;
+  --transition: wipe;
+  --dur: .7s;
+  --ease: cubic-bezier(.2,.8,.2,1);
+  --anim-kicker: k-type;
+  --anim-title: k-type;
+  --anim-body: k-fade-right;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-type;
+  --anim-deco: k-zoom-in;
+}
+.slide.is-active .title[data-anim] { animation-timing-function: steps(28, end); }
+.title.hero::after { content: "▍"; color: var(--accent); animation: blink 1s steps(1) infinite; margin-left: 8px; }
+@keyframes blink { 50% { opacity: 0; } }
+.title:not(.hero):not(.xl)::before { content: "## "; color: var(--accent-2); }
+.card::before { content: "● ● ●"; display: block; color: #6272a4; font-size: 22px; letter-spacing: 6px; margin: -16px 0 22px; }
+.bullets li::before { content: ">"; width: auto; height: auto; background: none; color: var(--accent); transform: none; font-weight: 700; }
+.toc .num { min-width: 150px; }
+.toc .num::before { content: "0x"; color: #6272a4; font-size: .6em; }
+.slide[data-layout="cover"] .hero-shape { width: 400px; height: 400px; top: 340px; }
+@media (prefers-reduced-motion: reduce) { .title.hero::after { animation: none; } }
+html.reduce-motion .title.hero::after { animation: none; }

@@ -1,0 +1,535 @@
+{
+  "schema": "ppt_html.templates/v0.1",
+  "generated": "2026-12-09 KST",
+  "runtime": {
+    "css": "_runtime/deck.css",
+    "js": "_runtime/deck.js"
+  },
+  "layouts": [
+    {
+      "id": "cover",
+      "name": "표지",
+      "markup": "section.slide[data-layout=cover] > .hero-shape.pos-cover[data-morph=hero] + .kicker + h1.title.hero + p.subtitle + .meta"
+    },
+    {
+      "id": "toc",
+      "name": "목차",
+      "markup": "section.slide[data-layout=toc] > .kicker + h2.title + ol.toc > li > span.num + span"
+    },
+    {
+      "id": "content",
+      "name": "본문",
+      "markup": "section.slide[data-layout=content] > h2.title + .row > ul.bullets + aside.card.callout"
+    },
+    {
+      "id": "two-col",
+      "name": "2단 비교",
+      "markup": "section.slide[data-layout=two-col] > h2.title + .cols > .card*2 (h3 + ul.bullets)"
+    },
+    {
+      "id": "data",
+      "name": "데이터·차트",
+      "markup": "section.slide[data-layout=data] > h2.title + .kpis > .kpi.card*3 (.v[data-count] + .l) + .bars[data-anim=chart] > .bar[style=--v:NN]*N"
+    },
+    {
+      "id": "quote",
+      "name": "인용",
+      "markup": "section.slide[data-layout=quote] > blockquote.quote + .cite"
+    },
+    {
+      "id": "closing",
+      "name": "마무리",
+      "markup": "section.slide[data-layout=closing] > .hero-shape.pos-closing[data-morph=hero] + .kicker + h1.title.xl + p.subtitle"
+    }
+  ],
+  "anim_names": [
+    "k-blur-in",
+    "k-drop",
+    "k-fade",
+    "k-fade-down",
+    "k-fade-left",
+    "k-fade-right",
+    "k-fade-up",
+    "k-flip-up",
+    "k-glitch",
+    "k-grow-x",
+    "k-grow-y",
+    "k-pixel",
+    "k-pop",
+    "k-rise",
+    "k-skew-in",
+    "k-stamp",
+    "k-type",
+    "k-wipe-right",
+    "k-wipe-up",
+    "k-zoom-in"
+  ],
+  "pptx_anim_map": {
+    "k-fade": "fade-in",
+    "k-fade-up": "fly-in to-up",
+    "k-fade-down": "fly-in to-down",
+    "k-fade-left": "fly-in to-left",
+    "k-fade-right": "fly-in to-right",
+    "k-zoom-in": "zoom-in",
+    "k-pop": "zoom-in",
+    "k-blur-in": "fade-in",
+    "k-wipe-right": "wipe-in to-right",
+    "k-wipe-up": "wipe-in to-up",
+    "k-flip-up": "split-in horizontal",
+    "k-glitch": "appear",
+    "k-stamp": "zoom-in",
+    "k-type": "wipe-in to-right",
+    "k-grow-x": "wipe-in to-right",
+    "k-grow-y": "wipe-in to-up",
+    "k-drop": "bounce-in",
+    "k-skew-in": "fly-in to-right",
+    "k-pixel": "checkerboard-in",
+    "k-rise": "fly-in to-up"
+  },
+  "pptx_transition_map": {
+    "fade": "slide-transition-fade",
+    "slide": "slide-transition-push",
+    "rise": "slide-transition-cover",
+    "zoom": "slide-transition-zoom",
+    "wipe": "slide-transition-wipe",
+    "none": ""
+  },
+  "templates": [
+    {
+      "id": "corporate-navy",
+      "name": "코퍼레이트 네이비",
+      "name_en": "Corporate Navy",
+      "use": "기업 보고 · 경영 실적 · 이사회 보고",
+      "mood": "신뢰 · 단정 · 절제",
+      "kind": "참고",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Pretendard Variable"
+      ],
+      "transition": "fade",
+      "pptx_risk": "low",
+      "path": "corporate-navy/",
+      "theme": "corporate-navy/theme.css",
+      "meta": "corporate-navy/template.json",
+      "preview": "corporate-navy/preview.html",
+      "screenshot": "corporate-navy/preview.png"
+    },
+    {
+      "id": "pitch-sunrise",
+      "name": "피치 선라이즈",
+      "name_en": "Pitch Sunrise",
+      "use": "스타트업 피치덱 · 투자 제안 · 데모데이",
+      "mood": "에너지 · 낙관 · 대담",
+      "kind": "참고",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "SUIT Variable"
+      ],
+      "transition": "rise",
+      "pptx_risk": "high",
+      "path": "pitch-sunrise/",
+      "theme": "pitch-sunrise/theme.css",
+      "meta": "pitch-sunrise/template.json",
+      "preview": "pitch-sunrise/preview.html",
+      "screenshot": "pitch-sunrise/preview.png"
+    },
+    {
+      "id": "dev-terminal",
+      "name": "데브 터미널",
+      "name_en": "Dev Terminal",
+      "use": "테크 발표 · 개발자 컨퍼런스 · 기술 공유회",
+      "mood": "개발자 · 정밀 · 다크",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "JetBrains Mono",
+        "Nanum Gothic Coding"
+      ],
+      "transition": "wipe",
+      "pptx_risk": "high",
+      "path": "dev-terminal/",
+      "theme": "dev-terminal/theme.css",
+      "meta": "dev-terminal/template.json",
+      "preview": "dev-terminal/preview.html",
+      "screenshot": "dev-terminal/preview.png"
+    },
+    {
+      "id": "minimal-mono",
+      "name": "미니멀 모노",
+      "name_en": "Minimal Mono",
+      "use": "디자인 리뷰 · 철학/원칙 발표 · 미니멀 키노트",
+      "mood": "여백 · 정적 · 모노톤",
+      "kind": "자체",
+      "licenses": [
+        "자체"
+      ],
+      "fonts": [
+        "Pretendard Variable"
+      ],
+      "transition": "fade",
+      "pptx_risk": "low",
+      "path": "minimal-mono/",
+      "theme": "minimal-mono/theme.css",
+      "meta": "minimal-mono/template.json",
+      "preview": "minimal-mono/preview.html",
+      "screenshot": "minimal-mono/preview.png"
+    },
+    {
+      "id": "neon-cyber",
+      "name": "네온 사이버",
+      "name_en": "Neon Cyber",
+      "use": "게임·e스포츠 · 야간 행사 · 해커톤 오프닝",
+      "mood": "미래적 · 강렬 · 다크 네온",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Orbitron",
+        "Do Hyeon",
+        "Noto Sans KR"
+      ],
+      "transition": "zoom",
+      "pptx_risk": "high",
+      "path": "neon-cyber/",
+      "theme": "neon-cyber/theme.css",
+      "meta": "neon-cyber/template.json",
+      "preview": "neon-cyber/preview.html",
+      "screenshot": "neon-cyber/preview.png"
+    },
+    {
+      "id": "edu-pastel",
+      "name": "에듀 파스텔",
+      "name_en": "Edu Pastel",
+      "use": "초중등 수업 · 교육 콘텐츠 · 키즈 프로그램",
+      "mood": "친근 · 밝음 · 놀이",
+      "kind": "참고",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Jua",
+        "Gowun Dodum"
+      ],
+      "transition": "slide",
+      "pptx_risk": "high",
+      "path": "edu-pastel/",
+      "theme": "edu-pastel/theme.css",
+      "meta": "edu-pastel/template.json",
+      "preview": "edu-pastel/preview.html",
+      "screenshot": "edu-pastel/preview.png"
+    },
+    {
+      "id": "editorial-magazine",
+      "name": "에디토리얼 매거진",
+      "name_en": "Editorial Magazine",
+      "use": "브랜드 스토리 · 매거진형 리포트 · 문화 기획",
+      "mood": "문학적 · 고급 · 지면",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Noto Serif KR",
+        "Playfair Display",
+        "Pretendard Variable"
+      ],
+      "transition": "fade",
+      "pptx_risk": "low",
+      "path": "editorial-magazine/",
+      "theme": "editorial-magazine/theme.css",
+      "meta": "editorial-magazine/template.json",
+      "preview": "editorial-magazine/preview.html",
+      "screenshot": "editorial-magazine/preview.png"
+    },
+    {
+      "id": "retro-pixel",
+      "name": "레트로 픽셀",
+      "name_en": "Retro Pixel",
+      "use": "게임 커뮤니티 · 레트로 테마 행사 · 동아리 발표",
+      "mood": "8비트 · 장난스러움 · 향수",
+      "kind": "참고",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Galmuri11",
+        "Press Start 2P"
+      ],
+      "transition": "wipe",
+      "pptx_risk": "high",
+      "path": "retro-pixel/",
+      "theme": "retro-pixel/theme.css",
+      "meta": "retro-pixel/template.json",
+      "preview": "retro-pixel/preview.html",
+      "screenshot": "retro-pixel/preview.png"
+    },
+    {
+      "id": "glass-aurora",
+      "name": "글래스 오로라",
+      "name_en": "Glass Aurora",
+      "use": "제품 런칭 · 앱 소개 · 디자인 쇼케이스",
+      "mood": "몽환 · 세련 · 반투명",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Pretendard Variable",
+        "Syne"
+      ],
+      "transition": "rise",
+      "pptx_risk": "high",
+      "path": "glass-aurora/",
+      "theme": "glass-aurora/theme.css",
+      "meta": "glass-aurora/template.json",
+      "preview": "glass-aurora/preview.html",
+      "screenshot": "glass-aurora/preview.png"
+    },
+    {
+      "id": "brutal-block",
+      "name": "브루탈 블록",
+      "name_en": "Brutal Block",
+      "use": "크리에이티브 에이전시 · 해커톤 피치 · 캠페인 기획",
+      "mood": "거침 · 직설 · 고대비",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Black Han Sans",
+        "Noto Sans KR",
+        "Space Grotesk"
+      ],
+      "transition": "slide",
+      "pptx_risk": "low",
+      "path": "brutal-block/",
+      "theme": "brutal-block/theme.css",
+      "meta": "brutal-block/template.json",
+      "preview": "brutal-block/preview.html",
+      "screenshot": "brutal-block/preview.png"
+    },
+    {
+      "id": "nordic-frost",
+      "name": "노르딕 프로스트",
+      "name_en": "Nordic Frost",
+      "use": "컨설팅 · 전략 보고 · 기획안 리뷰",
+      "mood": "차분 · 북유럽 · 냉정",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "IBM Plex Sans KR"
+      ],
+      "transition": "slide",
+      "pptx_risk": "low",
+      "path": "nordic-frost/",
+      "theme": "nordic-frost/theme.css",
+      "meta": "nordic-frost/template.json",
+      "preview": "nordic-frost/preview.html",
+      "screenshot": "nordic-frost/preview.png"
+    },
+    {
+      "id": "solar-paper",
+      "name": "솔라 페이퍼",
+      "name_en": "Solar Paper",
+      "use": "학술 발표 · 연구 세미나 · 논문 디펜스",
+      "mood": "학구적 · 따뜻한 종이 · 가독성",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Noto Serif KR",
+        "Noto Sans KR"
+      ],
+      "transition": "fade",
+      "pptx_risk": "high",
+      "path": "solar-paper/",
+      "theme": "solar-paper/theme.css",
+      "meta": "solar-paper/template.json",
+      "preview": "solar-paper/preview.html",
+      "screenshot": "solar-paper/preview.png"
+    },
+    {
+      "id": "data-slate",
+      "name": "데이터 슬레이트",
+      "name_en": "Data Slate",
+      "use": "데이터 리포트 · KPI 대시보드 · 월간 지표 리뷰",
+      "mood": "분석적 · 다크 · 수치 중심",
+      "kind": "자체",
+      "licenses": [
+        "자체"
+      ],
+      "fonts": [
+        "Gothic A1",
+        "JetBrains Mono"
+      ],
+      "transition": "fade",
+      "pptx_risk": "high",
+      "path": "data-slate/",
+      "theme": "data-slate/theme.css",
+      "meta": "data-slate/template.json",
+      "preview": "data-slate/preview.html",
+      "screenshot": "data-slate/preview.png"
+    },
+    {
+      "id": "stage-black",
+      "name": "스테이지 블랙",
+      "name_en": "Stage Black",
+      "use": "컨퍼런스 강연 · 대형 무대 키노트 · 오프닝 연설",
+      "mood": "대형 타이포 · 무대 · 집중",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Pretendard Variable"
+      ],
+      "transition": "zoom",
+      "pptx_risk": "low",
+      "path": "stage-black/",
+      "theme": "stage-black/theme.css",
+      "meta": "stage-black/template.json",
+      "preview": "stage-black/preview.html",
+      "screenshot": "stage-black/preview.png"
+    },
+    {
+      "id": "warm-seminar",
+      "name": "웜 세미나",
+      "name_en": "Warm Seminar",
+      "use": "사내 워크숍 · 교육 세미나 · 온보딩",
+      "mood": "따뜻 · 차분 · 친절",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Sunflower",
+        "Noto Sans KR"
+      ],
+      "transition": "slide",
+      "pptx_risk": "low",
+      "path": "warm-seminar/",
+      "theme": "warm-seminar/theme.css",
+      "meta": "warm-seminar/template.json",
+      "preview": "warm-seminar/preview.html",
+      "screenshot": "warm-seminar/preview.png"
+    },
+    {
+      "id": "pastel-mocha",
+      "name": "파스텔 모카",
+      "name_en": "Pastel Mocha",
+      "use": "크리에이티브 포트폴리오 · 디자인 리뷰 · 스튜디오 소개",
+      "mood": "부드러운 다크 · 파스텔 · 감성",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Hahmlet",
+        "Pretendard Variable"
+      ],
+      "transition": "rise",
+      "pptx_risk": "mid",
+      "path": "pastel-mocha/",
+      "theme": "pastel-mocha/theme.css",
+      "meta": "pastel-mocha/template.json",
+      "preview": "pastel-mocha/preview.html",
+      "screenshot": "pastel-mocha/preview.png"
+    },
+    {
+      "id": "hanji-heritage",
+      "name": "한지 헤리티지",
+      "name_en": "Hanji Heritage",
+      "use": "문화·공공 행사 · 전통 예술 · 지역 축제",
+      "mood": "전통 · 단아 · 오방색",
+      "kind": "자체",
+      "licenses": [
+        "자체"
+      ],
+      "fonts": [
+        "Song Myung",
+        "Gowun Batang"
+      ],
+      "transition": "fade",
+      "pptx_risk": "mid",
+      "path": "hanji-heritage/",
+      "theme": "hanji-heritage/theme.css",
+      "meta": "hanji-heritage/template.json",
+      "preview": "hanji-heritage/preview.html",
+      "screenshot": "hanji-heritage/preview.png"
+    },
+    {
+      "id": "eco-green",
+      "name": "에코 그린",
+      "name_en": "Eco Green",
+      "use": "ESG · 지속가능경영 보고 · 환경 캠페인",
+      "mood": "자연 · 건강 · 희망",
+      "kind": "자체",
+      "licenses": [
+        "자체"
+      ],
+      "fonts": [
+        "Noto Sans KR"
+      ],
+      "transition": "rise",
+      "pptx_risk": "mid",
+      "path": "eco-green/",
+      "theme": "eco-green/theme.css",
+      "meta": "eco-green/template.json",
+      "preview": "eco-green/preview.html",
+      "screenshot": "eco-green/preview.png"
+    },
+    {
+      "id": "care-teal",
+      "name": "케어 틸 (고대비)",
+      "name_en": "Care Teal",
+      "use": "헬스케어 · 공공기관 · 접근성 우선 발표",
+      "mood": "명료 · 신뢰 · 고대비(AA 이상)",
+      "kind": "자체",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Pretendard Variable"
+      ],
+      "transition": "fade",
+      "pptx_risk": "mid",
+      "path": "care-teal/",
+      "theme": "care-teal/theme.css",
+      "meta": "care-teal/template.json",
+      "preview": "care-teal/preview.html",
+      "screenshot": "care-teal/preview.png"
+    },
+    {
+      "id": "luxury-noir",
+      "name": "럭셔리 누아르",
+      "name_en": "Luxury Noir",
+      "use": "프리미엄 브랜드 런칭 · VIP 초청 행사 · 갤러리",
+      "mood": "고급 · 고요 · 골드",
+      "kind": "차용",
+      "licenses": [
+        "MIT"
+      ],
+      "fonts": [
+        "Cormorant Garamond",
+        "Nanum Myeongjo"
+      ],
+      "transition": "fade",
+      "pptx_risk": "low",
+      "path": "luxury-noir/",
+      "theme": "luxury-noir/theme.css",
+      "meta": "luxury-noir/template.json",
+      "preview": "luxury-noir/preview.html",
+      "screenshot": "luxury-noir/preview.png"
+    }
+  ]
+}

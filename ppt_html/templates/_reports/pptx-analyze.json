@@ -1,0 +1,522 @@
+{
+  "corporate-navy": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 22,
+    "shapes_static": 101,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      16,
+      0,
+      0
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 99,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 95347
+  },
+  "pitch-sunrise": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 32,
+    "shapes_static": 92,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      1,
+      6,
+      1,
+      0,
+      22,
+      1,
+      1
+    ],
+    "transitions": [
+      "cover"
+    ],
+    "entrance_effects": 102,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 1699482
+  },
+  "dev-terminal": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 32,
+    "shapes_static": 112,
+    "text_runs": 117,
+    "pictures_per_slide": [
+      1,
+      6,
+      2,
+      1,
+      20,
+      1,
+      1
+    ],
+    "transitions": [
+      "wipe"
+    ],
+    "entrance_effects": 115,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 201565
+  },
+  "minimal-mono": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 12,
+    "shapes_static": 100,
+    "text_runs": 73,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      2,
+      4,
+      0,
+      0
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 91,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 81988
+  },
+  "neon-cyber": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 29,
+    "shapes_static": 96,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      1,
+      6,
+      2,
+      1,
+      17,
+      1,
+      1
+    ],
+    "transitions": [
+      "zoom"
+    ],
+    "entrance_effects": 99,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 371107
+  },
+  "edu-pastel": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 25,
+    "shapes_static": 96,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      19,
+      0,
+      0
+    ],
+    "transitions": [
+      "push"
+    ],
+    "entrance_effects": 99,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 122323
+  },
+  "editorial-magazine": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 15,
+    "shapes_static": 92,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      1,
+      6,
+      1,
+      2,
+      4,
+      0,
+      1
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 85,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 89139
+  },
+  "retro-pixel": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 14,
+    "shapes_static": 101,
+    "text_runs": 90,
+    "pictures_per_slide": [
+      1,
+      6,
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    "transitions": [
+      "wipe"
+    ],
+    "entrance_effects": 86,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 173998
+  },
+  "glass-aurora": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 27,
+    "shapes_static": 92,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      1,
+      6,
+      1,
+      0,
+      17,
+      1,
+      1
+    ],
+    "transitions": [
+      "cover"
+    ],
+    "entrance_effects": 97,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 302015
+  },
+  "brutal-block": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 13,
+    "shapes_static": 102,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      7,
+      0,
+      0
+    ],
+    "transitions": [
+      "push"
+    ],
+    "entrance_effects": 93,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 78180
+  },
+  "nordic-frost": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 25,
+    "shapes_static": 96,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      19,
+      0,
+      0
+    ],
+    "transitions": [
+      "push"
+    ],
+    "entrance_effects": 99,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 92106
+  },
+  "solar-paper": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 26,
+    "shapes_static": 101,
+    "text_runs": 84,
+    "pictures_per_slide": [
+      0,
+      5,
+      2,
+      0,
+      19,
+      0,
+      0
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 100,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 95077
+  },
+  "data-slate": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 35,
+    "shapes_static": 96,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      1,
+      6,
+      2,
+      1,
+      23,
+      1,
+      1
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 102,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 356867
+  },
+  "stage-black": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 25,
+    "shapes_static": 96,
+    "text_runs": 73,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      19,
+      0,
+      0
+    ],
+    "transitions": [
+      "zoom"
+    ],
+    "entrance_effects": 96,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 86020
+  },
+  "warm-seminar": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 25,
+    "shapes_static": 96,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      19,
+      0,
+      0
+    ],
+    "transitions": [
+      "push"
+    ],
+    "entrance_effects": 99,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 94547
+  },
+  "pastel-mocha": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 37,
+    "shapes_static": 92,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      3,
+      8,
+      1,
+      0,
+      19,
+      3,
+      3
+    ],
+    "transitions": [
+      "cover"
+    ],
+    "entrance_effects": 101,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 195505
+  },
+  "hanji-heritage": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 22,
+    "shapes_static": 97,
+    "text_runs": 75,
+    "pictures_per_slide": [
+      1,
+      6,
+      1,
+      0,
+      13,
+      0,
+      1
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 100,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 85293
+  },
+  "eco-green": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 37,
+    "shapes_static": 92,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      3,
+      8,
+      1,
+      0,
+      19,
+      3,
+      3
+    ],
+    "transitions": [
+      "cover"
+    ],
+    "entrance_effects": 101,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 203114
+  },
+  "care-teal": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 25,
+    "shapes_static": 97,
+    "text_runs": 75,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      19,
+      0,
+      0
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 100,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 96847
+  },
+  "luxury-noir": {
+    "tool": "dom-to-pptx 2.1.3 (헤드리스 Chrome, 2026-12-09 KST)",
+    "slides": 7,
+    "pictures_static": 7,
+    "shapes_static": 106,
+    "text_runs": 74,
+    "pictures_per_slide": [
+      0,
+      5,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "transitions": [
+      "fade"
+    ],
+    "entrance_effects": 85,
+    "exit_effects": 0,
+    "missing_pseudo_text": [],
+    "libreoffice_render": "OK (7쪽)",
+    "compare_image": "pptx-check.png",
+    "export_errors": [],
+    "bytes": 59448
+  }
+}

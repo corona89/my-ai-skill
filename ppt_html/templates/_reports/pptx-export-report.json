@@ -1,0 +1,322 @@
+{
+  "corporate-navy": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/corporate-navy.pptx",
+      "bytes": 95347,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/corporate-navy.static.pptx",
+      "bytes": 81499,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "pitch-sunrise": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/pitch-sunrise.pptx",
+      "bytes": 1699482,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/pitch-sunrise.static.pptx",
+      "bytes": 1694177,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "dev-terminal": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/dev-terminal.pptx",
+      "bytes": 201565,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/dev-terminal.static.pptx",
+      "bytes": 191681,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "minimal-mono": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/minimal-mono.pptx",
+      "bytes": 81988,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/minimal-mono.static.pptx",
+      "bytes": 76208,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "neon-cyber": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/neon-cyber.pptx",
+      "bytes": 371107,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/neon-cyber.static.pptx",
+      "bytes": 356937,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "edu-pastel": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/edu-pastel.pptx",
+      "bytes": 122323,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/edu-pastel.static.pptx",
+      "bytes": 113220,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "editorial-magazine": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/editorial-magazine.pptx",
+      "bytes": 89139,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/editorial-magazine.static.pptx",
+      "bytes": 82713,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "retro-pixel": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/retro-pixel.pptx",
+      "bytes": 173998,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/retro-pixel.static.pptx",
+      "bytes": 167413,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "glass-aurora": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/glass-aurora.pptx",
+      "bytes": 302015,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/glass-aurora.static.pptx",
+      "bytes": 295490,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "brutal-block": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/brutal-block.pptx",
+      "bytes": 78180,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/brutal-block.static.pptx",
+      "bytes": 65714,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "nordic-frost": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/nordic-frost.pptx",
+      "bytes": 92106,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/nordic-frost.static.pptx",
+      "bytes": 84168,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "solar-paper": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/solar-paper.pptx",
+      "bytes": 95077,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/solar-paper.static.pptx",
+      "bytes": 89014,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "data-slate": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/data-slate.pptx",
+      "bytes": 356867,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/data-slate.static.pptx",
+      "bytes": 350383,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "stage-black": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/stage-black.pptx",
+      "bytes": 86020,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/stage-black.static.pptx",
+      "bytes": 84272,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "warm-seminar": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/warm-seminar.pptx",
+      "bytes": 94547,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/warm-seminar.static.pptx",
+      "bytes": 84240,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "pastel-mocha": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/pastel-mocha.pptx",
+      "bytes": 195505,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/pastel-mocha.static.pptx",
+      "bytes": 188454,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "hanji-heritage": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/hanji-heritage.pptx",
+      "bytes": 85293,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/hanji-heritage.static.pptx",
+      "bytes": 74293,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "eco-green": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/eco-green.pptx",
+      "bytes": 203114,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/eco-green.static.pptx",
+      "bytes": 196314,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "care-teal": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/care-teal.pptx",
+      "bytes": 96847,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/care-teal.static.pptx",
+      "bytes": 92010,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  },
+  "luxury-noir": {
+    "anim": {
+      "file": "/tmp/tpl_pptx/luxury-noir.pptx",
+      "bytes": 59448,
+      "errors": [],
+      "anim": 31,
+      "unmapped": []
+    },
+    "static": {
+      "file": "/tmp/tpl_pptx/luxury-noir.static.pptx",
+      "bytes": 53589,
+      "errors": [],
+      "anim": 0,
+      "unmapped": []
+    }
+  }
+}

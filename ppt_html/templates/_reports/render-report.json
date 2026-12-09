@@ -1,0 +1,758 @@
+{
+  "corporate-navy": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 11,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "pitch-sunrise": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "SUIT Variable": {
+        "faces": 1,
+        "loaded": 1,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "dev-terminal": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "JetBrains Mono": {
+        "faces": 18,
+        "loaded": 3,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Nanum Gothic Coding": {
+        "faces": 186,
+        "loaded": 24,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "minimal-mono": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 14,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "neon-cyber": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Orbitron": {
+        "faces": 3,
+        "loaded": 2,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Do Hyeon": {
+        "faces": 93,
+        "loaded": 10,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Noto Sans KR": {
+        "faces": 496,
+        "loaded": 22,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "edu-pastel": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Jua": {
+        "faces": 87,
+        "loaded": 9,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Gowun Dodum": {
+        "faces": 95,
+        "loaded": 15,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "editorial-magazine": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Noto Serif KR": {
+        "faces": 372,
+        "loaded": 10,
+        "check_ko": false,
+        "check_latin": false
+      },
+      "Playfair Display": {
+        "faces": 12,
+        "loaded": 2,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 13,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "retro-pixel": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Galmuri11": {
+        "faces": 3,
+        "loaded": 2,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Press Start 2P": {
+        "faces": 5,
+        "loaded": 1,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "glass-aurora": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 13,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Syne": {
+        "faces": 6,
+        "loaded": 1,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "brutal-block": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Black Han Sans": {
+        "faces": 88,
+        "loaded": 12,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Noto Sans KR": {
+        "faces": 496,
+        "loaded": 26,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Space Grotesk": {
+        "faces": 6,
+        "loaded": 2,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "nordic-frost": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "IBM Plex Sans KR": {
+        "faces": 376,
+        "loaded": 32,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "solar-paper": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Noto Serif KR": {
+        "faces": 372,
+        "loaded": 18,
+        "check_ko": false,
+        "check_latin": false
+      },
+      "Noto Sans KR": {
+        "faces": 496,
+        "loaded": 24,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "data-slate": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Gothic A1": {
+        "faces": 396,
+        "loaded": 27,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "JetBrains Mono": {
+        "faces": 18,
+        "loaded": 1,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "stage-black": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 14,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "warm-seminar": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Sunflower": {
+        "faces": 264,
+        "loaded": 11,
+        "check_ko": false,
+        "check_latin": false
+      },
+      "Noto Sans KR": {
+        "faces": 496,
+        "loaded": 26,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "pastel-mocha": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Hahmlet": {
+        "faces": 368,
+        "loaded": 11,
+        "check_ko": false,
+        "check_latin": false
+      },
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 13,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "hanji-heritage": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Song Myung": {
+        "faces": 89,
+        "loaded": 11,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Gowun Batang": {
+        "faces": 190,
+        "loaded": 17,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "eco-green": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Noto Sans KR": {
+        "faces": 496,
+        "loaded": 39,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "care-teal": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Pretendard Variable": {
+        "faces": 92,
+        "loaded": 10,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  },
+  "luxury-noir": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_errors": [],
+    "fonts": {
+      "Cormorant Garamond": {
+        "faces": 15,
+        "loaded": 2,
+        "check_ko": true,
+        "check_latin": true
+      },
+      "Nanum Myeongjo": {
+        "faces": 276,
+        "loaded": 25,
+        "check_ko": true,
+        "check_latin": true
+      }
+    },
+    "overflow": [],
+    "nav": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "scale": 1
+    },
+    "reduced_motion": {
+      "index": 1,
+      "reduced": true,
+      "vt_pseudo": 0
+    }
+  }
+}
