@@ -216,7 +216,7 @@ def meta_for(t, risk_level, risks):
       "id": t["id"], "name": t["name"], "name_en": t["name_en"], "version": "0.1.0", "use": t["use"], "mood": t["mood"],
       "origin": {"kind": t["kind"], "note": t["source_note"],
                  "sources": [{"name": SOURCES[s]["name"], "url": SOURCES[s]["url"], "license": SOURCES[s]["license"], "copyright": SOURCES[s]["copyright"]} for s in t["sources"]]},
-      "license": {"template": "레포 라이선스 미지정(corona89/my-ai-skill) — 자체 제작분", "upstream": sorted({SOURCES[s]["license"] for s in t["sources"]}),
+      "license": {"template": "MIT (corona89/my-ai-skill 레포 LICENSE, 2026-12-09 추가) — 자체 제작분", "upstream": sorted({SOURCES[s]["license"] for s in t["sources"]}),
                   "notice_file": "NOTICE" if (t["sources"] or t["kind"] != "자체") else None},
       "fonts": [{"family": FONTS[f][0], "css": FONTS[f][1], "license": FONTS[f][2], "source": FONTS[f][3]} for f in t["fonts"]],
       "variables": v,

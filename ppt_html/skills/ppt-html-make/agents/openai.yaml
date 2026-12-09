@@ -1,0 +1,4 @@
+# Codex CLI 용 선택 메타데이터 (없어도 $ppt-html-make 로 호출 가능)
+display_name: "PPT HTML Make"
+short_description: "애니메이션 HTML 발표자료(1920x1080 단일 HTML) 만들기"
+default_prompt: "이 내용으로 발표자료를 HTML 슬라이드로 만들어줘"

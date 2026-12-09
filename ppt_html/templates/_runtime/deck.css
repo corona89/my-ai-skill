@@ -208,10 +208,11 @@ html.reduce-motion [data-step] { transition: opacity .15s linear; transform: non
 /* ── 인쇄(PDF) / 내보내기(?export) : 모든 슬라이드를 정지 상태로 세로 나열 ── */
 @page { size: 1920px 1080px; margin: 0; }
 @media print {
-  html, body { height: auto; overflow: visible; background: none; }
-  #viewport { position: static; } #progress { display: none; }
+  html, body { height: auto; overflow: visible; background: none; margin: 0; padding: 0; }
+  body > :not(#viewport) { display: none !important; }
+  #viewport { position: static; width: 1920px; height: auto; overflow: visible; } #progress { display: none; }
   #stage { position: static; margin: 0; transform: none; width: 1920px; height: auto; overflow: visible; contain: none; }
-  .slide { position: relative; width: 1920px; height: 1080px; visibility: visible; opacity: 1; }
+  .slide { position: relative; width: 1920px; height: 1080px; visibility: visible; opacity: 1; overflow: hidden; break-inside: avoid; }
   .slide + .slide { break-before: page; }
   [data-anim] { animation: none !important; } [data-step] { opacity: 1; transform: none; }
 }

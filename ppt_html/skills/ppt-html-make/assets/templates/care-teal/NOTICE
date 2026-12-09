@@ -1,0 +1,12 @@
+NOTICE — care-teal (케어 틸 (고대비))
+
+구분: 자체
+자체 제작. 보조 색 후보 선정에 Open Color(MIT) 팔레트를 참고(값 직접 사용 안 함).
+
+- Open Color
+  https://github.com/yeun/open-color
+  License: MIT
+  Copyright (c) 2016 heeyeun
+
+폰트(모두 SIL Open Font License 1.1, CDN 링크로만 사용·재배포 안 함):
+- Pretendard Variable — OFL-1.1 — https://github.com/orioncactus/pretendard (GitHub API 는 NOASSERTION, LICENSE 본문이 SIL OFL 1.1 (확인))

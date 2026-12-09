@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko" data-template="solar-paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>솔라 페이퍼 (solar-paper) — 미리보기 덱</title>
+<!-- 생성: _tools/build.py · 런타임 _runtime/deck.css+deck.js + 테마 theme.css · 키: → ␣ 다음 / ← 이전 / F 전체화면 / M 모션 줄이기 · ?export 정지 모드 -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&amp;display=swap">
+<link rel="stylesheet" href="../_runtime/deck.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div id="viewport"><main id="stage">
+
+<section class="slide" data-layout="cover" aria-label="표지">
+  <div class="hero-shape pos-cover" data-morph="hero" data-anim="deco" style="--i:0"></div>
+  <div class="kicker" data-anim="kicker" style="--i:0">학술 세미나 · 2026</div>
+  <h1 class="title hero" data-anim="title" style="--i:1">도시 녹지 비율과<br>열섬 강도의 관계</h1>
+  <p class="subtitle" data-anim="body" style="--i:2">서울시 25개 자치구 위성 관측 자료(2016–2025) 분석</p>
+  <div class="meta" data-anim="body" style="--i:3"><span><b>발표</b> 환경공학과 정민호 · 이수아</span><span>2026. 12. 09</span></div>
+</section>
+
+<section class="slide" data-layout="toc" aria-label="목차">
+  <div class="hero-shape pos-toc" data-morph="hero" aria-hidden="true"></div>
+  <div class="kicker" data-anim="kicker" style="--i:0">Contents</div>
+  <h2 class="title" data-anim="title" style="--i:1">오늘 다룰 이야기</h2>
+  <ol class="toc"><li data-anim="body" style="--i:2"><span class="num">01</span><span>연구 배경</span></li><li data-anim="body" style="--i:3"><span class="num">02</span><span>자료와 방법</span></li><li data-anim="body" style="--i:4"><span class="num">03</span><span>결과</span></li><li data-anim="body" style="--i:5"><span class="num">04</span><span>논의</span></li><li data-anim="body" style="--i:6"><span class="num">05</span><span>결론 및 한계</span></li></ol>
+  <div class="foot"><span>도시 열섬 연구</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="content" aria-label="본문">
+  <h2 class="title" data-anim="title" style="--i:0">연구 질문과 가설</h2>
+  <div class="row">
+    <ul class="bullets"><li data-anim="body" style="--i:1"><div><strong>RQ1</strong> <span>— 녹지 비율이 표면 온도를 낮추는가?</span></div></li><li data-anim="body" style="--i:2"><div><strong>RQ2</strong> <span>— 효과는 비선형인가?</span></div></li><li data-anim="body" style="--i:3"><div><strong>H1</strong> <span>— 녹지 10%p 증가 시 0.8°C 감소</span></div></li><li data-anim="body" style="--i:4"><div><strong>자료</strong> <span>— Landsat 8/9 지표면 온도</span></div></li></ul>
+    <aside class="card callout" data-anim="card" style="--i:5"><span class="tag">그림 1</span><p class="lead">녹지 비율 25%를 넘으면 냉각 효과가 뚜렷해진다.</p></aside>
+  </div>
+  <div class="foot"><span>도시 열섬 연구</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="two-col" aria-label="2단 비교">
+  <h2 class="title" data-anim="title" style="--i:0">방법 비교</h2>
+  <div class="cols"><div class="card" data-anim="card" style="--i:1"><h3>OLS 회귀</h3><ul class="bullets"><li>해석 용이</li><li>선형 가정</li><li>R² 0.61</li></ul></div><div class="card" data-anim="card" style="--i:2"><h3>일반화 가법 모형</h3><ul class="bullets"><li>비선형 포착</li><li>과적합 주의</li><li>R² 0.78</li></ul></div></div>
+  <div class="foot"><span>도시 열섬 연구</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="data" aria-label="데이터와 차트">
+  <h2 class="title" data-anim="title" style="--i:0">자치구별 열섬 강도(°C)</h2>
+  <div class="kpis"><div class="kpi card" data-anim="card" style="--i:1"><div class="v" data-count="0.8" data-suffix="°C">0.8°C</div><div class="l">녹지 10%p당 감소</div></div><div class="kpi card" data-anim="card" style="--i:2"><div class="v" data-count="25" data-suffix="%">25%</div><div class="l">임계 녹지 비율</div></div><div class="kpi card" data-anim="card" style="--i:3"><div class="v" data-count="0.78" data-suffix="">0.78</div><div class="l">모형 설명력 R²</div></div></div>
+  <div class="bars" data-anim="chart" role="img" aria-label="자치구별 열섬 강도(°C) 막대 차트"><div class="bar" style="--v:82;--j:0"><i></i><b>A구</b></div><div class="bar" style="--v:74;--j:1"><i></i><b>B구</b></div><div class="bar" style="--v:66;--j:2"><i></i><b>C구</b></div><div class="bar" style="--v:51;--j:3"><i></i><b>D구</b></div><div class="bar" style="--v:43;--j:4"><i></i><b>E구</b></div><div class="bar" style="--v:30;--j:5"><i></i><b>F구</b></div></div>
+  <div class="foot"><span>도시 열섬 연구</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="quote" aria-label="인용">
+  <div class="hero-shape pos-quote" data-morph="hero" aria-hidden="true"></div>
+  <blockquote class="quote" data-anim="quote" style="--i:0"><span class="qmark" aria-hidden="true">“</span>상관은 인과가 아니지만,<br>정책의 출발점은 될 수 있다.</blockquote>
+  <div class="cite" data-anim="body" style="--i:3">— 논의 절에서</div>
+  <div class="foot"><span>도시 열섬 연구</span><span data-page></span></div>
+</section>
+
+<section class="slide" data-layout="closing" aria-label="마무리">
+  <div class="hero-shape pos-closing" data-morph="hero" aria-hidden="true"></div>
+  <div class="kicker" data-anim="kicker" style="--i:0">Thank you</div>
+  <h1 class="title xl" data-anim="title" style="--i:1">질문 받겠습니다</h1>
+  <p class="subtitle" data-anim="body" style="--i:2">lab@example.ac.kr</p>
+</section>
+
+</main></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="status" role="status" aria-live="polite"></div>
+<script src="../_runtime/deck.js"></script>
+</body>
+</html>

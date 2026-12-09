@@ -61,7 +61,7 @@ templates/
 - 차용(고지 필수, 폴더별 `NOTICE` + `template.json → origin/license`): `dev-terminal`, `neon-cyber`, `editorial-magazine`, `glass-aurora`, `brutal-block`, `nordic-frost`, `solar-paper`, `stage-black`, `warm-seminar`, `pastel-mocha`, `luxury-noir`
 - 참고(영감만, 코드·값 복사 없음, 투명성 위해 NOTICE 에 기록): `corporate-navy`, `pitch-sunrise`, `edu-pastel`, `retro-pixel`
 - 자체 제작: `minimal-mono`, `data-slate`, `hanji-heritage`, `eco-green`, `care-teal`
-- 레포(`corona89/my-ai-skill`)에는 LICENSE 파일이 없다 → 자체 제작분의 라이선스는 **미지정**. 외부 공개 전에 레포 라이선스를 정하고, 차용분 MIT 고지는 그대로 유지할 것.
+- 레포(`corona89/my-ai-skill`)에는 **MIT LICENSE** 가 있다(커밋 `df8c8f8`, "Copyright (c) 2026 corona89"). 자체 제작분은 MIT 이고, 차용분의 MIT 고지(NOTICE)는 그대로 유지한다. (이전 문구 "LICENSE 없음 → 미지정"은 LICENSE 추가 전 정보라 정정함, 2026-12-09 KST)
 - 상표: 회사·제품·특정 브랜드를 연상시키는 템플릿 이름/로고를 쓰지 않았다(예: "Dracula" 팔레트를 쓰지만 id 는 `dev-terminal`, frontend-slides 'Terminal Green' 의 'GitHub dark' 표현은 쓰지 않음). 미리보기 문구의 회사·서비스명(이웃창고 등)은 가상이며 연락처는 `example.com`.
 
 ### 3.1 디자인 출처

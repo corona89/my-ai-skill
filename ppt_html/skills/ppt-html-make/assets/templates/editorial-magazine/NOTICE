@@ -1,0 +1,18 @@
+NOTICE — editorial-magazine (에디토리얼 매거진)
+
+구분: 차용
+frontend-slides 'Paper & Ink' 프리셋의 색(웜 크림 #faf9f7 · 차콜 #1a1a1a · 크림슨 #c41e3a)과 '드롭캡·풀쿼트·가는 가로선' 시그니처를 차용(MIT).
+
+- frontend-slides — STYLE_PRESETS.md
+  https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md
+  License: MIT
+  Copyright (c) 2025 Zara Zhang
+
+위 출처의 색 값·스타일 수치 일부를 차용했습니다. MIT 라이선스 조건에 따라 저작권 고지와 아래 허가 문구를 유지합니다.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+폰트(모두 SIL Open Font License 1.1, CDN 링크로만 사용·재배포 안 함):
+- Noto Serif KR — OFL-1.1 — https://github.com/google/fonts/tree/main/ofl/notoserifkr
+- Playfair Display — OFL-1.1 — https://github.com/google/fonts/tree/main/ofl/playfairdisplay (라틴 전용)
+- Pretendard Variable — OFL-1.1 — https://github.com/orioncactus/pretendard (GitHub API 는 NOASSERTION, LICENSE 본문이 SIL OFL 1.1 (확인))

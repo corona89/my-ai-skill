@@ -1,0 +1,17 @@
+{
+  "schema": "ppt-html.deck/v1",
+  "title": "발표 제목",
+  "lang": "ko",
+  "template": "corporate-navy",
+  "intensity": "standard",
+  "pptx": false,
+  "transition": null,
+  "footer": null,
+  "vars": {},
+  "slides": [
+    { "layout": "cover", "kicker": "KICKER", "title": "발표 제목", "subtitle": "한 줄 부제", "meta": ["**발표** 이름", "2026. 12. 09"] },
+    { "layout": "toc", "title": "목차", "items": ["첫 번째 주제", "두 번째 주제", "세 번째 주제"] },
+    { "layout": "content", "title": "핵심 메시지 한 문장", "bullets": [{ "strong": "요점 1", "text": "근거 한 줄" }, { "strong": "요점 2", "text": "근거 한 줄" }], "callout": { "tag": "결론", "text": "슬라이드의 한 문장 결론" } },
+    { "layout": "closing", "kicker": "Thank you", "title": "감사합니다", "subtitle": "문의 · name@example.com" }
+  ]
+}

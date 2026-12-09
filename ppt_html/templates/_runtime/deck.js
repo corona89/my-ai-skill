@@ -62,7 +62,7 @@
     if (n === index || busy) return;
     const out = slides[index];
     if (reduced()) { setActive(n); return; }
-    root.dataset.vt = cssVar('--transition') || 'fade';
+    root.dataset.vt = slides[n].dataset.transition || cssVar('--transition') || 'fade';   // 슬라이드별 data-transition 이 있으면 우선
     root.classList.toggle('vt-back', n < index);
     if (document.startViewTransition) {
       morphEls(out).forEach(e => e.style.viewTransitionName = 'm-' + e.dataset.morph);

@@ -1,0 +1,42 @@
+{
+  "schema": "ppt-html.deck/v1",
+  "title": "사내 AI 도입 1년 회고",
+  "short_title": "AI 도입 1년 회고",
+  "lang": "ko",
+  "template": "corporate-navy",
+  "intensity": "standard",
+  "pptx": false,
+  "transition": null,
+  "vars": {},
+  "slides": [
+    { "layout": "cover", "kicker": "Annual Review · 예시", "title": "사내 AI 도입\n1년 회고", "subtitle": "무엇이 달라졌고, 다음 1년은 무엇을 할 것인가", "meta": ["**발표** 개발본부", "2026. 12. 09"] },
+    { "layout": "toc", "title": "오늘 다룰 이야기", "items": ["도입 배경", "1년의 변화", "현장의 목소리", "비용과 효과", "2027년 계획"] },
+    { "layout": "content", "kicker": "Background", "title": "왜 AI 를 도입했나", "bullets": [
+      { "strong": "반복 업무", "text": "문서·보고서 작성 시간이 많았다" },
+      { "strong": "지식 단절", "text": "담당자 부재 시 맥락이 끊겼다" },
+      { "strong": "고객 응대", "text": "야간 문의 대응이 늦었다" }
+    ], "callout": { "tag": "목표", "text": "사람은 판단에, 반복은 AI 에게." } },
+    { "layout": "two-col", "title": "도입 전과 후", "cols": [
+      { "h": "도입 전", "bullets": ["보고서 초안 하루", "검색은 담당자에게 문의", "야간 문의 익일 처리"] },
+      { "h": "도입 후", "bullets": ["초안 한 시간 이내", "사내 문서 즉시 검색", "야간 1차 응답 자동화"] }
+    ] },
+    { "layout": "data", "title": "숫자로 본 1년 (예시 수치)", "kpis": [
+      { "value": 62, "suffix": "%", "label": "초안 작성 시간 절감", "example": true },
+      { "value": 3.4, "suffix": "배", "label": "사내 검색 사용량", "example": true },
+      { "value": 1200, "suffix": "건", "label": "월 자동 응답", "example": true }
+    ], "bars": [ { "label": "1Q", "value": 20 }, { "label": "2Q", "value": 45 }, { "label": "3Q", "value": 70 }, { "label": "4Q", "value": 88 } ], "source": "※ 예시 수치입니다. 실제 덱에서는 원고의 수치만 사용합니다." },
+    { "layout": "content", "title": "현장의 목소리", "bullets": [
+      "초안이 빨라져 검토에 시간을 더 쓴다",
+      "신입도 사내 규정을 바로 찾는다",
+      "틀린 답을 그대로 믿는 것은 위험하다",
+      "권한 밖 문서가 보이지 않아 안심된다"
+    ] },
+    { "layout": "quote", "quote": "도구가 바뀐 것이 아니라\n일하는 순서가 바뀌었다.", "cite": "— 팀장 인터뷰 중 (예시)" },
+    { "layout": "content", "kicker": "2027", "title": "다음 1년의 우선 과제", "bullets": [
+      { "strong": "정확도", "text": "출처 표시와 검수 단계 의무화" },
+      { "strong": "확산", "text": "영업·운영 부서로 확대" },
+      { "strong": "비용", "text": "사용량 기반 예산 관리" }
+    ], "callout": { "tag": "요청", "text": "부서별 파일럿 담당자 1명 지정" } },
+    { "layout": "closing", "kicker": "Thank you", "title": "감사합니다", "subtitle": "질문은 언제든 · ai-team@example.com" }
+  ]
+}

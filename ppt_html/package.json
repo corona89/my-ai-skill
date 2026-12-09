@@ -1,0 +1,14 @@
+{
+  "name": "ppt-html-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ppt-html-make / ppt-html-templatize 에이전트 스킬 개발용(배포 패키지 아님, 런타임 의존성 0)",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "bundle": "node tools/bundle.mjs",
+    "check": "node tools/check-sync.mjs && node tools/lint-skill.mjs"
+  }
+}

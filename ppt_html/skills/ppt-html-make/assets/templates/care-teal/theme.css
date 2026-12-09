@@ -1,0 +1,41 @@
+/* ppt_html 템플릿: care-teal — 케어 틸 (고대비) (Care Teal)
+ * 용도: 헬스케어 · 공공기관 · 접근성 우선 발표 / 분위기: 명료 · 신뢰 · 고대비(AA 이상)
+ * 구분: 자체 — 자체 제작. 보조 색 후보 선정에 Open Color(MIT) 팔레트를 참고(값 직접 사용 안 함).
+ * 출처: Open Color <https://github.com/yeun/open-color> (MIT) Copyright (c) 2016 heeyeun
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #ffffff;
+  --slide-bg: #ffffff;
+  --surface: #eef7f6;
+  --text: #0b2530;
+  --text-2: #33505b;
+  --accent: #00695c;
+  --accent-2: #c2410c;
+  --accent-3: #1d4ed8;
+  --accent-ink: #ffffff;
+  --border: #b9d6d2;
+  --chart-4: #5b6b73;
+  --font-display: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --fw-body: 500;
+  --fs-body: 44px;
+  --fs-small: 30px;
+  --radius: 16px;
+  --card-bg: #eef7f6;
+  --card-border: 2px solid #b9d6d2;
+  --hero-bg: #00695c;
+  --hero-radius: 50%;
+  --transition: fade;
+  --dur: .45s;
+  --dist: 20px;
+  --stagger: 60ms;
+  --anim-kicker: k-fade;
+  --anim-title: k-fade;
+  --anim-body: k-fade;
+  --anim-card: k-fade;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade;
+  --anim-deco: k-fade;
+}
+.slide[data-layout="cover"] .hero-shape::after { content: "+"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 360px; font-weight: 300; line-height: 1; }
+.bullets li { color: #0b2530; } .bullets li span { color: #33505b; }

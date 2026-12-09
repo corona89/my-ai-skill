@@ -1,0 +1,37 @@
+/* ppt_html 템플릿: warm-seminar — 웜 세미나 (Warm Seminar)
+ * 용도: 사내 워크숍 · 교육 세미나 · 온보딩 / 분위기: 따뜻 · 차분 · 친절
+ * 구분: 차용 — Marp Core gaia 테마(MIT)의 색 변수($color-light #fff8e1 · $color-dark #455a64 · $color-primary #0288d1 · $color-secondary #81d4fa)와 '반전(invert) 표지' 구성을 차용.
+ * 출처: Marp Core — gaia 테마 (themes/gaia.scss) <https://github.com/marp-team/marp-core/blob/main/themes/gaia.scss> (MIT) Copyright (c) 2018 Marp team (marp-team@marp.app)
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #fff8e1;
+  --slide-bg: #fff8e1;
+  --surface: #fff2c7;
+  --text: #455a64;
+  --text-2: #6b7f88;
+  --accent: #0288d1;
+  --accent-2: #81d4fa;
+  --accent-3: #ffb300;
+  --accent-ink: #ffffff;
+  --border: #ecdcae;
+  --chart-4: #90a4ae;
+  --font-display: "Sunflower", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "NanumGothic", sans-serif;
+  --font-body: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", sans-serif;
+  --fw-display: 700;
+  --fw-title: 700;
+  --radius: 18px;
+  --card-bg: #fff2c7;
+  --card-border: 0;
+  --hero-bg: #81d4fa;
+  --transition: slide;
+  --dur: .7s;
+  --anim-kicker: k-fade-right;
+  --anim-title: k-fade-up;
+  --anim-body: k-fade-up;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade-up;
+  --anim-deco: k-pop;
+}
+.slide[data-layout="cover"], .slide[data-layout="closing"], .slide[data-layout="quote"] { --slide-bg: #455a64; --text: #fff8e1; --text-2: #cfd8dc; --accent: #81d4fa; }
+.slide[data-layout="quote"] .hero-shape { background: #0288d1; }

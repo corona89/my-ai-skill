@@ -1,0 +1,14 @@
+NOTICE — pitch-sunrise (피치 선라이즈)
+
+구분: 참고
+frontend-slides 'Bold Signal' 의 '대담한 색 카드 + 큰 숫자' 구성 아이디어만 참고. 팔레트·코드는 자체 제작.
+
+- frontend-slides — STYLE_PRESETS.md
+  https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md
+  License: MIT
+  Copyright (c) 2025 Zara Zhang
+
+코드나 값을 복사하지 않고 분위기·구성 아이디어만 참고해 자체 제작했습니다(고지는 투명성을 위한 것).
+
+폰트(모두 SIL Open Font License 1.1, CDN 링크로만 사용·재배포 안 함):
+- SUIT Variable — OFL-1.1 — https://github.com/sun-typeface/SUIT
