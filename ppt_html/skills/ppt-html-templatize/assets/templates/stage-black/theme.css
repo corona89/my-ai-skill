@@ -1,0 +1,45 @@
+/* ppt_html 템플릿: stage-black — 스테이지 블랙 (Stage Black)
+ * 용도: 컨퍼런스 강연 · 대형 무대 키노트 · 오프닝 연설 / 분위기: 대형 타이포 · 무대 · 집중
+ * 구분: 차용 — reveal.js black 테마(MIT)의 배경 #191919 · 본문 #fff · 강조 #42affa · 제목 굵기 600 · 중앙 정렬 구성을 차용. 폰트는 Source Sans Pro 대신 Pretendard.
+ * 출처: reveal.js — black 테마 (css/theme/black.scss) <https://github.com/hakimel/reveal.js/blob/master/css/theme/black.scss> (MIT) Copyright (C) 2011-2026 Hakim El Hattab, http://hakim.se, and reveal.js contributors
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #191919;
+  --slide-bg: #191919;
+  --surface: #222222;
+  --text: #ffffff;
+  --text-2: #bdbdbd;
+  --accent: #42affa;
+  --accent-2: #ffffff;
+  --accent-3: #7cc8ff;
+  --accent-ink: #191919;
+  --border: #333333;
+  --chart-4: #666666;
+  --font-display: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --fw-display: 600;
+  --fw-title: 600;
+  --fs-hero: 160px;
+  --fs-h2: 84px;
+  --ls-display: -0.02em;
+  --radius: 8px;
+  --card-bg: #222222;
+  --card-border: 0;
+  --hero-bg: #42affa;
+  --cover-align: center;
+  --cover-text-align: center;
+  --transition: zoom;
+  --dur: .8s;
+  --anim-kicker: k-fade;
+  --anim-title: k-zoom-in;
+  --anim-body: k-fade-up;
+  --anim-card: k-zoom-in;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-zoom-in;
+  --anim-deco: k-zoom-in;
+}
+.slide[data-layout="cover"] .hero-shape { width: 160px; height: 8px; border-radius: 0; right: auto; left: 880px; top: 820px; }
+.slide[data-layout="cover"] .title, .slide[data-layout="cover"] .subtitle { max-width: none; }
+.slide[data-layout="cover"] .meta { justify-content: center; }
+.slide[data-layout="quote"] { align-items: center; text-align: center; } .quote .qmark { margin: 0 auto 20px; }
+.slide[data-layout="closing"] .hero-shape { width: 300px; height: 300px; right: 810px; top: 120px; opacity: .25; }

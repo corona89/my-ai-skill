@@ -142,7 +142,8 @@ foreach ($b in $bases) {
     if ($Uninstall) { Uninstall-One $src $dst } else { Install-One $src $dst }
   }
 }
-if (-not $NoOpenCodeCommand) { Write-Host '• OpenCode 2.x 커맨드 /ppt'; Place-File (Join-Path $Here 'opencode/commands/ppt.md') (Join-Path $OcDir 'commands/ppt.md') }
+if (-not $NoOpenCodeCommand) { Write-Host '• OpenCode 2.x 커맨드 /ppt'; Place-File (Join-Path $Here 'opencode/commands/ppt.md') (Join-Path $OcDir 'commands/ppt.md')
+  if ($names -contains 'ppt-html-templatize') { Write-Host '• OpenCode 2.x 커맨드 /ppt-template'; Place-File (Join-Path $Here 'opencode/commands/ppt-template.md') (Join-Path $OcDir 'commands/ppt-template.md') } }
 if ($OpenCodeAgent) { Write-Host '• OpenCode 2.x 서브에이전트 ppt-reviewer'; Place-File (Join-Path $Here 'opencode/agents/ppt-reviewer.md') (Join-Path $OcDir 'agents/ppt-reviewer.md') }
 
 if (-not $Uninstall) {
@@ -158,6 +159,7 @@ if (-not $Uninstall) {
   - Claude Code  : /ppt-html-make
   - Codex CLI    : `$ppt-html-make  · Gemini CLI: /skills list · Cursor: /ppt-html-make
   - 스크립트     : node "$SkillsSrc\ppt-html-make\scripts\ppt-html.mjs" doctor
+  - 템플릿 추출  : OpenCode "@ppt-html-templatize" / "/ppt-template <덱.html>" · Claude Code /ppt-html-templatize
 설치 결과 보기 : Get-ChildItem "$HomeDir\.agents\skills" | Format-Table Name, LinkType, Target
 "@
 }

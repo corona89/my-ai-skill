@@ -1,0 +1,8 @@
+이 템플릿은 아래 저작물에서 디자인 값(색·글자 크기·간격·모션 파라미터)만 측정해 만들었습니다.
+원본의 코드·문구·이미지·로고·폰트 파일은 포함하지 않습니다. (ppt-html-templatize, {{DATE}})
+
+원본: {{SOURCE_NAME}}{{SOURCE_URL}}
+라이선스: {{LICENSE}}
+{{COPYRIGHT}}
+
+{{LICENSE_TEXT}}

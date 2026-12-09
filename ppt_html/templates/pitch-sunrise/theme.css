@@ -9,7 +9,7 @@
   --surface: #ffffff;
   --text: #2a1a14;
   --text-2: #7a5a4c;
-  --accent: #ff5a36;
+  --accent: #d4380f;
   --accent-2: #ffb238;
   --accent-3: #7a3cff;
   --accent-ink: #ffffff;
@@ -36,7 +36,7 @@
   --anim-quote: k-zoom-in;
   --anim-deco: k-pop;
 }
-.slide[data-layout="cover"] { --slide-bg: linear-gradient(135deg,#ff5a36 0%,#ff8a3d 55%,#ffb238 100%); --text: #fff; --text-2: rgba(255,255,255,.86); --accent: #2a1a14; }
+.slide[data-layout="cover"] { --slide-bg: linear-gradient(135deg,#c8400c 0%,#bf4a0b 55%,#b0500a 100%); --text: #fff; --text-2: #fff4ec; --accent: #fff; }
 .slide[data-layout="cover"] .hero-shape { background: #fff; opacity: .16; }
 .slide[data-layout="closing"] { --slide-bg: #2a1a14; --text: #fff; --text-2: #e7c9b8; }
 .kpi { border-top: 8px solid var(--accent); }

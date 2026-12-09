@@ -1,0 +1,15 @@
+NOTICE — edu-pastel (에듀 파스텔)
+
+구분: 참고
+frontend-slides 'Pastel Geometry'/'Split Pastel' 의 파스텔·둥근 카드 분위기만 참고. 색 값·코드 자체 제작.
+
+- frontend-slides — STYLE_PRESETS.md
+  https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md
+  License: MIT
+  Copyright (c) 2025 Zara Zhang
+
+코드나 값을 복사하지 않고 분위기·구성 아이디어만 참고해 자체 제작했습니다(고지는 투명성을 위한 것).
+
+폰트(모두 SIL Open Font License 1.1, CDN 링크로만 사용·재배포 안 함):
+- Jua — OFL-1.1 — https://github.com/google/fonts/tree/main/ofl/jua
+- Gowun Dodum — OFL-1.1 — https://github.com/google/fonts/tree/main/ofl/gowundodum

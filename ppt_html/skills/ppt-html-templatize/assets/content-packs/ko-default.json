@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-html.deck/v1",
+  "title": "새 템플릿 미리보기",
+  "short_title": "템플릿 미리보기",
+  "lang": "ko",
+  "template": "__TEMPLATE__",
+  "intensity": "standard",
+  "slides": [
+    { "layout": "cover", "kicker": "Template Preview", "title": "새 템플릿\n미리보기", "subtitle": "추출한 색·글꼴·간격·모션으로 다시 만든 표지", "meta": ["**발표** 템플릿 팀", "2026. 12."] },
+    { "layout": "toc", "title": "목차", "items": ["배경", "핵심 내용", "비교", "숫자", "마무리"] },
+    { "layout": "content", "kicker": "Content", "title": "본문 슬라이드", "bullets": [
+      { "strong": "요점", "text": "한 장에는 하나의 메시지" },
+      { "strong": "근거", "text": "숫자와 사례로 뒷받침" },
+      { "strong": "다음", "text": "결정할 일을 분명하게" }
+    ], "callout": { "tag": "메모", "text": "콜아웃 상자 스타일 확인용" } },
+    { "layout": "two-col", "title": "두 가지 선택지", "cols": [
+      { "h": "A 안", "bullets": ["빠른 적용", "낮은 비용", "제한된 확장"] },
+      { "h": "B 안", "bullets": ["단계적 적용", "중간 비용", "넓은 확장"] }
+    ] },
+    { "layout": "data", "title": "숫자로 보기 (예시 수치)", "kpis": [
+      { "value": 48, "suffix": "%", "label": "예시 지표 A", "example": true },
+      { "value": 2.5, "suffix": "배", "label": "예시 지표 B", "example": true },
+      { "value": 320, "suffix": "건", "label": "예시 지표 C", "example": true }
+    ], "bars": [ { "label": "1월", "value": 30 }, { "label": "2월", "value": 52 }, { "label": "3월", "value": 74 }, { "label": "4월", "value": 90 } ], "source": "※ 미리보기용 예시 수치" },
+    { "layout": "quote", "quote": "좋은 템플릿은\n내용을 먼저 보이게 한다.", "cite": "— 미리보기 문안" },
+    { "layout": "closing", "kicker": "Thank you", "title": "감사합니다", "subtitle": "질문과 의견을 기다립니다" }
+  ]
+}

@@ -1,0 +1,53 @@
+/* ppt_html 템플릿: brutal-block — 브루탈 블록 (Brutal Block)
+ * 용도: 크리에이티브 에이전시 · 해커톤 피치 · 캠페인 기획 / 분위기: 거침 · 직설 · 고대비
+ * 구분: 차용 — html-ppt-skill 'neo-brutalism.css'(MIT)의 팔레트(#fffef0 · #ffd400 · #ff5ca8 · #3a7cff)와 '두꺼운 검은 테두리 + 하드 섀도' 값을 차용.
+ * 출처: html-ppt-skill — assets/themes/*.css <https://github.com/lewislulu/html-ppt-skill/tree/main/assets/themes> (MIT) Copyright (c) 2026 lewis <sudolewis@gmail.com>
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #fffef0;
+  --slide-bg: #fffef0;
+  --surface: #ffffff;
+  --text: #000000;
+  --text-2: #222222;
+  --accent: #e8308a;
+  --accent-2: #ffd400;
+  --accent-3: #3a7cff;
+  --accent-ink: #000000;
+  --border: #000000;
+  --chart-1: #ffd400;
+  --chart-2: #ff5ca8;
+  --chart-3: #3a7cff;
+  --chart-4: #000000;
+  --font-display: "Black Han Sans", "Space Grotesk", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --font-body: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", sans-serif;
+  --fw-display: 400;
+  --fw-title: 400;
+  --ls-display: -0.01em;
+  --fs-hero: 150px;
+  --radius: 0;
+  --radius-sm: 0;
+  --border-w: 4px;
+  --card-bg: #ffffff;
+  --card-border: 4px solid #000;
+  --card-shadow: 10px 10px 0 #000;
+  --hero-bg: #ffd400;
+  --hero-radius: 0;
+  --hero-border: 6px solid #000;
+  --hero-shadow: 16px 16px 0 #000;
+  --rule: 10px solid #000;
+  --transition: slide;
+  --dur: .55s;
+  --ease: cubic-bezier(.3,1.4,.5,1);
+  --anim-kicker: k-skew-in;
+  --anim-title: k-stamp;
+  --anim-body: k-skew-in;
+  --anim-card: k-drop;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-stamp;
+  --anim-deco: k-stamp;
+}
+.kicker { display: inline-block; background: #000; color: #ffd400; padding: 10px 22px; transform: rotate(-2deg); font-family: "Space Grotesk", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif; }
+.tag { border: 3px solid #000; border-radius: 0; background: #ffd400; color: #000; }
+.bar i { border: 4px solid #000; border-bottom: 0; }
+.hero-shape.pos-cover { transform: rotate(8deg); }
+.kpi .v { color: #000; -webkit-text-stroke: 0; }

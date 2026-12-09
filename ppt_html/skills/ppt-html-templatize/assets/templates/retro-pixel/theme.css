@@ -1,0 +1,51 @@
+/* ppt_html 템플릿: retro-pixel — 레트로 픽셀 (Retro Pixel)
+ * 용도: 게임 커뮤니티 · 레트로 테마 행사 · 동아리 발표 / 분위기: 8비트 · 장난스러움 · 향수
+ * 구분: 참고 — html-ppt-skill 'retro-tv' 의 스캔라인 아이디어만 참고. 픽셀 테두리·팔레트·코드는 자체 제작.
+ * 출처: html-ppt-skill — assets/themes/*.css <https://github.com/lewislulu/html-ppt-skill/tree/main/assets/themes> (MIT) Copyright (c) 2026 lewis <sudolewis@gmail.com>
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #232946;
+  --slide-bg: #232946;
+  --surface: #2f3763;
+  --text: #fffffe;
+  --text-2: #b8c1ec;
+  --accent: #ffd23f;
+  --accent-2: #ff5d73;
+  --accent-3: #3ee6a5;
+  --accent-ink: #232946;
+  --border: #fffffe;
+  --chart-4: #7aa5ff;
+  --font-display: "Galmuri11", "Press Start 2P", ui-monospace, "D2Coding", "Noto Sans Mono CJK KR", "Malgun Gothic", monospace;
+  --font-body: "Galmuri11", ui-monospace, "D2Coding", "Noto Sans Mono CJK KR", "Malgun Gothic", monospace;
+  --fw-display: 700;
+  --fw-title: 700;
+  --ls-display: 0;
+  --fs-hero: 104px;
+  --fs-h2: 64px;
+  --fs-body: 36px;
+  --fs-kpi: 104px;
+  --radius: 0;
+  --radius-sm: 0;
+  --card-bg: #2f3763;
+  --card-border: 6px solid #fffffe;
+  --card-shadow: 8px 8px 0 #121629;
+  --hero-bg: #ffd23f;
+  --hero-radius: 0;
+  --hero-shadow: 12px 12px 0 #ff5d73;
+  --bg-pattern: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 2px, transparent 2px 5px);
+  --bg-pattern-size: auto;
+  --transition: wipe;
+  --dur: .6s;
+  --ease: steps(6, end);
+  --anim-kicker: k-fade;
+  --anim-title: k-pixel;
+  --anim-body: k-fade-right;
+  --anim-card: k-stamp;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-type;
+  --anim-deco: k-pop;
+}
+.kicker, .kpi .v, .toc .num { font-family: "Press Start 2P", "Galmuri11", ui-monospace, "D2Coding", "Noto Sans Mono CJK KR", "Malgun Gothic", monospace; }
+.kicker { font-size: 24px; color: var(--accent-3); }
+.bullets li::before { content: "▶"; width: auto; height: auto; background: none; color: var(--accent); transform: none; font-size: .7em; }
+.title.hero { text-shadow: 6px 6px 0 #ff5d73; }

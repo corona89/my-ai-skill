@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ppt-html.template-spec/v1",
+  "title": "ppt-html-templatize template-spec.json",
+  "description": "T5 중간 파일. 최종 검사는 scripts/lib/spec.mjs validateSpec(변수 허용 목록·선택자/속성 허용 목록·브랜드 토큰)이 한다.",
+  "type": "object",
+  "required": ["schema", "id", "name", "use", "mood", "origin", "variables"],
+  "properties": {
+    "schema": { "const": "ppt-html.template-spec/v1" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$", "maxLength": 40 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "name_en": { "type": "string", "maxLength": 80 },
+    "use": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "mood": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "origin": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["자체", "차용", "참고"] },
+        "method": { "type": "string" },
+        "attested": { "type": "boolean" },
+        "adapter": { "type": "string" },
+        "note": { "type": "string" },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "license"],
+            "properties": {
+              "name": { "type": "string" },
+              "license": { "enum": ["MIT", "Apache-2.0", "CC0-1.0", "BSD"] },
+              "url": { "type": "string" },
+              "copyright": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "variables": {
+      "type": "object",
+      "propertyNames": { "pattern": "^--[a-z0-9-]+$" },
+      "additionalProperties": { "type": "string", "not": { "pattern": "url\\(|expression|@import|[{};<>]" } }
+    },
+    "fonts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["family", "license"],
+        "properties": { "family": { "type": "string" }, "license": { "type": "string", "pattern": "^(OFL|Apache|MIT)" }, "css": { "type": "string", "pattern": "^https://" } }
+      }
+    },
+    "layout_css": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["selector", "props"],
+        "properties": { "selector": { "type": "string", "pattern": "^\\.slide" }, "props": { "type": "object", "additionalProperties": { "type": "string" } } }
+      }
+    },
+    "animation": {
+      "type": "object",
+      "properties": {
+        "roles": { "type": "object", "propertyNames": { "enum": ["kicker", "title", "body", "card", "chart", "quote", "deco"] }, "additionalProperties": { "type": "string" } },
+        "transition": { "type": "string" },
+        "dur": { "type": "string" },
+        "stagger": {},
+        "confidence": { "enum": ["high", "medium", "low"] }
+      }
+    },
+    "layout_map": { "type": "array" },
+    "status": { "enum": ["draft", "final"] },
+    "confidence": { "type": "object" },
+    "notes_for_report": { "type": "array", "items": { "type": "string" } },
+    "needs_review": { "type": "array", "items": { "type": "string" } },
+    "similar_bundled": { "type": "array" }
+  }
+}

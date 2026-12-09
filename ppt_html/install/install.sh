@@ -124,7 +124,8 @@ for b in "${bases[@]}"; do
     if [ $UNINSTALL -eq 1 ]; then uninstall_one "$SKILLS_SRC/$n" "$b/$n"; else install_one "$SKILLS_SRC/$n" "$b/$n"; fi
   done
 done
-if [ $OC_CMD -eq 1 ]; then echo "• OpenCode 2.x 커맨드 /ppt"; place_file "$HERE/opencode/commands/ppt.md" "$OC_DIR/commands/ppt.md"; fi
+if [ $OC_CMD -eq 1 ]; then echo "• OpenCode 2.x 커맨드 /ppt"; place_file "$HERE/opencode/commands/ppt.md" "$OC_DIR/commands/ppt.md"
+  case " ${names[*]} " in *" ppt-html-templatize "*) echo "• OpenCode 2.x 커맨드 /ppt-template"; place_file "$HERE/opencode/commands/ppt-template.md" "$OC_DIR/commands/ppt-template.md";; esac; fi
 if [ $OC_AGENT -eq 1 ]; then echo "• OpenCode 2.x 서브에이전트 ppt-reviewer"; place_file "$HERE/opencode/agents/ppt-reviewer.md" "$OC_DIR/agents/ppt-reviewer.md"; fi
 
 if [ $UNINSTALL -eq 0 ]; then
@@ -140,6 +141,8 @@ if [ $UNINSTALL -eq 0 ]; then
   - Claude Code  : /ppt-html-make  (또는 /skills 목록)
   - Codex CLI    : \$ppt-html-make   · Gemini CLI: /skills list · Cursor: 채팅에서 /ppt-html-make
   - 스크립트     : node "$SKILLS_SRC/ppt-html-make/scripts/ppt-html.mjs" doctor
+  - 템플릿 추출  : OpenCode "@ppt-html-templatize" 또는 "/ppt-template <덱.html>" · Claude Code /ppt-html-templatize
+                   node "$SKILLS_SRC/ppt-html-templatize/scripts/templatize.mjs" doctor
 주의: OpenCode·Cursor 는 ~/.agents/skills 와 ~/.claude/skills 를 모두 읽습니다. 링크 설치면 둘 다 같은 폴더라 내용 차이는 없고,
       OpenCode 는 같은 ID 를 나중 소스(.agents)로 대체합니다. AGENTS.md 스니펫은 $HERE/AGENTS.snippet.md (--agents-md 로 추가).
 EOM

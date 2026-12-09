@@ -1,7 +1,7 @@
 # ppt_html — "애니메이션을 극대화한 PPTX 형식 HTML 프레젠테이션" 스킬 사전 조사
 
 - 조사 시점: **2026-12-09 (KST)** · 레포: `corona89/my-ai-skill` (private) · 위치: `ppt_html/`
-- **스킬 구현(2026-12-09 KST)**: [`skills/ppt-html-make/`](skills/ppt-html-make/SKILL.md) — 설치는 [`install/README.md`](install/README.md), 구현 메모는 [`skills/IMPLEMENTATION_NOTES.md`](skills/IMPLEMENTATION_NOTES.md), 기획서는 [`SKILL_SPEC.md`](SKILL_SPEC.md), 테스트 `node tests/run.mjs`, 스크린샷 [`screenshots/make/`](screenshots/make/).
+- **스킬 구현(2026-12-09 KST)**: [`skills/ppt-html-make/`](skills/ppt-html-make/SKILL.md) · [`skills/ppt-html-templatize/`](skills/ppt-html-templatize/SKILL.md)(기존 HTML 덱 → 새 템플릿, 시연 [`screenshots/templatize/`](screenshots/templatize/)) — 설치는 [`install/README.md`](install/README.md), 구현 메모는 [`skills/IMPLEMENTATION_NOTES.md`](skills/IMPLEMENTATION_NOTES.md), 기획서는 [`SKILL_SPEC.md`](SKILL_SPEC.md), 테스트 `node tests/run.mjs`, 스크린샷 [`screenshots/make/`](screenshots/make/).
 - 성격(아래 조사 문서): 스킬 **제작 전 자료 조사**. 스킬/제품 코드는 만들지 않았고, 근거 확인을 위한 샘플 HTML 3종과 내보내기 실험 파일만 포함한다.
 - 요구 사양: 16:9 고정 캔버스(1920×1080) · 슬라이드 단위 넘김 · 애니메이션 극대화 · 가능하면 PPTX 호환
 - 표기 규칙: ✅ = `gh api`/`npm view`/WebFetch/로컬 실험으로 이번에 직접 확인 · 📝 = 공식 문서·README 서술을 읽은 것(재현은 안 함) · ⚠️ = 추정/권장 · **미확인** = 확인 실패

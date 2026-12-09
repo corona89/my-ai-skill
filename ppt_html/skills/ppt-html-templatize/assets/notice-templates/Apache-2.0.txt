@@ -1,0 +1,2 @@
+Apache License 2.0 — 전문: https://www.apache.org/licenses/LICENSE-2.0
+(차용 범위가 디자인 값뿐이라 NOTICE 파일 요건은 원본 NOTICE 가 있을 때 그 내용을 함께 적어야 합니다.)

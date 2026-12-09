@@ -1,0 +1,43 @@
+/* ppt_html 템플릿: pastel-mocha — 파스텔 모카 (Pastel Mocha)
+ * 용도: 크리에이티브 포트폴리오 · 디자인 리뷰 · 스튜디오 소개 / 분위기: 부드러운 다크 · 파스텔 · 감성
+ * 구분: 차용 — Catppuccin palette(MIT)의 Mocha 색(base #1e1e2e · mauve #cba6f7 · pink #f5c2e7 · peach #fab387 · teal #94e2d5 등)을 차용.
+ * 출처: Catppuccin palette (Mocha) <https://github.com/catppuccin/palette/blob/main/palette.json> (MIT) Copyright (c) 2021 Catppuccin
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #1e1e2e;
+  --slide-bg: #1e1e2e;
+  --surface: #313244;
+  --text: #cdd6f4;
+  --text-2: #a6adc8;
+  --accent: #cba6f7;
+  --accent-2: #f5c2e7;
+  --accent-3: #94e2d5;
+  --accent-ink: #1e1e2e;
+  --border: #45475a;
+  --chart-1: #cba6f7;
+  --chart-2: #fab387;
+  --chart-3: #94e2d5;
+  --chart-4: #89b4fa;
+  --font-display: "Hahmlet", "Batang", "AppleMyungjo", "Noto Serif CJK KR", "Noto Serif KR", "NanumMyeongjo", serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --fw-display: 700;
+  --fw-title: 700;
+  --ls-display: -0.02em;
+  --radius: 28px;
+  --card-bg: #181825;
+  --card-border: 1px solid #313244;
+  --hero-bg: #f5c2e7;
+  --hero-radius: 42% 58% 60% 40% / 45% 45% 55% 55%;
+  --transition: rise;
+  --dur: .85s;
+  --anim-kicker: k-fade;
+  --anim-title: k-flip-up;
+  --anim-body: k-fade-up;
+  --anim-card: k-pop;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-blur-in;
+  --anim-deco: k-pop;
+}
+.kicker { color: var(--accent-3); }
+.bullets li::before { border-radius: 50%; background: var(--accent-2); }
+.kpi .v { color: var(--accent-2); }

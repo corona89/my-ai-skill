@@ -1,0 +1,56 @@
+/* ppt_html 템플릿: luxury-noir — 럭셔리 누아르 (Luxury Noir)
+ * 용도: 프리미엄 브랜드 런칭 · VIP 초청 행사 · 갤러리 / 분위기: 고급 · 고요 · 골드
+ * 구분: 차용 — frontend-slides 'Dark Botanical' 프리셋의 색(#0f0f0f · #e8e4df · #9a9590 · #d4a574 · #c9b896 · #e8b4b8)과 '가는 세로선·이탤릭 시그니처' 아이디어를 차용(MIT).
+ * 출처: frontend-slides — STYLE_PRESETS.md <https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md> (MIT) Copyright (c) 2025 Zara Zhang
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #0f0f0f;
+  --slide-bg: #0f0f0f;
+  --surface: #171615;
+  --text: #e8e4df;
+  --text-2: #9a9590;
+  --accent: #d4a574;
+  --accent-2: #c9b896;
+  --accent-3: #e8b4b8;
+  --accent-ink: #0f0f0f;
+  --border: #2b2825;
+  --chart-1: #d4a574;
+  --chart-2: #c9b896;
+  --chart-3: #e8b4b8;
+  --chart-4: #6f6a64;
+  --font-display: "Cormorant Garamond", "Nanum Myeongjo", "Batang", "AppleMyungjo", "Noto Serif CJK KR", "Noto Serif KR", "NanumMyeongjo", serif;
+  --font-body: "Nanum Myeongjo", "Batang", "AppleMyungjo", "Noto Serif CJK KR", "Noto Serif KR", "NanumMyeongjo", serif;
+  --fw-display: 700;
+  --fw-title: 700;
+  --fw-body: 400;
+  --ls-display: 0;
+  --ls-kicker: .42em;
+  --radius: 0;
+  --radius-sm: 0;
+  --card-bg: transparent;
+  --card-border: 1px solid #3a3530;
+  --hero-bg: transparent;
+  --hero-border: 1px solid #d4a574;
+  --rule: 1px solid #d4a574;
+  --cover-align: center;
+  --cover-text-align: center;
+  --transition: fade;
+  --vt-dur: 1s;
+  --dur: 1.2s;
+  --stagger: 160ms;
+  --dist: 28px;
+  --anim-kicker: k-fade;
+  --anim-title: k-blur-in;
+  --anim-body: k-fade-up;
+  --anim-card: k-fade;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-blur-in;
+  --anim-deco: k-fade;
+}
+.slide[data-layout="cover"] .hero-shape { width: 760px; height: 760px; right: 580px; top: 160px; }
+.slide[data-layout="cover"] .title, .slide[data-layout="cover"] .subtitle { max-width: none; }
+.slide[data-layout="cover"] .meta { justify-content: center; }
+.slide::after { content: ""; position: absolute; left: 90px; top: 110px; bottom: 110px; width: 1px; background: #3a3530; }
+.kicker { font-family: "Cormorant Garamond", "AppleMyungjo", "Batang", "Noto Serif CJK KR", "Noto Serif KR", "NanumMyeongjo", serif; font-style: italic; }
+.bullets li::before { width: 40px; height: 1px; border-radius: 0; background: var(--accent); transform: translateY(-14px); }
+.title { font-style: normal; }

@@ -1,0 +1,40 @@
+/* ppt_html 템플릿: nordic-frost — 노르딕 프로스트 (Nordic Frost)
+ * 용도: 컨설팅 · 전략 보고 · 기획안 리뷰 / 분위기: 차분 · 북유럽 · 냉정
+ * 구분: 차용 — Nord 팔레트(MIT, nord0–nord15) 색 값을 차용. 레이아웃·코드 자체 제작.
+ * 출처: Nord palette (src/nord.css) <https://github.com/nordtheme/nord/blob/develop/src/nord.css> (MIT) Copyright (c) 2016-present Sven Greb <development@svengreb.de> (https://www.svengreb.de)
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #eceff4;
+  --slide-bg: #eceff4;
+  --surface: #e5e9f0;
+  --text: #2e3440;
+  --text-2: #4c566a;
+  --accent: #4a6a94;
+  --accent-2: #88c0d0;
+  --accent-3: #a3be8c;
+  --accent-ink: #eceff4;
+  --border: #d8dee9;
+  --chart-1: #5e81ac;
+  --chart-2: #88c0d0;
+  --chart-3: #a3be8c;
+  --chart-4: #b48ead;
+  --font-display: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --font-body: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --fw-display: 700;
+  --fw-title: 600;
+  --radius: 16px;
+  --card-bg: #e5e9f0;
+  --card-border: 1px solid #d8dee9;
+  --hero-bg: #88c0d0;
+  --transition: slide;
+  --dur: .7s;
+  --anim-kicker: k-fade-right;
+  --anim-title: k-fade-up;
+  --anim-body: k-fade-up;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade-up;
+  --anim-deco: k-zoom-in;
+}
+.slide[data-layout="cover"], .slide[data-layout="closing"] { --slide-bg: #2e3440; --text: #eceff4; --text-2: #d8dee9; --accent: #88c0d0; }
+.slide[data-layout="cover"] .hero-shape { background: #5e81ac; }

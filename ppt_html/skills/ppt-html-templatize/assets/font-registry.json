@@ -1,0 +1,206 @@
+{
+ "schema": "ppt-html.font-registry/v1",
+ "generated_from": "ppt_html/templates/_tools/registry.py (2026-12-09 KST)",
+ "fonts": [
+  {
+   "key": "pretendard",
+   "family": "Pretendard Variable",
+   "css": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",
+   "license": "OFL-1.1",
+   "source": "https://github.com/orioncactus/pretendard",
+   "note": "GitHub API 는 NOASSERTION, LICENSE 본문이 SIL OFL 1.1 (확인)"
+  },
+  {
+   "key": "suit",
+   "family": "SUIT Variable",
+   "css": "https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css",
+   "license": "OFL-1.1",
+   "source": "https://github.com/sun-typeface/SUIT",
+   "note": ""
+  },
+  {
+   "key": "galmuri",
+   "family": "Galmuri11",
+   "css": "https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css",
+   "license": "OFL-1.1",
+   "source": "https://github.com/quiple/galmuri",
+   "note": "픽셀 한글"
+  },
+  {
+   "key": "noto-sans-kr",
+   "family": "Noto Sans KR",
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notosanskr",
+   "note": ""
+  },
+  {
+   "key": "noto-serif-kr",
+   "family": "Noto Serif KR",
+   "css": "https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/notoserifkr",
+   "note": ""
+  },
+  {
+   "key": "gowun-batang",
+   "family": "Gowun Batang",
+   "css": "https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/gowunbatang",
+   "note": ""
+  },
+  {
+   "key": "gowun-dodum",
+   "family": "Gowun Dodum",
+   "css": "https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/gowundodum",
+   "note": ""
+  },
+  {
+   "key": "jua",
+   "family": "Jua",
+   "css": "https://fonts.googleapis.com/css2?family=Jua&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jua",
+   "note": ""
+  },
+  {
+   "key": "black-han-sans",
+   "family": "Black Han Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/blackhansans",
+   "note": ""
+  },
+  {
+   "key": "do-hyeon",
+   "family": "Do Hyeon",
+   "css": "https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/dohyeon",
+   "note": ""
+  },
+  {
+   "key": "nanum-myeongjo",
+   "family": "Nanum Myeongjo",
+   "css": "https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/nanummyeongjo",
+   "note": ""
+  },
+  {
+   "key": "ibm-plex-sans-kr",
+   "family": "IBM Plex Sans KR",
+   "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;600;700&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsanskr",
+   "note": "폰트 이름의 'Plex' 는 예약 폰트명(RFN) — 폰트를 수정·재배포할 때만 해당"
+  },
+  {
+   "key": "hahmlet",
+   "family": "Hahmlet",
+   "css": "https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;400;700;900&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/hahmlet",
+   "note": ""
+  },
+  {
+   "key": "gothic-a1",
+   "family": "Gothic A1",
+   "css": "https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400;700;900&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/gothica1",
+   "note": ""
+  },
+  {
+   "key": "nanum-gothic-coding",
+   "family": "Nanum Gothic Coding",
+   "css": "https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400;700&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/nanumgothiccoding",
+   "note": ""
+  },
+  {
+   "key": "jetbrains-mono",
+   "family": "JetBrains Mono",
+   "css": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/jetbrainsmono",
+   "note": ""
+  },
+  {
+   "key": "song-myung",
+   "family": "Song Myung",
+   "css": "https://fonts.googleapis.com/css2?family=Song+Myung&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/songmyung",
+   "note": ""
+  },
+  {
+   "key": "sunflower",
+   "family": "Sunflower",
+   "css": "https://fonts.googleapis.com/css2?family=Sunflower:wght@300;500;700&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/sunflower",
+   "note": ""
+  },
+  {
+   "key": "space-grotesk",
+   "family": "Space Grotesk",
+   "css": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/spacegrotesk",
+   "note": "라틴 전용"
+  },
+  {
+   "key": "playfair",
+   "family": "Playfair Display",
+   "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/playfairdisplay",
+   "note": "라틴 전용"
+  },
+  {
+   "key": "press-start",
+   "family": "Press Start 2P",
+   "css": "https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/pressstart2p",
+   "note": "라틴 전용"
+  },
+  {
+   "key": "orbitron",
+   "family": "Orbitron",
+   "css": "https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/orbitron",
+   "note": "라틴 전용"
+  },
+  {
+   "key": "cormorant",
+   "family": "Cormorant Garamond",
+   "css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+   "note": "라틴 전용"
+  },
+  {
+   "key": "syne",
+   "family": "Syne",
+   "css": "https://fonts.googleapis.com/css2?family=Syne:wght@600;800&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/syne",
+   "note": "라틴 전용"
+  },
+  {
+   "key": "bebas",
+   "family": "Bebas Neue",
+   "css": "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap",
+   "license": "OFL-1.1",
+   "source": "https://github.com/google/fonts/tree/main/ofl/bebasneue",
+   "note": "라틴 전용"
+  }
+ ]
+}

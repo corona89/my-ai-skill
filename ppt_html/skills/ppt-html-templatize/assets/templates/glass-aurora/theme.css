@@ -1,0 +1,42 @@
+/* ppt_html 템플릿: glass-aurora — 글래스 오로라 (Glass Aurora)
+ * 용도: 제품 런칭 · 앱 소개 · 디자인 쇼케이스 / 분위기: 몽환 · 세련 · 반투명
+ * 구분: 차용 — html-ppt-skill 'glassmorphism.css'(MIT)의 색(#0b1024 · #7dd3fc · #c084fc · #f0abfc)과 blur(28px)+saturate 유리 카드 값을 차용.
+ * 출처: html-ppt-skill — assets/themes/*.css <https://github.com/lewislulu/html-ppt-skill/tree/main/assets/themes> (MIT) Copyright (c) 2026 lewis <sudolewis@gmail.com>
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #0b1024;
+  --slide-bg: radial-gradient(60% 60% at 18% 22%, rgba(125,211,252,.32), transparent 60%), radial-gradient(50% 55% at 82% 28%, rgba(192,132,252,.30), transparent 60%), radial-gradient(60% 60% at 60% 92%, rgba(240,171,252,.26), transparent 60%), #0b1024;
+  --surface: rgba(255,255,255,.08);
+  --text: #f2f4ff;
+  --text-2: #c3c8e6;
+  --accent: #7dd3fc;
+  --accent-2: #c084fc;
+  --accent-3: #f0abfc;
+  --accent-ink: #0b1024;
+  --border: rgba(255,255,255,.18);
+  --chart-4: #86efac;
+  --font-display: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --font-body: "Pretendard Variable", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --radius: 30px;
+  --radius-sm: 14px;
+  --card-bg: rgba(255,255,255,.08);
+  --card-border: 1px solid rgba(255,255,255,.2);
+  --card-blur: blur(28px) saturate(170%);
+  --card-shadow: 0 20px 60px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.12);
+  --hero-bg: linear-gradient(135deg,#7dd3fc,#c084fc 55%,#f0abfc);
+  --hero-shadow: 0 0 120px rgba(192,132,252,.55);
+  --transition: rise;
+  --dur: .9s;
+  --anim-kicker: k-fade;
+  --anim-title: k-blur-in;
+  --anim-body: k-fade-up;
+  --anim-card: k-zoom-in;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-blur-in;
+  --anim-deco: k-zoom-in;
+}
+.kicker { font-family: "Syne", "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif; letter-spacing: .3em; }
+.hero-shape { filter: blur(2px); }
+.slide[data-layout="cover"] .hero-shape { filter: blur(0); }
+.kpi { text-align: left; }
+.bar i { background: linear-gradient(180deg, var(--accent), var(--accent-2)); }

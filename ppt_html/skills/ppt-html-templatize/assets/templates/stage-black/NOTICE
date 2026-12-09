@@ -1,0 +1,16 @@
+NOTICE — stage-black (스테이지 블랙)
+
+구분: 차용
+reveal.js black 테마(MIT)의 배경 #191919 · 본문 #fff · 강조 #42affa · 제목 굵기 600 · 중앙 정렬 구성을 차용. 폰트는 Source Sans Pro 대신 Pretendard.
+
+- reveal.js — black 테마 (css/theme/black.scss)
+  https://github.com/hakimel/reveal.js/blob/master/css/theme/black.scss
+  License: MIT
+  Copyright (C) 2011-2026 Hakim El Hattab, http://hakim.se, and reveal.js contributors
+
+위 출처의 색 값·스타일 수치 일부를 차용했습니다. MIT 라이선스 조건에 따라 저작권 고지와 아래 허가 문구를 유지합니다.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+폰트(모두 SIL Open Font License 1.1, CDN 링크로만 사용·재배포 안 함):
+- Pretendard Variable — OFL-1.1 — https://github.com/orioncactus/pretendard (GitHub API 는 NOASSERTION, LICENSE 본문이 SIL OFL 1.1 (확인))

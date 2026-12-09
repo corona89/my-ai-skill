@@ -29,7 +29,10 @@ const INSPECT = `(() => {
   const res = { overflow: [], small_text: [], low_contrast: [], fonts: [], slides: 0 };
   const parse = c => { const m = c.match(/rgba?\\(([^)]+)\\)/); if (!m) return null; const p = m[1].split(/[ ,\\/]+/).filter(Boolean).map(parseFloat); return [p[0], p[1], p[2], p[3] ?? 1]; };
   const lum = ([r,g,b]) => { const f = v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }; return .2126*f(r) + .7152*f(g) + .0722*f(b); };
-  const bgOf = el => { for (let e = el; e; e = e.parentElement) { const cs = getComputedStyle(e); if (cs.backgroundImage && cs.backgroundImage !== 'none' && !e.classList.contains('slide')) return null; const c = parse(cs.backgroundColor); if (c && c[3] > .5) return c; } return [0,0,0,1]; };
+  // 배경 후보 색 목록(그라디언트 슬라이드 배경은 색 정지점 전부 → 최악값으로 판정). 이미지 배경 요소 위는 판정 생략(null)
+  const bgOf = el => { for (let e = el; e; e = e.parentElement) { const cs = getComputedStyle(e); const c = parse(cs.backgroundColor); const bi = cs.backgroundImage;
+    if (bi && bi !== 'none') { if (!e.classList.contains('slide')) return null; const stops = /gradient/.test(bi) && !/url\\(/.test(bi) ? (bi.match(/rgba?\\([^)]+\\)/g) || []).map(parse).filter(x => x && x[3] > .5) : []; if (stops.length) return stops; }
+    if (c && c[3] > .5) return [c]; } return [[0,0,0,1]]; };
   const sel = el => el.tagName.toLowerCase() + (el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\\s+/).join('.') : '');
   const SKIP_SMALL = ['foot', 'tag', 'bar', 'qmark'];
   document.querySelectorAll('#stage > .slide').forEach((s, i) => {
@@ -46,7 +49,7 @@ const INSPECT = `(() => {
       const fs = parseFloat(cs.fontSize);
       if (fs < 28 && !SKIP_SMALL.some(c => el.closest('.' + c))) res.small_text.push({ slide: i + 1, el: sel(el), px: fs });
       const fg = parse(cs.color), bg = bgOf(el);
-      if (fg && bg) { const a = fg[3]; const blend = fg.slice(0,3).map((v,k) => v*a + bg[k]*(1-a)); const L1 = lum(blend), L2 = lum(bg); const cr = (Math.max(L1,L2)+.05)/(Math.min(L1,L2)+.05);
+      if (fg && bg) { const a = fg[3]; const cr = Math.min(...bg.map(b => { const blend = fg.slice(0,3).map((v,k) => v*a + b[k]*(1-a)); const L1 = lum(blend), L2 = lum(b); return (Math.max(L1,L2)+.05)/(Math.min(L1,L2)+.05); }));
         const large = fs >= 36 || (fs >= 28 && +cs.fontWeight >= 700); if (cr < (large ? 3 : 4.5)) res.low_contrast.push({ slide: i + 1, el: sel(el), ratio: +cr.toFixed(2), need: large ? 3 : 4.5 }); }
     });
     if (s.scrollHeight > s.clientHeight + 2) res.overflow.push({ slide: i + 1, el: 'section.slide(scroll)', px: s.scrollHeight - s.clientHeight });

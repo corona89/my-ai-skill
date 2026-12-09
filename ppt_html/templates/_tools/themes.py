@@ -27,13 +27,13 @@ T(id="corporate-navy", name="코퍼레이트 네이비", name_en="Corporate Navy
 T(id="pitch-sunrise", name="피치 선라이즈", name_en="Pitch Sunrise", use="스타트업 피치덱 · 투자 제안 · 데모데이", mood="에너지 · 낙관 · 대담",
   pack="pitch", fonts=["suit"], kind="참고",
   sources=["fs-presets"], source_note="frontend-slides 'Bold Signal' 의 '대담한 색 카드 + 큰 숫자' 구성 아이디어만 참고. 팔레트·코드는 자체 제작.",
-  vars={"--bg": "#fff7f0", "--slide-bg": "#fff7f0", "--surface": "#ffffff", "--text": "#2a1a14", "--text-2": "#7a5a4c", "--accent": "#ff5a36", "--accent-2": "#ffb238", "--accent-3": "#7a3cff",
+  vars={"--bg": "#fff7f0", "--slide-bg": "#fff7f0", "--surface": "#ffffff", "--text": "#2a1a14", "--text-2": "#7a5a4c", "--accent": "#d4380f", "--accent-2": "#ffb238", "--accent-3": "#7a3cff",
         "--accent-ink": "#ffffff", "--border": "#f3d9c8", "--chart-4": "#2a1a14", "--font-display": fam("SUIT Variable"), "--font-body": fam("SUIT Variable"), "--fw-display": "900", "--fw-title": "800",
         "--radius": "28px", "--card-bg": "#ffffff", "--card-border": "0", "--card-shadow": "0 18px 40px rgba(255,90,54,.14)", "--fs-hero": "136px", "--fs-kpi": "120px",
         "--hero-bg": "linear-gradient(135deg,#ff5a36,#ffb238)", "--transition": "rise", "--dur": ".75s",
         "--anim-kicker": "k-fade-right", "--anim-title": "k-rise", "--anim-body": "k-fade-up", "--anim-card": "k-pop", "--anim-chart": "k-grow-y", "--anim-quote": "k-zoom-in", "--anim-deco": "k-pop"},
   css="""
-.slide[data-layout="cover"] { --slide-bg: linear-gradient(135deg,#ff5a36 0%,#ff8a3d 55%,#ffb238 100%); --text: #fff; --text-2: rgba(255,255,255,.86); --accent: #2a1a14; }
+.slide[data-layout="cover"] { --slide-bg: linear-gradient(135deg,#c8400c 0%,#bf4a0b 55%,#b0500a 100%); --text: #fff; --text-2: #fff4ec; --accent: #fff; }
 .slide[data-layout="cover"] .hero-shape { background: #fff; opacity: .16; }
 .slide[data-layout="closing"] { --slide-bg: #2a1a14; --text: #fff; --text-2: #e7c9b8; }
 .kpi { border-top: 8px solid var(--accent); }
@@ -100,16 +100,17 @@ T(id="edu-pastel", name="에듀 파스텔", name_en="Edu Pastel", use="초중등
   pack="edu", fonts=["jua", "gowun-dodum"], kind="참고",
   sources=["fs-presets"], source_note="frontend-slides 'Pastel Geometry'/'Split Pastel' 의 파스텔·둥근 카드 분위기만 참고. 색 값·코드 자체 제작.",
   vars={"--bg": "#fff9ee", "--slide-bg": "#fff9ee", "--surface": "#ffffff", "--text": "#3d3a4b", "--text-2": "#6f6a80", "--accent": "#ff7aa2", "--accent-2": "#5bb8f5", "--accent-3": "#ffc94d",
-        "--accent-ink": "#ffffff", "--border": "#f0e2c8", "--chart-4": "#8fd694", "--font-display": '"Jua", "Gowun Dodum", sans-serif', "--font-body": fam("Gowun Dodum"),
+        "--accent-ink": "#2a2440", "--border": "#f0e2c8", "--chart-4": "#8fd694", "--font-display": '"Jua", "Gowun Dodum", sans-serif', "--font-body": fam("Gowun Dodum"),
         "--fw-display": "400", "--fw-title": "400", "--fw-strong": "400", "--ls-display": "0", "--kicker-transform": "none", "--ls-kicker": ".04em", "--fs-body": "42px",
         "--radius": "36px", "--radius-sm": "999px", "--card-bg": "#ffffff", "--card-border": "4px dashed #f6c9d6", "--hero-bg": "#ffc94d", "--hero-radius": "50%",
         "--bg-pattern": "radial-gradient(#f3dfbd 3px, transparent 3.5px)", "--bg-pattern-size": "48px 48px", "--transition": "slide", "--dur": ".8s",
         "--anim-kicker": "k-pop", "--anim-title": "k-drop", "--anim-body": "k-fade-up", "--anim-card": "k-pop", "--anim-chart": "k-grow-y", "--anim-quote": "k-pop", "--anim-deco": "k-drop"},
   css="""
-.kicker { display: inline-block; background: var(--accent-2); color: #fff; padding: 8px 26px; border-radius: 999px; }
+.kpi .v { color: #c2185b; }
+.kicker { display: inline-block; background: var(--accent-2); color: #2a2440; padding: 8px 26px; border-radius: 999px; }
 .bullets li::before { width: 22px; height: 22px; background: var(--accent-3); border-radius: 50%; }
 .cols .card:nth-child(2) { border-color: #bfe3fb; }
-.toc .num { background: var(--accent); color: #fff; border-radius: 50%; min-width: 72px; height: 72px; display: inline-flex; align-items: center; justify-content: center; font-size: 34px; }
+.toc .num { background: var(--accent); color: #2a2440; border-radius: 50%; min-width: 72px; height: 72px; display: inline-flex; align-items: center; justify-content: center; font-size: 34px; }
 """),
 # 7 ───────────────────────────────────────────────
 T(id="editorial-magazine", name="에디토리얼 매거진", name_en="Editorial Magazine", use="브랜드 스토리 · 매거진형 리포트 · 문화 기획", mood="문학적 · 고급 · 지면",
@@ -173,7 +174,7 @@ T(id="brutal-block", name="브루탈 블록", name_en="Brutal Block", use="크�
   pack="design", fonts=["black-han-sans", "noto-sans-kr", "space-grotesk"], kind="차용",
   sources=["hps-themes"], source_note="html-ppt-skill 'neo-brutalism.css'(MIT)의 팔레트(#fffef0 · #ffd400 · #ff5ca8 · #3a7cff)와 '두꺼운 검은 테두리 + 하드 섀도' 값을 차용.",
   title="예쁘게 말고<br>분명하게",
-  vars={"--bg": "#fffef0", "--slide-bg": "#fffef0", "--surface": "#ffffff", "--text": "#000000", "--text-2": "#222222", "--accent": "#ff5ca8", "--accent-2": "#ffd400", "--accent-3": "#3a7cff",
+  vars={"--bg": "#fffef0", "--slide-bg": "#fffef0", "--surface": "#ffffff", "--text": "#000000", "--text-2": "#222222", "--accent": "#e8308a", "--accent-2": "#ffd400", "--accent-3": "#3a7cff",
         "--accent-ink": "#000000", "--border": "#000000", "--chart-1": "#ffd400", "--chart-2": "#ff5ca8", "--chart-3": "#3a7cff", "--chart-4": "#000000",
         "--font-display": '"Black Han Sans", "Space Grotesk", sans-serif', "--font-body": fam("Noto Sans KR"), "--fw-display": "400", "--fw-title": "400", "--ls-display": "-0.01em", "--fs-hero": "150px",
         "--radius": "0", "--radius-sm": "0", "--border-w": "4px", "--card-bg": "#ffffff", "--card-border": "4px solid #000", "--card-shadow": "10px 10px 0 #000",
@@ -192,7 +193,7 @@ T(id="nordic-frost", name="노르딕 프로스트", name_en="Nordic Frost", use=
   pack="workshop", fonts=["ibm-plex-sans-kr"], kind="차용",
   sources=["nord"], source_note="Nord 팔레트(MIT, nord0–nord15) 색 값을 차용. 레이아웃·코드 자체 제작.",
   title="전략을 문서로<br>정렬하는 법", 
-  vars={"--bg": "#eceff4", "--slide-bg": "#eceff4", "--surface": "#e5e9f0", "--text": "#2e3440", "--text-2": "#4c566a", "--accent": "#5e81ac", "--accent-2": "#88c0d0", "--accent-3": "#a3be8c",
+  vars={"--bg": "#eceff4", "--slide-bg": "#eceff4", "--surface": "#e5e9f0", "--text": "#2e3440", "--text-2": "#4c566a", "--accent": "#4a6a94", "--accent-2": "#88c0d0", "--accent-3": "#a3be8c",
         "--accent-ink": "#eceff4", "--border": "#d8dee9", "--chart-1": "#5e81ac", "--chart-2": "#88c0d0", "--chart-3": "#a3be8c", "--chart-4": "#b48ead",
         "--font-display": fam("IBM Plex Sans KR"), "--font-body": fam("IBM Plex Sans KR"), "--fw-display": "700", "--fw-title": "600",
         "--radius": "16px", "--card-bg": "#e5e9f0", "--card-border": "1px solid #d8dee9", "--hero-bg": "#88c0d0", "--transition": "slide", "--dur": ".7s",
@@ -205,7 +206,7 @@ T(id="nordic-frost", name="노르딕 프로스트", name_en="Nordic Frost", use=
 T(id="solar-paper", name="솔라 페이퍼", name_en="Solar Paper", use="학술 발표 · 연구 세미나 · 논문 디펜스", mood="학구적 · 따뜻한 종이 · 가독성",
   pack="research", fonts=["noto-serif-kr", "noto-sans-kr"], kind="차용",
   sources=["solarized"], source_note="Solarized(MIT) light 팔레트 값(base3 #fdf6e3 · base2 #eee8d5 · base02 #073642 · blue #268bd2 등)을 차용.",
-  vars={"--bg": "#fdf6e3", "--slide-bg": "#fdf6e3", "--surface": "#eee8d5", "--text": "#073642", "--text-2": "#586e75", "--accent": "#268bd2", "--accent-2": "#cb4b16", "--accent-3": "#859900",
+  vars={"--bg": "#fdf6e3", "--slide-bg": "#fdf6e3", "--surface": "#eee8d5", "--text": "#073642", "--text-2": "#4d6168", "--accent": "#268bd2", "--accent-2": "#cb4b16", "--accent-3": "#859900",
         "--accent-ink": "#fdf6e3", "--border": "#ddd6c1", "--chart-1": "#268bd2", "--chart-2": "#2aa198", "--chart-3": "#859900", "--chart-4": "#6c71c4",
         "--font-display": serif("Noto Serif KR"), "--font-body": fam("Noto Sans KR"), "--fw-display": "900", "--fw-title": "700", "--fs-hero": "112px", "--fs-h2": "66px",
         "--radius": "6px", "--radius-sm": "2px", "--card-bg": "#eee8d5", "--card-border": "0", "--hero-bg": "transparent", "--hero-border": "4px solid #268bd2", "--hero-radius": "6px",
@@ -254,7 +255,7 @@ T(id="stage-black", name="스테이지 블랙", name_en="Stage Black", use="컨�
 T(id="warm-seminar", name="웜 세미나", name_en="Warm Seminar", use="사내 워크숍 · 교육 세미나 · 온보딩", mood="따뜻 · 차분 · 친절",
   pack="workshop", fonts=["sunflower", "noto-sans-kr"], kind="차용",
   sources=["marp-gaia"], source_note="Marp Core gaia 테마(MIT)의 색 변수($color-light #fff8e1 · $color-dark #455a64 · $color-primary #0288d1 · $color-secondary #81d4fa)와 '반전(invert) 표지' 구성을 차용.",
-  vars={"--bg": "#fff8e1", "--slide-bg": "#fff8e1", "--surface": "#fff2c7", "--text": "#455a64", "--text-2": "#6b7f88", "--accent": "#0288d1", "--accent-2": "#81d4fa", "--accent-3": "#ffb300",
+  vars={"--bg": "#fff8e1", "--slide-bg": "#fff8e1", "--surface": "#fff2c7", "--text": "#455a64", "--text-2": "#566a73", "--accent": "#0277bd", "--accent-2": "#81d4fa", "--accent-3": "#ffb300",
         "--accent-ink": "#ffffff", "--border": "#ecdcae", "--chart-4": "#90a4ae", "--font-display": '"Sunflower", "Noto Sans KR", sans-serif', "--font-body": fam("Noto Sans KR"),
         "--fw-display": "700", "--fw-title": "700", "--radius": "18px", "--card-bg": "#fff2c7", "--card-border": "0", "--hero-bg": "#81d4fa", "--transition": "slide", "--dur": ".7s",
         "--anim-kicker": "k-fade-right", "--anim-title": "k-fade-up", "--anim-body": "k-fade-up", "--anim-card": "k-fade-up", "--anim-chart": "k-grow-y", "--anim-quote": "k-fade-up", "--anim-deco": "k-pop"},

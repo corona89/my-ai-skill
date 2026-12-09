@@ -16,10 +16,13 @@ const ps = (home, args) => spawnSync(pwsh, ['-NoProfile', '-File', path.join(PPT
 test('install.sh link: ~/.agents/skills + ~/.claude/skills 가 레포를 직접 가리키고 /ppt 커맨드 설치', { skip: !bash }, () => {
   const h = tmp(); const r = sh(h, []); assert.equal(r.status, 0, r.stdout + r.stderr);
   for (const d of ['.agents/skills', '.claude/skills']) { const l = path.join(h, d, 'ppt-html-make'); assert.ok(fs.lstatSync(l).isSymbolicLink()); assert.equal(fs.realpathSync(l), fs.realpathSync(SRC)); }
+  for (const d of ['.agents/skills', '.claude/skills']) { const l = path.join(h, d, 'ppt-html-templatize'); assert.ok(fs.lstatSync(l).isSymbolicLink(), 'templatize 도 설치'); assert.ok(fs.existsSync(path.join(l, 'SKILL.md'))); }
+  assert.match(fs.readFileSync(path.join(h, '.config/opencode/commands/ppt-template.md'), 'utf8'), /ppt-html-templatize/);
   const cmd = fs.readFileSync(path.join(h, '.config/opencode/commands/ppt.md'), 'utf8'); assert.match(cmd, /\$ARGUMENTS/); assert.match(cmd, /installed-by: ppt-html-make/);
   assert.equal(sh(h, []).status, 0, '재실행은 멱등');
   const u = sh(h, ['--uninstall']); assert.equal(u.status, 0);
   assert.ok(!fs.existsSync(path.join(h, '.agents/skills/ppt-html-make')) && !fs.existsSync(path.join(h, '.config/opencode/commands/ppt.md')));
+  assert.ok(!fs.existsSync(path.join(h, '.agents/skills/ppt-html-templatize')) && !fs.existsSync(path.join(h, '.config/opencode/commands/ppt-template.md')));
 });
 test('install.sh copy: 마커 파일, opencode·project 범위, AGENTS.md 스니펫', { skip: !bash }, () => {
   const h = tmp(); const proj = tmp();

@@ -1,0 +1,48 @@
+/* ppt_html 템플릿: neon-cyber — 네온 사이버 (Neon Cyber)
+ * 용도: 게임·e스포츠 · 야간 행사 · 해커톤 오프닝 / 분위기: 미래적 · 강렬 · 다크 네온
+ * 구분: 차용 — frontend-slides 'Neon Cyber' 프리셋의 색 조합(딥 네이비 #0a0f1c · 시안 #00ffcc · 마젠타 #ff00aa)과 '네온 글로우·그리드' 시그니처를 차용(MIT). Fontshare 폰트(Clash Display/Satoshi)는 OFL 이 아니라 사용하지 않고 Orbitron/Do Hyeon 으로 대체.
+ * 출처: frontend-slides — STYLE_PRESETS.md <https://github.com/zarazhangrui/frontend-slides/blob/main/STYLE_PRESETS.md> (MIT) Copyright (c) 2025 Zara Zhang
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #0a0f1c;
+  --slide-bg: #0a0f1c;
+  --surface: #10182b;
+  --text: #eafffb;
+  --text-2: #8fa3c0;
+  --accent: #00ffcc;
+  --accent-2: #ff00aa;
+  --accent-3: #ffe600;
+  --accent-ink: #0a0f1c;
+  --border: rgba(0,255,204,.28);
+  --chart-4: #5b6cff;
+  --font-display: "Do Hyeon", "Orbitron", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif;
+  --font-body: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", sans-serif;
+  --fw-display: 400;
+  --fw-title: 400;
+  --ls-display: 0;
+  --fs-hero: 140px;
+  --fs-h2: 82px;
+  --radius: 4px;
+  --radius-sm: 2px;
+  --card-bg: rgba(16,24,43,.85);
+  --card-border: 1px solid rgba(0,255,204,.35);
+  --card-shadow: 0 0 24px rgba(0,255,204,.18), inset 0 0 24px rgba(255,0,170,.08);
+  --hero-bg: transparent;
+  --hero-border: 6px solid #ff00aa;
+  --hero-shadow: 0 0 40px #ff00aa, inset 0 0 40px rgba(255,0,170,.6);
+  --bg-pattern: linear-gradient(rgba(0,255,204,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(0,255,204,.07) 1px, transparent 1px);
+  --bg-pattern-size: 64px 64px;
+  --transition: zoom;
+  --dur: .7s;
+  --anim-kicker: k-glitch;
+  --anim-title: k-glitch;
+  --anim-body: k-fade-left;
+  --anim-card: k-zoom-in;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-glitch;
+  --anim-deco: k-zoom-in;
+}
+.title { text-shadow: 0 0 18px rgba(0,255,204,.55), 0 0 2px #fff; }
+.kicker, .toc .num, .kpi .v { font-family: "Orbitron", "Do Hyeon", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", sans-serif; text-shadow: 0 0 14px currentColor; }
+.kpi .v { color: var(--accent-2); }
+.bar i { box-shadow: 0 0 18px currentColor; }

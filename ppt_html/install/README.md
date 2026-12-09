@@ -7,7 +7,7 @@
 
 ```bash
 # macOS / Linux / WSL / Git Bash
-bash ppt_html/install/install.sh                 # 링크 설치 + OpenCode 2.x /ppt 커맨드(~/.config/opencode/commands/ppt.md)
+bash ppt_html/install/install.sh                 # 두 스킬(ppt-html-make·ppt-html-templatize) 링크 설치 + OpenCode 2.x /ppt · /ppt-template 커맨드
 bash ppt_html/install/install.sh --dry-run       # 할 일만 출력
 bash ppt_html/install/install.sh --mode copy     # 링크 대신 복사(.installed-by 마커 기록)
 bash ppt_html/install/install.sh --scope project --project-dir . --target opencode,claude --agents-md
@@ -28,18 +28,26 @@ powershell -ExecutionPolicy Bypass -File ppt_html\install\install.ps1 -Uninstall
 ```jsonc
 { "skills": ["~/src/my-ai-skill/ppt_html/skills"] }
 ```
-`/ppt` 커맨드만 따로 쓰려면 `install/opencode/commands/ppt.md` 를 `~/.config/opencode/commands/` (프로젝트: `.opencode/commands/`) 에 복사합니다. 리뷰 서브에이전트는 `install/opencode/agents/ppt-reviewer.md` (2.x `mode: subagent`, `permissions` 배열 문법).
+`/ppt`·`/ppt-template` 커맨드만 따로 쓰려면 `install/opencode/commands/ppt.md`·`ppt-template.md` 를 `~/.config/opencode/commands/` (프로젝트: `.opencode/commands/`) 에 복사합니다. 리뷰 서브에이전트는 `install/opencode/agents/ppt-reviewer.md` (2.x `mode: subagent`, `permissions` 배열 문법).
 
 > 참고(지원 대상 아님): OpenCode 1.x 는 단수 경로(`.opencode/skill/`, `command/`)와 `permission` 객체 문법을 썼습니다. 이 저장소는 2.x 기준만 시험합니다.
 
 ## 3. 설치 확인
 | CLI | 확인 |
 |---|---|
-| OpenCode 2.x | 새 세션에서 `@ppt-html-make` 또는 `/ppt 분기 실적 보고 template=corporate-navy` |
-| Claude Code | `/ppt-html-make` (또는 `/skills`) — `~/.claude/skills` 링크/복사본을 읽음 |
+| OpenCode 2.x | 새 세션에서 `@ppt-html-make` 또는 `/ppt 분기 실적 보고 template=corporate-navy` · 템플릿 추출 `@ppt-html-templatize` / `/ppt-template talk/index.html` |
+| Claude Code | `/ppt-html-make`, `/ppt-html-templatize` (또는 `/skills`) — `~/.claude/skills` 링크/복사본을 읽음 |
 | Codex CLI | `$ppt-html-make` |
 | Gemini CLI | `/skills list` |
 | Cursor | 채팅에서 `/ppt-html-make` |
-| 스크립트 | `node ~/.agents/skills/ppt-html-make/scripts/ppt-html.mjs doctor` |
+| 스크립트 | `node ~/.agents/skills/ppt-html-make/scripts/ppt-html.mjs doctor` · `node ~/.agents/skills/ppt-html-templatize/scripts/templatize.mjs doctor` |
 
-주의: OpenCode·Cursor 는 `~/.agents/skills` 와 `~/.claude/skills` 를 모두 읽습니다. 링크 설치면 두 경로가 같은 폴더라 내용 차이는 없고, OpenCode 2.x 는 같은 ID 를 나중 소스로 대체한다고 문서화되어 있습니다(실제 중복 노출 여부는 미확인 — 기획서 §10 T-07).
+주의: OpenCode·Cursor 는 `~/.agents/skills` 와 `~/.claude/skills` 를 모두 읽습니다. 링크 설치면 두 경로가 같은 폴더라 내용 차이는 없습니다.
+**OpenCode 2.5.0 실측(2026-12-09 KST, Linux)**: link·copy 설치 모두 `ppt-html-make`·`ppt-html-templatize` 가 **한 번씩만** 목록에 나오고 경로는 `~/.agents/skills/…`(나중 소스)로 해석됨 — T-07 중복 노출 없음. `/ppt`·`/ppt-template` 커맨드, `ppt-reviewer(subagent)` 도 인식. 기록: [`../tests/transcripts/`](../tests/transcripts/).
+
+### LLM 호출 없이 OpenCode 2.x 인식 점검
+```bash
+npm install --prefix /tmp/oc @opencode/cli        # 무료, 로그인 불필요
+OPENCODE_BIN=/tmp/oc/node_modules/.bin/opencode bash ppt_html/tools/cli-skill-probe.sh link   # 또는 copy
+```
+임시 HOME 에 설치 → `opencode serve`(127.0.0.1, 임시 비밀번호) → `opencode api GET /api/skill|/api/command|/api/agent` 로 목록만 조회하고 서버를 끕니다. 모델 호출·로그인 없음.

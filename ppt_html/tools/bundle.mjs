@@ -96,6 +96,14 @@ export function computeBundle() {
   return files;
 }
 
+// 스킬 ② 가 쓰는 스킬 ① 공용 모듈(정본: skills/ppt-html-make/scripts/lib) → skills/ppt-html-templatize/scripts/shared (§8.10, 자기완결성)
+export const SHARED = ['util.mjs', 'fonts.mjs', 'templates.mjs', 'build.mjs', 'validate.mjs', 'cdp.mjs', 'render.mjs'];
+export function computeShared() {
+  const files = {}; const lib = path.join(PPT, 'skills', 'ppt-html-make', 'scripts', 'lib');
+  for (const f of SHARED) files[`scripts/shared/${f}`] = Buffer.from('// 생성물 — tools/bundle.mjs 가 skills/ppt-html-make/scripts/lib/' + f + ' 에서 복사(직접 수정 금지)\n' + fs.readFileSync(path.join(lib, f), 'utf8'), 'utf8');
+  return files;
+}
+
 function listFiles(dir, base = dir, out = []) {
   if (!fs.existsSync(dir)) return out;
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -112,10 +120,12 @@ export function syncBundle({ check = false, skills } = {}) {
   const targets = (skills || SKILLS).filter(s => fs.existsSync(path.join(PPT, 'skills', s, 'SKILL.md')));
   for (const s of targets) {
     const root = path.join(PPT, 'skills', s);
+    const own = s === 'ppt-html-templatize' ? { ...files, ...computeShared() } : files;
+    if (s === 'ppt-html-templatize') for (const f of listFiles(path.join(root, 'scripts', 'shared')).map(f => 'scripts/shared/' + f)) if (!(f in own)) { diffs.push(`${s}: 남는 파일 ${f}`); if (!check) fs.rmSync(path.join(root, f)); }
     // assets/templates 아래에서 정본에 없는 파일(낡은 파일)도 차이로 본다
     const existing = listFiles(path.join(root, 'assets', 'templates')).map(f => 'assets/templates/' + f);
-    for (const f of existing) if (!(f in files)) { diffs.push(`${s}: 남는 파일 ${f}`); if (!check) fs.rmSync(path.join(root, f)); }
-    for (const [rel, buf] of Object.entries(files)) {
+    for (const f of existing) if (!(f in own)) { diffs.push(`${s}: 남는 파일 ${f}`); if (!check) fs.rmSync(path.join(root, f)); }
+    for (const [rel, buf] of Object.entries(own)) {
       const p = path.join(root, rel);
       const same = fs.existsSync(p) && fs.readFileSync(p).equals(buf);
       if (!same) { diffs.push(`${s}: ${fs.existsSync(p) ? '다름' : '없음'} ${rel}`); if (!check) { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, buf); } }

@@ -1,0 +1,48 @@
+/* ppt_html 템플릿: solar-paper — 솔라 페이퍼 (Solar Paper)
+ * 용도: 학술 발표 · 연구 세미나 · 논문 디펜스 / 분위기: 학구적 · 따뜻한 종이 · 가독성
+ * 구분: 차용 — Solarized(MIT) light 팔레트 값(base3 #fdf6e3 · base2 #eee8d5 · base02 #073642 · blue #268bd2 등)을 차용.
+ * 출처: Solarized palette (README 값) <https://github.com/altercation/solarized> (MIT) Copyright (c) 2011 Ethan Schoonover
+ * 사용: _runtime/deck.css 다음에 이 파일을 로드. :root 변수만 바꾸면 색·폰트·간격·모서리·배경·모션 성격이 바뀐다. */
+:root {
+  --bg: #fdf6e3;
+  --slide-bg: #fdf6e3;
+  --surface: #eee8d5;
+  --text: #073642;
+  --text-2: #4d6168;
+  --accent: #268bd2;
+  --accent-2: #cb4b16;
+  --accent-3: #859900;
+  --accent-ink: #fdf6e3;
+  --border: #ddd6c1;
+  --chart-1: #268bd2;
+  --chart-2: #2aa198;
+  --chart-3: #859900;
+  --chart-4: #6c71c4;
+  --font-display: "Noto Serif KR", "Batang", "AppleMyungjo", "Noto Serif CJK KR", "NanumMyeongjo", serif;
+  --font-body: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", sans-serif;
+  --fw-display: 900;
+  --fw-title: 700;
+  --fs-hero: 112px;
+  --fs-h2: 66px;
+  --radius: 6px;
+  --radius-sm: 2px;
+  --card-bg: #eee8d5;
+  --card-border: 0;
+  --hero-bg: transparent;
+  --hero-border: 4px solid #268bd2;
+  --hero-radius: 6px;
+  --rule: 4px solid #cb4b16;
+  --transition: fade;
+  --dur: .6s;
+  --anim-kicker: k-fade;
+  --anim-title: k-fade-up;
+  --anim-body: k-fade;
+  --anim-card: k-fade-up;
+  --anim-chart: k-grow-y;
+  --anim-quote: k-fade;
+  --anim-deco: k-fade;
+}
+.card.callout::before { content: ""; display: block; height: 220px; margin-bottom: 24px; border-radius: 4px;
+  background: repeating-linear-gradient(90deg, #93a1a1 0 2px, transparent 2px 60px), linear-gradient(transparent 70%, rgba(38,139,210,.25) 70%); }
+.tag { background: transparent; color: var(--text-2); padding: 0; font-weight: 400; font-style: italic; }
+.foot span:first-child::before { content: "§ "; }
